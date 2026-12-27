@@ -21,7 +21,7 @@ Un bug, une idée ? [Ouvre un ticket](https://github.com/ludvdber/AccioLauncher/
 
 Le launcher :
 
-![Le launcher Accio, fiche d'un jeu et carrousel des huit jaquettes](assets/screenshots/launcher-catalogue.jpg)
+![Le launcher Accio, fiche d'un jeu et carrousel des neuf jaquettes](assets/screenshots/launcher-catalogue.jpg)
 
 Ce que les améliorations graphiques donnent, sur un couloir de Poudlard :
 
