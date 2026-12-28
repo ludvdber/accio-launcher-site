@@ -1,6 +1,6 @@
 # Accio Launcher — le site
 
-![Accio Launcher — les 9 jeux Harry Potter PC réunis dans un seul launcher](assets/social-preview-v4.jpg)
+![Accio Launcher : les jaquettes des 9 jeux Harry Potter PC](assets/partage/fr.jpg)
 
 Le dépôt de la page d'accueil d'**Accio Launcher**, le launcher qui réunit les
 9 jeux Harry Potter PC (2001–2011).
@@ -10,7 +10,7 @@ Le dépôt de la page d'accueil d'**Accio Launcher**, le launcher qui réunit le
 ## Le reste du projet
 
 - **[Le launcher](https://github.com/ludvdber/AccioLauncher)** — l'application, les versions, les tickets
-- **[Le catalogue des jeux](https://github.com/ludvdber/accio-launcher-games)** — ce que le launcher installe
+- **[Le catalogue des jeux](https://github.com/ludvdber/accio-launcher-games)** — la liste des jeux et de leurs correctifs
 - **[Le correctif PC](https://github.com/ludvdber/Harry-Potter-PC-Fix)** — ce qui fait tourner les jeux sur un PC récent, et leurs réglages
 - **[Le Ko-fi](https://ko-fi.com/ludovic01)** — aider à payer les noms de domaine, l'hébergement et les sauvegardes
 - **[Le Discord](https://discord.gg/TNwDQd7KGe)** — questions, captures, entraide
@@ -21,7 +21,7 @@ Un bug, une idée ? [Ouvre un ticket](https://github.com/ludvdber/AccioLauncher/
 
 Le launcher :
 
-![Le launcher Accio, fiche d'un jeu et carrousel des neuf jaquettes](assets/screenshots/launcher-catalogue.jpg)
+![Le launcher Accio, fiche d'un jeu et carrousel des neuf jaquettes](assets/launcher/fr/catalogue.webp)
 
 Ce que les améliorations graphiques donnent, sur un couloir de Poudlard :
 

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="{{=langue}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{#tete}}
+  {{>icones-page}}
+  {{#visiteur}}
+  <link rel="stylesheet" href="{{=racine}}css/commun.css">
+  <link rel="stylesheet" href="{{=racine}}css/atelier.css">
+</head>
+<body>
+  <nav id="nav" class="plein">
+    <a href="./" class="marque">Accio Launcher</a>
+    {{#langues}}
+  </nav>
+
+  <main class="atelier">
+    <header>
+      <h1>{{atelier_titre}}</h1>
+      <p class="chapeau">{{atelier_lead}}</p>
+    </header>
+
+    <div class="cadres">
+      <section class="cadre">
+        <h2>{{atelier_comment}}</h2>
+        <ol>
+          <li>{{atelier_etape1}}</li>
+          <li>{{atelier_etape2}}</li>
+          <li>{{atelier_etape3}}</li>
+        </ol>
+        <a class="bt" href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">{{atelier_discord}}</a>
+      </section>
+      <section class="cadre">
+        <h2>{{atelier_droits}}</h2>
+        <p>{{atelier_droits1}}</p>
+        <p>{{atelier_droits2}}</p>
+      </section>
+    </div>
+
+    <section>
+      <h2 class="titre-liste">{{atelier_cherche}}</h2>
+      <p class="etat" id="etat" role="status">{{atelier_charge}}</p>
+      <div class="metiers" id="metiers"></div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied-liens">
+      <a href="./">{{atelier_retour}}</a>
+      <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a>
+      <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>{{atelier_legal}}</p>
+  </footer>
+
+  {{#motsAtelier}}
+  <script type="module" src="{{=racine}}js/atelier.js"></script>
+</body>
+</html>

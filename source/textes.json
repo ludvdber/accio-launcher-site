@@ -1,0 +1,872 @@
+{
+  "menu_launcher": {
+    "fr": "Launcher",
+    "en": "Launcher",
+    "es": "Launcher"
+  },
+  "menu_jeux": {
+    "fr": "Jeux",
+    "en": "Games",
+    "es": "Juegos"
+  },
+  "menu_comparaison": {
+    "fr": "Avant/Après",
+    "en": "Before/After",
+    "es": "Antes/Después"
+  },
+  "menu_communaute": {
+    "fr": "Communauté",
+    "en": "Community",
+    "es": "Comunidad"
+  },
+  "menu_telecharger": {
+    "fr": "Télécharger",
+    "en": "Download",
+    "es": "Descargar"
+  },
+  "menu_ouvrir": {
+    "fr": "Menu",
+    "en": "Menu",
+    "es": "Menú"
+  },
+  "musique": {
+    "fr": "Musique d'ambiance",
+    "en": "Ambient music",
+    "es": "Música ambiental"
+  },
+  "haut_de_page": {
+    "fr": "Retour en haut",
+    "en": "Back to top",
+    "es": "Volver arriba"
+  },
+  "accroche": {
+    "fr": "Rejouez aux 9 jeux Harry Potter sur PC.",
+    "en": "Play all 9 Harry Potter PC games again.",
+    "es": "Vuelve a jugar a los 9 juegos de Harry Potter para PC."
+  },
+  "telecharger_windows": {
+    "fr": "Télécharger pour Windows",
+    "en": "Download for Windows",
+    "es": "Descargar para Windows"
+  },
+  "telecharger_linux": {
+    "fr": "Télécharger pour Linux",
+    "en": "Download for Linux",
+    "es": "Descargar para Linux"
+  },
+  "merci_titre": {
+    "fr": "Le téléchargement a commencé. Bon jeu !",
+    "en": "Your download has started. Enjoy the games!",
+    "es": "Ya se está descargando. ¡Que lo disfrutes!"
+  },
+  "merci_windows": {
+    "fr": "Windows affichera un avertissement au premier lancement : cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.",
+    "en": "Windows will show a warning the first time: click <em>More info</em>, then <em>Run anyway</em>.",
+    "es": "Windows mostrará un aviso la primera vez: haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>."
+  },
+  "merci_etoile": {
+    "fr": "Si le launcher vous plaît, laissez une <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">étoile sur GitHub</a>.",
+    "en": "If you like the launcher, leave a <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">star on GitHub</a>.",
+    "es": "Si te gusta el launcher, deja una <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">estrella en GitHub</a>."
+  },
+  "merci_linux": {
+    "fr": "Sous Linux, rendez le fichier exécutable (clic droit → Propriétés), puis lancez-le. Un souci ? Dites-le sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> ou <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "en": "On Linux, make the file executable (right-click → Properties), then run it. Something wrong? Tell us on <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> or <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "es": "En Linux, haz el archivo ejecutable (clic derecho → Propiedades) y ábrelo. ¿Algún problema? Cuéntanoslo en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> o en <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
+  },
+  "aide": {
+    "fr": "Besoin d'aide avec vos jeux ou l'import ?",
+    "en": "Need help with your games or importing them?",
+    "es": "¿Necesitas ayuda con tus juegos o al importarlos?"
+  },
+  "aide_discord": {
+    "fr": "Rejoignez le Discord",
+    "en": "Join the Discord",
+    "es": "Únete al Discord"
+  },
+  "droits": {
+    "fr": "Les jeux appartiennent à Warner Bros. et Electronic Arts. Vous devez en posséder une copie légale pour utiliser Accio.",
+    "en": "The games belong to Warner Bros. and Electronic Arts. You need to own a legal copy of them to use Accio.",
+    "es": "Los juegos pertenecen a Warner Bros. y Electronic Arts. Necesitas una copia legal para usar Accio."
+  },
+  "envol_titre": {
+    "fr": "Les 9 jeux.\r<br>Un seul launcher.",
+    "en": "All 9 games.\r<br>One launcher.",
+    "es": "Los 9 juegos.\r<br>Un solo launcher."
+  },
+  "voir_launcher": {
+    "fr": "Voir le launcher",
+    "en": "See the launcher",
+    "es": "Ver el launcher"
+  },
+  "passer": {
+    "fr": "Passer",
+    "en": "Skip",
+    "es": "Saltar"
+  },
+  "video_pause": {
+    "fr": "Mettre la vidéo en pause",
+    "en": "Pause the video",
+    "es": "Pausar el vídeo"
+  },
+  "etape_jouer_titre": {
+    "fr": "Choisissez un jeu, et jouez",
+    "en": "Pick a game and play",
+    "es": "Elige un juego y juega"
+  },
+  "etape_jouer_texte": {
+    "fr": "Vos neuf jeux au même endroit. Vous reprenez votre partie en un clic.",
+    "en": "Your nine games in one place. Pick up where you left off in one click.",
+    "es": "Tus nueve juegos en un solo sitio. Retomas la partida con un clic."
+  },
+  "etape_jouer_onglet": {
+    "fr": "Jouer",
+    "en": "Play",
+    "es": "Jugar"
+  },
+  "etape_copie_titre": {
+    "fr": "Partez de votre copie",
+    "en": "Start from your copy",
+    "es": "Parte de tu copia"
+  },
+  "etape_copie_texte": {
+    "fr": "Un disque, une image ISO, une archive ou un jeu déjà installé. Accio fait l'installation.",
+    "en": "A disc, an ISO image, an archive or a game you already installed. Accio does the setup.",
+    "es": "Un disco, una imagen ISO, un archivo o un juego ya instalado. Accio hace la instalación."
+  },
+  "etape_copie_onglet": {
+    "fr": "Votre copie",
+    "en": "Your copy",
+    "es": "Tu copia"
+  },
+  "etape_image_titre": {
+    "fr": "Une image nette dès le départ",
+    "en": "A sharp picture from the start",
+    "es": "Imagen nítida desde el principio"
+  },
+  "etape_image_texte": {
+    "fr": "La résolution et les graphismes sont déjà réglés. Vous pouvez tout changer, jeu par jeu.",
+    "en": "Resolution and graphics are already set. You can change everything, game by game.",
+    "es": "La resolución y los gráficos ya están ajustados. Puedes cambiarlo todo, juego por juego."
+  },
+  "etape_image_onglet": {
+    "fr": "Image",
+    "en": "Picture",
+    "es": "Imagen"
+  },
+  "etape_personnages_titre": {
+    "fr": "Les personnages en 3D",
+    "en": "The characters in 3D",
+    "es": "Los personajes en 3D"
+  },
+  "etape_personnages_texte": {
+    "fr": "Regardez les modèles du jeu de près. Les musiques et les cinématiques sont là aussi.",
+    "en": "See the game's models up close. The music and cutscenes are there too.",
+    "es": "Mira de cerca los modelos del juego. También están la música y las cinemáticas."
+  },
+  "etape_personnages_onglet": {
+    "fr": "Personnages",
+    "en": "Characters",
+    "es": "Personajes"
+  },
+  "etape_folio_titre": {
+    "fr": "Où en est votre partie",
+    "en": "How far you've got",
+    "es": "Cómo va tu partida"
+  },
+  "etape_folio_texte": {
+    "fr": "Cartes trouvées, sorts appris, Coupe des Quatre Maisons : le folio lit votre sauvegarde.",
+    "en": "Cards found, spells learned, the House Cup: the folio reads your save.",
+    "es": "Cromos encontrados, hechizos aprendidos, la Copa de las Casas: el folio lee tu partida."
+  },
+  "etape_folio_onglet": {
+    "fr": "Folio",
+    "en": "Folio",
+    "es": "Folio"
+  },
+  "jeux_titre": {
+    "fr": "Les Jeux",
+    "en": "The Games",
+    "es": "Los juegos"
+  },
+  "jeux_nombre": {
+    "fr": "{{=ameliorations}} améliorations sur les neuf jeux.",
+    "en": "{{=ameliorations}} improvements across the nine games.",
+    "es": "{{=ameliorations}} mejoras en los nueve juegos."
+  },
+  "jeu_precedent": {
+    "fr": "Jeu précédent",
+    "en": "Previous game",
+    "es": "Juego anterior"
+  },
+  "jeu_suivant": {
+    "fr": "Jeu suivant",
+    "en": "Next game",
+    "es": "Juego siguiente"
+  },
+  "anneau_titre": {
+    "fr": "Et dans le launcher",
+    "en": "And in the launcher",
+    "es": "Y en el launcher"
+  },
+  "releve_titre": {
+    "fr": "Vos années à Poudlard",
+    "en": "Your years at Hogwarts",
+    "es": "Tus años en Hogwarts"
+  },
+  "releve_texte": {
+    "fr": "Le temps passé sur chaque jeu, mois par mois.",
+    "en": "Time spent on each game, month by month.",
+    "es": "El tiempo en cada juego, mes a mes."
+  },
+  "course_titre": {
+    "fr": "Le mode course",
+    "en": "Speedrun mode",
+    "es": "Modo speedrun"
+  },
+  "course_texte": {
+    "fr": "Un chrono, vos records et un fantôme à battre. En test.",
+    "en": "A timer, your records and a ghost to beat. In testing.",
+    "es": "Un cronómetro, tus récords y un fantasma que batir. En pruebas."
+  },
+  "bestiaire_titre": {
+    "fr": "Le bestiaire",
+    "en": "The bestiary",
+    "es": "El bestiario"
+  },
+  "bestiaire_texte": {
+    "fr": "Les créatures des jeux en 3D. Elles s'ouvrent au fil de votre partie.",
+    "en": "The games' creatures in 3D. They unlock as you play.",
+    "es": "Las criaturas de los juegos en 3D. Se abren según juegas."
+  },
+  "cinematiques_titre": {
+    "fr": "Les cinématiques",
+    "en": "The cutscenes",
+    "es": "Las cinemáticas"
+  },
+  "cinematiques_texte": {
+    "fr": "À revoir quand vous voulez. Les musiques sont juste à côté.",
+    "en": "Watch them any time. The music is right next to them.",
+    "es": "Para verlas cuando quieras. La música está al lado."
+  },
+  "medailles_titre": {
+    "fr": "Des médailles",
+    "en": "Medals",
+    "es": "Medallas"
+  },
+  "medailles_texte": {
+    "fr": "Bronze, argent et or, à gagner dans les jeux 1 à 6.",
+    "en": "Bronze, silver and gold, to earn in games 1 to 6.",
+    "es": "Bronce, plata y oro, para ganar en los juegos 1 a 6."
+  },
+  "plus_sauvegardes": {
+    "fr": "Sauvegardes copiées avant chaque partie",
+    "en": "Saves copied before every session",
+    "es": "Partidas copiadas antes de cada sesión"
+  },
+  "plus_captures": {
+    "fr": "Captures avec F12",
+    "en": "Screenshots with F12",
+    "es": "Capturas con F12"
+  },
+  "plus_manette": {
+    "fr": "Launcher à la manette",
+    "en": "Launcher with a controller",
+    "es": "Launcher con mando"
+  },
+  "plus_plantages": {
+    "fr": "Plantages expliqués",
+    "en": "Crashes explained",
+    "es": "Cierres explicados"
+  },
+  "plus_mises_a_jour": {
+    "fr": "Mises à jour en un clic",
+    "en": "One-click updates",
+    "es": "Actualizaciones con un clic"
+  },
+  "comparaison_titre": {
+    "fr": "Avant / Après",
+    "en": "Before / After",
+    "es": "Antes / Después"
+  },
+  "comparaison_texte": {
+    "fr": "Le même endroit, sans et avec Accio.",
+    "en": "The same spot, without and with Accio.",
+    "es": "El mismo sitio, sin Accio y con Accio."
+  },
+  "comparaison_curseur": {
+    "fr": "Comparaison avant/après",
+    "en": "Before/after comparison",
+    "es": "Comparación antes/después"
+  },
+  "scene_precedente": {
+    "fr": "Scène précédente",
+    "en": "Previous scene",
+    "es": "Escena anterior"
+  },
+  "scene_suivante": {
+    "fr": "Scène suivante",
+    "en": "Next scene",
+    "es": "Escena siguiente"
+  },
+  "sans_accio": {
+    "fr": "Sans Accio",
+    "en": "Without Accio",
+    "es": "Sin Accio"
+  },
+  "avec_accio": {
+    "fr": "Avec Accio",
+    "en": "With Accio",
+    "es": "Con Accio"
+  },
+  "scene_hp1_couloir": {
+    "fr": "Couloirs de Poudlard",
+    "en": "Hogwarts corridors",
+    "es": "Pasillos de Hogwarts"
+  },
+  "scene_hp2_couloir": {
+    "fr": "Couloir aux torches",
+    "en": "The torch-lit corridor",
+    "es": "El pasillo de las antorchas"
+  },
+  "scene_hp3_couloir": {
+    "fr": "Couloir du château",
+    "en": "The castle corridor",
+    "es": "Un pasillo del castillo"
+  },
+  "scene_hp4_foret": {
+    "fr": "La Forêt interdite",
+    "en": "The Forbidden Forest",
+    "es": "El Bosque Prohibido"
+  },
+  "scene_hp5_salle_commune": {
+    "fr": "Salle commune",
+    "en": "Common room",
+    "es": "Sala común"
+  },
+  "scene_hp5_bibliotheque": {
+    "fr": "Bibliothèque",
+    "en": "Library",
+    "es": "Biblioteca"
+  },
+  "scene_hp5_chateau": {
+    "fr": "Le château",
+    "en": "The castle",
+    "es": "El castillo"
+  },
+  "scene_hp6_terrier": {
+    "fr": "Le Terrier",
+    "en": "The Burrow",
+    "es": "La Madriguera"
+  },
+  "scene_hp6_parc": {
+    "fr": "Le parc de nuit",
+    "en": "The grounds at night",
+    "es": "Los terrenos de noche"
+  },
+  "scene_hp7a_mariage": {
+    "fr": "Le mariage",
+    "en": "The wedding",
+    "es": "La boda"
+  },
+  "scene_hp7b_gringotts": {
+    "fr": "Gringotts",
+    "en": "Gringotts",
+    "es": "Gringotts"
+  },
+  "scene_qwc_defi": {
+    "fr": "Le défi de passes",
+    "en": "The passing challenge",
+    "es": "El desafío de pases"
+  },
+  "scene_qwc_stade": {
+    "fr": "Le stade",
+    "en": "The stadium",
+    "es": "El estadio"
+  },
+  "videos_titre": {
+    "fr": "Vos vidéos",
+    "en": "Your videos",
+    "es": "Tus vídeos"
+  },
+  "videos_texte": {
+    "fr": "Vous filmez les jeux Harry Potter, ou vous les jouez en live ? Montrez votre chaîne ici.",
+    "en": "Do you film the Harry Potter games, or stream them? Show your channel here.",
+    "es": "¿Grabas los juegos de Harry Potter o los juegas en directo? Enseña tu canal aquí."
+  },
+  "videos_bouton": {
+    "fr": "Apparaître ici",
+    "en": "Get featured",
+    "es": "Aparecer aquí"
+  },
+  "videos_note": {
+    "fr": "Envoyez-nous le lien sur Discord. On ajoute votre vidéo, votre nom et votre chaîne.",
+    "en": "Send us the link on Discord. We add your video, your name and your channel.",
+    "es": "Envíanos el enlace por Discord. Añadimos tu vídeo, tu nombre y tu canal."
+  },
+  "videos_vide": {
+    "fr": "Votre vidéo ici",
+    "en": "Your video here",
+    "es": "Tu vídeo aquí"
+  },
+  "videos_exemple_titre": {
+    "fr": "Le titre de votre vidéo",
+    "en": "Your video title",
+    "es": "El título de tu vídeo"
+  },
+  "videos_exemple_chaine": {
+    "fr": "Votre chaîne · exemple",
+    "en": "Your channel · example",
+    "es": "Tu canal · ejemplo"
+  },
+  "communaute_titre": {
+    "fr": "La communauté",
+    "en": "Community",
+    "es": "Comunidad"
+  },
+  "communaute_texte": {
+    "fr": "Une question sur vos jeux ou l'import ? Venez sur Discord, on répond vite.",
+    "en": "A question about your games or importing them? Come to Discord, we answer fast.",
+    "es": "¿Una duda sobre tus juegos o la importación? Ven a Discord, respondemos rápido."
+  },
+  "discord_en_ligne": {
+    "fr": "en ligne",
+    "en": "online",
+    "es": "en línea"
+  },
+  "discord_membres": {
+    "fr": "membres",
+    "en": "members",
+    "es": "miembros"
+  },
+  "discord_liste": {
+    "fr": "En ligne",
+    "en": "Online",
+    "es": "En línea"
+  },
+  "discord_bouton": {
+    "fr": "Rejoindre le Discord",
+    "en": "Join the Discord",
+    "es": "Unirse al Discord"
+  },
+  "bug_titre": {
+    "fr": "Signaler un bug",
+    "en": "Report a bug",
+    "es": "Reportar un error"
+  },
+  "bug_texte": {
+    "fr": "Décrivez-le sur GitHub, avec une capture si possible.",
+    "en": "Describe it on GitHub, with a screenshot if you can.",
+    "es": "Descríbelo en GitHub, con una captura si puedes."
+  },
+  "captures_titre": {
+    "fr": "Partager vos captures",
+    "en": "Share your screenshots",
+    "es": "Compartir tus capturas"
+  },
+  "captures_texte": {
+    "fr": "Dans #accio-medias sur Discord. En les postant, vous acceptez qu'elles soient affichées ici avec votre pseudo.",
+    "en": "In #accio-medias on Discord. By posting them, you agree to have them shown here with your username.",
+    "es": "En #accio-medias, en Discord. Al publicarlas, aceptas que se muestren aquí con tu nombre de usuario."
+  },
+  "idee_titre": {
+    "fr": "Proposer une idée",
+    "en": "Suggest an idea",
+    "es": "Proponer una idea"
+  },
+  "idee_texte": {
+    "fr": "Une option vous manque ? Dites-le sur GitHub.",
+    "en": "Is an option missing? Say so on GitHub.",
+    "es": "¿Echas en falta una opción? Dilo en GitHub."
+  },
+  "traduire_titre": {
+    "fr": "Traduire le launcher",
+    "en": "Translate the launcher",
+    "es": "Traducir el launcher"
+  },
+  "traduire_texte": {
+    "fr": "Ajoutez votre langue, ou corrigez une phrase.",
+    "en": "Add your language, or fix a sentence.",
+    "es": "Añade tu idioma o corrige una frase."
+  },
+  "dessiner_titre": {
+    "fr": "Dessiner pour Accio",
+    "en": "Draw for Accio",
+    "es": "Dibujar para Accio"
+  },
+  "dessiner_texte": {
+    "fr": "Jaquettes, cartes de sorciers, écrans de chargement : votre nom est affiché avec.",
+    "en": "Covers, wizard cards, loading screens: your name is shown with them.",
+    "es": "Portadas, cromos de magos, pantallas de carga: tu nombre aparece con ellos."
+  },
+  "faq_titre": {
+    "fr": "Questions fréquentes",
+    "en": "FAQ",
+    "es": "Preguntas frecuentes"
+  },
+  "faq_installer_q": {
+    "fr": "Comment installer les jeux ?",
+    "en": "How do I install the games?",
+    "es": "¿Cómo se instalan los juegos?"
+  },
+  "faq_installer_r": {
+    "fr": "Avec votre copie : le CD ou DVD, une image ISO, une archive ou un jeu déjà installé. Si ça coince, demandez sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, on répond vite.",
+    "en": "From your own copy: the CD or DVD, an ISO image, an archive or a game that’s already installed. If you get stuck, ask on <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, we reply fast.",
+    "es": "Con tu copia: el CD o DVD, una imagen ISO, un archivo comprimido o un juego ya instalado. Si te atascas, pregunta en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, respondemos rápido."
+  },
+  "faq_legal_q": {
+    "fr": "C'est légal ?",
+    "en": "Is it legal?",
+    "es": "¿Es legal?"
+  },
+  "faq_legal_r": {
+    "fr": "Les jeux appartiennent à Warner Bros. et Electronic Arts, et vous devez en posséder une copie légale. Accio ne fait que les correctifs et part de votre copie, et le projet n'est lié à aucun des deux.",
+    "en": "The games belong to Warner Bros. and Electronic Arts, and you need to own a legal copy of them. Accio only makes the fixes and starts from your copy, and the project isn’t linked to either.",
+    "es": "Los juegos pertenecen a Warner Bros. y Electronic Arts, y necesitas una copia legal. Accio solo hace las correcciones y parte de tu copia, y el proyecto no está vinculado a ninguna de las dos."
+  },
+  "faq_sur_q": {
+    "fr": "C'est sûr ?",
+    "en": "Is it safe?",
+    "es": "¿Es seguro?"
+  },
+  "faq_sur_r": {
+    "fr": "Le code est public sur GitHub, et le launcher se télécharge directement de là. Chaque version passe par VirusTotal, et le lien de l'analyse est dans les notes de version. Aucune donnée n'est collectée.",
+    "en": "The code is public on GitHub, and the launcher downloads straight from there. Every version is scanned by VirusTotal, and the report is linked in the release notes. No data is collected.",
+    "es": "El código es público en GitHub, y el launcher se descarga directamente de ahí. Cada versión se analiza con VirusTotal, y el enlace está en las notas de la versión. No se recopila ningún dato."
+  },
+  "faq_avertissement_q": {
+    "fr": "Windows affiche un avertissement ?",
+    "en": "Why does Windows show a warning?",
+    "es": "¿Por qué Windows muestra una advertencia?"
+  },
+  "faq_avertissement_r": {
+    "fr": "C'est normal. Pour l'éviter, il faudrait un certificat à plusieurs centaines d'euros par an, et Accio est gratuit. Cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.",
+    "en": "That’s normal. Avoiding it takes a certificate that costs several hundred euros a year, and Accio is free. Click <em>More info</em>, then <em>Run anyway</em>.",
+    "es": "Es normal. Para evitarlo haría falta un certificado de varios cientos de euros al año, y Accio es gratis. Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>."
+  },
+  "faq_configuration_q": {
+    "fr": "Quelle configuration ?",
+    "en": "What do I need?",
+    "es": "¿Qué necesito para jugar?"
+  },
+  "faq_configuration_r": {
+    "fr": "Windows 10 ou 11 en 64 bits, ou Linux. 8 Go de mémoire et une carte graphique avec 2 Go. On teste surtout sous Windows 11 et Bazzite.",
+    "en": "64-bit Windows 10 or 11, or Linux. 8 GB of RAM and a graphics card with 2 GB. We mostly test on Windows 11 and Bazzite.",
+    "es": "Windows 10 u 11 de 64 bits, o Linux. 8 GB de RAM y una tarjeta gráfica con 2 GB. Probamos sobre todo en Windows 11 y Bazzite."
+  },
+  "faq_linux_q": {
+    "fr": "Et sur Linux ou Steam Deck ?",
+    "en": "What about Linux or Steam Deck?",
+    "es": "¿Y en Linux o Steam Deck?"
+  },
+  "faq_linux_r": {
+    "fr": "Les neuf jeux ont été essayés sous Linux et fonctionnent. On s'occupe surtout de Bazzite. On n'a pas encore testé sur Steam Deck : dites-nous sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> ce que ça donne. Pour l'installation, suivez le <a href=\"https://github.com/ludvdber/AccioLauncher#linux--bazzite\" target=\"_blank\" rel=\"noopener\">guide Linux</a>.",
+    "en": "All nine games have been tried on Linux and work. We mostly focus on Bazzite. We haven’t tested on Steam Deck yet: tell us on <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> how it goes. To install it, follow the <a href=\"https://github.com/ludvdber/AccioLauncher#linux--bazzite\" target=\"_blank\" rel=\"noopener\">Linux guide</a>.",
+    "es": "Los nueve juegos se han probado en Linux y funcionan. Nos centramos sobre todo en Bazzite. Aún no lo hemos probado en Steam Deck: cuéntanos en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> qué tal va. Para instalarlo, sigue la <a href=\"https://github.com/ludvdber/AccioLauncher#linux--bazzite\" target=\"_blank\" rel=\"noopener\">guía para Linux</a>."
+  },
+  "soutien_titre": {
+    "fr": "Soutenir le projet",
+    "en": "Support the project",
+    "es": "Apoya el proyecto"
+  },
+  "soutien_texte": {
+    "fr": "Accio est fait par une seule personne, sur son temps libre. Si le launcher vous plaît, vous pouvez offrir un café.",
+    "en": "Accio is made by one person in their spare time. If you like the launcher, you can buy them a coffee.",
+    "es": "Accio lo hace una sola persona en su tiempo libre. Si te gusta el launcher, puedes invitar a un café."
+  },
+  "soutien_dons": {
+    "fr": "Les dons paient les noms de domaine, l'hébergement et les sauvegardes d'Accio et des autres projets gratuits. Ils ne paient aucun jeu.",
+    "en": "Donations pay for the domain names, hosting and backups of Accio and the other free projects. They don’t pay for any game.",
+    "es": "Las donaciones pagan los dominios, el alojamiento y las copias de seguridad de Accio y de los demás proyectos gratuitos. No pagan ningún juego."
+  },
+  "soutien_kofi": {
+    "fr": "Offrir un café sur Ko-fi",
+    "en": "Buy me a coffee on Ko-fi",
+    "es": "Invítame a un café en Ko-fi"
+  },
+  "soutien_etoile": {
+    "fr": "Une étoile sur GitHub",
+    "en": "Star it on GitHub",
+    "es": "Una estrella en GitHub"
+  },
+  "soutien_piece": {
+    "fr": "Lancer la pièce",
+    "en": "Flip the coin",
+    "es": "Lanzar la moneda"
+  },
+  "fin_titre": {
+    "fr": "Prêt à rejouer ?",
+    "en": "Ready to play again?",
+    "es": "¿Listo para volver a jugar?"
+  },
+  "pied_source": {
+    "fr": "Code source sur <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">GitHub</a> · licence GNU GPL v3.",
+    "en": "Source code on <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">GitHub</a> · GNU GPL v3 licence.",
+    "es": "Código fuente en <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">GitHub</a> · licencia GNU GPL v3."
+  },
+  "pied_launcher": {
+    "fr": "Le launcher",
+    "en": "The launcher",
+    "es": "El launcher"
+  },
+  "pied_bug": {
+    "fr": "Signaler un bug",
+    "en": "Report a bug",
+    "es": "Reportar un error"
+  },
+  "pied_marques": {
+    "fr": "Accio Launcher est un projet communautaire indépendant, non affilié à Warner Bros. Entertainment Inc. ou Electronic Arts Inc. Harry Potter™ est une marque déposée de Warner Bros. Entertainment Inc. © Wizarding World.",
+    "en": "Accio Launcher is an independent community project, not affiliated with Warner Bros. Entertainment Inc. or Electronic Arts Inc. Harry Potter™ is a registered trademark of Warner Bros. Entertainment Inc. © Wizarding World.",
+    "es": "Accio Launcher es un proyecto comunitario independiente, no afiliado a Warner Bros. Entertainment Inc. ni a Electronic Arts Inc. Harry Potter™ es una marca registrada de Warner Bros. Entertainment Inc. © Wizarding World."
+  },
+  "pied_licence": {
+    "fr": "Ce logiciel est fourni gratuitement, en l'état. Les jeux doivent être possédés légalement par l'utilisateur.",
+    "en": "This software is provided free of charge and as is. Users must legally own the games they install.",
+    "es": "Este software se ofrece gratis y tal cual. Cada usuario debe tener legalmente los juegos que instala."
+  },
+  "maraudeur": {
+    "fr": "Je jure solennellement que mes intentions sont mauvaises.",
+    "en": "I solemnly swear that I am up to no good.",
+    "es": "Juro solemnemente que mis intenciones no son buenas."
+  },
+  "maraudeur_fin": {
+    "fr": "Méfait accompli.",
+    "en": "Mischief managed.",
+    "es": "Travesura realizada."
+  },
+  "notes_version": {
+    "fr": "Notes de version",
+    "en": "Release notes",
+    "es": "Notas de la versión"
+  },
+  "gratuit": {
+    "fr": "Gratuit et open source",
+    "en": "Free and open source",
+    "es": "Gratis y de código abierto"
+  },
+  "telechargements": {
+    "fr": "téléchargements",
+    "en": "downloads",
+    "es": "descargas"
+  },
+  "choix_langue": {
+    "fr": "Langue",
+    "en": "Language",
+    "es": "Idioma"
+  },
+  "famille_c": {
+    "fr": "Commandes",
+    "en": "Controls",
+    "es": "Controles"
+  },
+  "famille_i": {
+    "fr": "Image",
+    "en": "Picture",
+    "es": "Imagen"
+  },
+  "famille_f": {
+    "fr": "Fluidité",
+    "en": "Performance",
+    "es": "Fluidez"
+  },
+  "famille_p": {
+    "fr": "En plus",
+    "en": "Extras",
+    "es": "Extras"
+  },
+  "marque_o": {
+    "fr": "au choix",
+    "en": "optional",
+    "es": "opcional"
+  },
+  "marque_b": {
+    "fr": "en test",
+    "en": "in testing",
+    "es": "en pruebas"
+  },
+  "discord_joue": {
+    "fr": "Joue à ",
+    "en": "Playing ",
+    "es": "Jugando a "
+  },
+  "discord_online": {
+    "fr": "En ligne",
+    "en": "Online",
+    "es": "En línea"
+  },
+  "discord_idle": {
+    "fr": "Absent",
+    "en": "Idle",
+    "es": "Ausente"
+  },
+  "discord_dnd": {
+    "fr": "Ne pas déranger",
+    "en": "Do not disturb",
+    "es": "No molestar"
+  },
+  "accroche_2": {
+    "fr": "Une image plus nette.",
+    "en": "A sharper picture.",
+    "es": "Una imagen más nítida."
+  },
+  "accroche_3": {
+    "fr": "Vos manettes reconnues.",
+    "en": "Your controllers recognised.",
+    "es": "Tus mandos reconocidos."
+  },
+  "accroche_4": {
+    "fr": "Vos sauvegardes à l'abri.",
+    "en": "Your saves kept safe.",
+    "es": "Tus partidas a salvo."
+  },
+  "image_catalogue": {
+    "fr": "Le launcher Accio, avec ses neuf jeux",
+    "en": "The Accio launcher and its nine games",
+    "es": "El launcher Accio con sus nueve juegos"
+  },
+  "image_import": {
+    "fr": "L'écran pour apporter votre copie d'un jeu",
+    "en": "The screen where you bring your own copy of a game",
+    "es": "La pantalla para usar tu copia de un juego"
+  },
+  "image_reglages": {
+    "fr": "Les réglages d'image d'un jeu",
+    "en": "A game's picture settings",
+    "es": "Los ajustes de imagen de un juego"
+  },
+  "image_personnages": {
+    "fr": "Harry, Ron, Hermione, Dumbledore et Hagrid, modèles 3D des jeux",
+    "en": "Harry, Ron, Hermione, Dumbledore and Hagrid, 3D models from the games",
+    "es": "Harry, Ron, Hermione, Dumbledore y Hagrid, modelos 3D de los juegos"
+  },
+  "image_folio": {
+    "fr": "Le folio d'une partie",
+    "en": "The folio of a save",
+    "es": "El folio de una partida"
+  },
+  "page_titre": {
+    "fr": "Jouer aux 9 jeux Harry Potter sur PC | Accio Launcher",
+    "en": "Play all 9 Harry Potter PC games on Windows 11 | Accio Launcher",
+    "es": "Jugar a los 9 juegos de Harry Potter en PC | Accio Launcher"
+  },
+  "page_description": {
+    "fr": "Rejouez aux 9 jeux Harry Potter PC (2001-2011) sur Windows 10, 11 et Linux. Grand écran jusqu'en 4K, manettes Xbox et PlayStation. Gratuit et open source.",
+    "en": "Play the 9 Harry Potter PC games (2001-2011) on Windows 10, 11 and Linux. Widescreen up to 4K, Xbox and PlayStation controllers. Free and open source.",
+    "es": "Vuelve a jugar a los 9 juegos de Harry Potter para PC (2001-2011) en Windows 10, 11 y Linux. Pantalla ancha hasta 4K, mandos Xbox y PlayStation. Gratis."
+  },
+  "partage_titre": {
+    "fr": "Accio Launcher : les 9 jeux Harry Potter sur PC",
+    "en": "Accio Launcher: the 9 Harry Potter PC games",
+    "es": "Accio Launcher: los 9 juegos de Harry Potter en PC"
+  },
+  "partage_image": {
+    "fr": "Accio Launcher : les jaquettes des 9 jeux Harry Potter PC",
+    "en": "Accio Launcher: the covers of the 9 Harry Potter PC games",
+    "es": "Accio Launcher: las portadas de los 9 juegos de Harry Potter para PC"
+  },
+  "atelier_titre": {
+    "fr": "L'atelier",
+    "en": "The workshop",
+    "es": "El taller"
+  },
+  "atelier_lead": {
+    "fr": "Les neuf jeux ont plus de quinze ans, et leurs images aussi. L'atelier liste ce que des artistes peuvent refaire : jaquettes, bandes-annonces, cartes, textures, vidéos. Une œuvre retenue entre dans le launcher ou dans le jeu, avec votre nom.",
+    "en": "The nine games are more than fifteen years old, and so are their images. The workshop lists what artists can remake: covers, trailers, cards, textures, videos. A piece we use goes into the launcher or the game, with your name on it.",
+    "es": "Los nueve juegos tienen más de quince años, y sus imágenes también. El taller reúne lo que los artistas pueden rehacer: portadas, tráileres, cromos, texturas, vídeos. Una obra elegida entra en el launcher o en el juego, con tu nombre."
+  },
+  "atelier_comment": {
+    "fr": "Comment participer",
+    "en": "How to take part",
+    "es": "Cómo participar"
+  },
+  "atelier_etape1": {
+    "fr": "Choisissez un besoin dans la liste ci-dessous, ou proposez le vôtre.",
+    "en": "Pick a need from the list below, or suggest your own.",
+    "es": "Elige una necesidad de la lista de abajo, o propón la tuya."
+  },
+  "atelier_etape2": {
+    "fr": "Annoncez-le dans le salon #accio-medias du Discord avant de commencer, pour que deux personnes ne fassent pas le même travail.",
+    "en": "Say so in the #accio-medias channel on Discord before you start, so two people don’t do the same work.",
+    "es": "Avísalo en el canal #accio-medias del Discord antes de empezar, para que dos personas no hagan el mismo trabajo."
+  },
+  "atelier_etape3": {
+    "fr": "Postez-y le fichier fini, aux formats indiqués. S'il est retenu, il arrive avec une mise à jour et votre nom figure dans les crédits.",
+    "en": "Post the finished file there, in the formats given. If it is used, it ships with an update and your name goes in the credits.",
+    "es": "Publica allí el archivo terminado, en los formatos indicados. Si se elige, llega con una actualización y tu nombre aparece en los créditos."
+  },
+  "atelier_discord": {
+    "fr": "Rejoindre le Discord",
+    "en": "Join the Discord",
+    "es": "Unirse al Discord"
+  },
+  "atelier_droits": {
+    "fr": "Vos droits",
+    "en": "Your rights",
+    "es": "Tus derechos"
+  },
+  "atelier_droits1": {
+    "fr": "Vous restez l'auteur de votre œuvre. En l'envoyant, vous acceptez qu'elle soit publiée sous licence <a href=\"https://creativecommons.org/licenses/by/4.0/deed.fr\" target=\"_blank\" rel=\"noopener\">Creative Commons Attribution 4.0</a> : le projet peut l'utiliser, l'adapter et la distribuer, toujours avec votre nom.",
+    "en": "You remain the author of your work. By sending it, you agree that it is published under the <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons Attribution 4.0</a> licence: the project may use it, adapt it and distribute it, always with your name.",
+    "es": "Sigues siendo el autor de tu obra. Al enviarla, aceptas que se publique bajo la licencia <a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Creative Commons Atribución 4.0</a>: el proyecto puede usarla, adaptarla y distribuirla, siempre con tu nombre."
+  },
+  "atelier_droits2": {
+    "fr": "N'envoyez que ce que vous avez créé vous-même : pas d'extraits des films, pas d'images prises ailleurs. Le projet est gratuit et bénévole, les contributions ne sont pas rémunérées.",
+    "en": "Only send what you made yourself: no clips from the films, no images taken from elsewhere. The project is free and run by volunteers; contributions are not paid.",
+    "es": "Envía solo lo que hayas creado tú: nada de fragmentos de las películas ni de imágenes sacadas de otro sitio. El proyecto es gratuito y voluntario; las contribuciones no se pagan."
+  },
+  "atelier_cherche": {
+    "fr": "Ce qu'on cherche",
+    "en": "What we need",
+    "es": "Lo que buscamos"
+  },
+  "atelier_charge": {
+    "fr": "Chargement de la liste…",
+    "en": "Loading the list…",
+    "es": "Cargando la lista…"
+  },
+  "atelier_retour": {
+    "fr": "Retour à l'accueil",
+    "en": "Back to the home page",
+    "es": "Volver al inicio"
+  },
+  "atelier_legal": {
+    "fr": "Accio Launcher est un projet communautaire indépendant, non affilié à Warner Bros. Entertainment Inc. ou Electronic Arts Inc. Harry Potter™ est une marque déposée de Warner Bros. Entertainment Inc.",
+    "en": "Accio Launcher is an independent community project, not affiliated with Warner Bros. Entertainment Inc. or Electronic Arts Inc. Harry Potter™ is a trademark of Warner Bros. Entertainment Inc.",
+    "es": "Accio Launcher es un proyecto comunitario independiente, sin relación con Warner Bros. Entertainment Inc. ni con Electronic Arts Inc. Harry Potter™ es una marca registrada de Warner Bros. Entertainment Inc."
+  },
+  "atelier_etat_cherche": {
+    "fr": "Recherché",
+    "en": "Wanted",
+    "es": "Se busca"
+  },
+  "atelier_etat_cours": {
+    "fr": "En cours",
+    "en": "In progress",
+    "es": "En curso"
+  },
+  "atelier_etat_fait": {
+    "fr": "Fait",
+    "en": "Done",
+    "es": "Hecho"
+  },
+  "atelier_etat_auto": {
+    "fr": "Toutes les jaquettes et tous les fonds des neuf jeux.",
+    "en": "Every cover and background of the nine games.",
+    "es": "Todas las portadas y fondos de los nueve juegos."
+  },
+  "atelier_etat_echec": {
+    "fr": "La liste n’a pas pu être chargée. Elle est aussi dans le launcher et sur le Discord.",
+    "en": "The list could not be loaded. It is also in the launcher and on Discord.",
+    "es": "No se pudo cargar la lista. También está en el launcher y en el Discord."
+  },
+  "atelier_page_titre": {
+    "fr": "L'atelier : dessinez pour les jeux Harry Potter PC | Accio Launcher",
+    "en": "The workshop: make art for the Harry Potter PC games | Accio Launcher",
+    "es": "El taller: dibuja para los juegos de Harry Potter de PC | Accio"
+  },
+  "atelier_page_description": {
+    "fr": "Ce que des artistes peuvent refaire pour les neuf jeux Harry Potter PC : jaquettes, bandes-annonces, cartes, textures, vidéos.",
+    "en": "What artists can remake for the nine Harry Potter PC games: covers, trailers, cards, textures, videos.",
+    "es": "Lo que los artistas pueden rehacer para los nueve juegos de Harry Potter de PC: portadas, tráileres, cromos, texturas, vídeos."
+  }
+}

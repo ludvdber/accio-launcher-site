@@ -1,0 +1,1331 @@
+[
+  {
+    "jeux": [
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "c",
+    "marque": "o",
+    "icone": "souris",
+    "titre": {
+      "fr": "Sorts à la suite en tenant le clic",
+      "en": "Hold the button to keep casting",
+      "es": "Hechizos seguidos al mantener el clic"
+    },
+    "texte": {
+      "fr": "Gardez le clic gauche ou la gâchette droite enfoncés. Plus besoin de cliquer à chaque sort.",
+      "en": "Keep the left click or right trigger held down. No more clicking for every spell.",
+      "es": "Mantén pulsado el clic izquierdo o el gatillo derecho. Ya no hay que hacer clic en cada hechizo."
+    }
+  },
+  {
+    "jeux": [
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "c",
+    "icone": "souris",
+    "titre": {
+      "fr": "Souris stable",
+      "en": "Steady mouse",
+      "es": "Ratón estable"
+    },
+    "texte": {
+      "fr": "La même vitesse, quel que soit le nombre d'images par seconde.",
+      "en": "The same speed whatever the frame rate.",
+      "es": "La misma velocidad con cualquier tasa de imágenes."
+    }
+  },
+  {
+    "jeux": [
+      "hp1"
+    ],
+    "famille": "c",
+    "icone": "manette",
+    "titre": {
+      "fr": "Jouable à la manette",
+      "en": "Playable with a controller",
+      "es": "Se juega con mando"
+    },
+    "texte": {
+      "fr": "Xbox ou PlayStation, même sur le balai.",
+      "en": "Xbox or PlayStation, even on the broom.",
+      "es": "Xbox o PlayStation, incluso en la escoba."
+    }
+  },
+  {
+    "jeux": [
+      "hp2",
+      "hp3"
+    ],
+    "famille": "c",
+    "icone": "manette",
+    "titre": {
+      "fr": "Jouable à la manette",
+      "en": "Playable with a controller",
+      "es": "Se juega con mando"
+    },
+    "texte": {
+      "fr": "Xbox ou PlayStation, avec les mêmes boutons au même endroit.",
+      "en": "Xbox or PlayStation, with the same buttons in the same place.",
+      "es": "Xbox o PlayStation, con los mismos botones en el mismo sitio."
+    }
+  },
+  {
+    "jeux": [
+      "hp2"
+    ],
+    "famille": "c",
+    "icone": "souris",
+    "titre": {
+      "fr": "Viser en marchant",
+      "en": "Aim while walking",
+      "es": "Apuntar andando"
+    },
+    "texte": {
+      "fr": "À la manette, Harry avance pendant que vous chargez un sort.",
+      "en": "With a controller, Harry keeps moving while you charge a spell.",
+      "es": "Con mando, Harry avanza mientras cargas un hechizo."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "c",
+    "icone": "manette",
+    "titre": {
+      "fr": "Manettes Xbox et PlayStation",
+      "en": "Xbox and PlayStation controllers",
+      "es": "Mandos Xbox y PlayStation"
+    },
+    "texte": {
+      "fr": "Reconnues sans rien installer.",
+      "en": "Recognised with nothing to install.",
+      "es": "Reconocidos sin instalar nada."
+    }
+  },
+  {
+    "jeux": [
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "c",
+    "icone": "manette",
+    "titre": {
+      "fr": "Manettes Xbox et PlayStation",
+      "en": "Xbox and PlayStation controllers",
+      "es": "Mandos Xbox y PlayStation"
+    },
+    "texte": {
+      "fr": "Sur PlayStation, la barre lumineuse prend les couleurs de votre maison.",
+      "en": "On PlayStation, the light bar takes your house colours.",
+      "es": "En PlayStation, la barra luminosa toma los colores de tu casa."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "c",
+    "marque": "o",
+    "icone": "clavier",
+    "titre": {
+      "fr": "ZQSD et sorts à la souris",
+      "en": "WASD and spells on the mouse",
+      "es": "WASD y hechizos con el ratón"
+    },
+    "texte": {
+      "fr": "Chaque touche se change.",
+      "en": "Every key can be changed.",
+      "es": "Todas las teclas se pueden cambiar."
+    }
+  },
+  {
+    "jeux": [
+      "hp5"
+    ],
+    "famille": "c",
+    "marque": "b",
+    "icone": "vue",
+    "titre": {
+      "fr": "Caméra fluide",
+      "en": "Smooth camera",
+      "es": "Cámara fluida"
+    },
+    "texte": {
+      "fr": "La souris est lue 62 fois par seconde au lieu de 20.",
+      "en": "The mouse is read 62 times a second instead of 20.",
+      "es": "El ratón se lee 62 veces por segundo en lugar de 20."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "c",
+    "marque": "b",
+    "icone": "vue",
+    "titre": {
+      "fr": "Caméra qui ne tourne plus seule",
+      "en": "Camera that stays put",
+      "es": "Cámara que no gira sola"
+    },
+    "texte": {
+      "fr": "Seuls la souris et le stick droit tournent la vue.",
+      "en": "Only the mouse and right stick turn the view.",
+      "es": "Solo el ratón y el stick derecho mueven la vista."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "c",
+    "icone": "clavier",
+    "titre": {
+      "fr": "Clavier prêt dès le lancement",
+      "en": "Keyboard ready at launch",
+      "es": "Teclado listo al arrancar"
+    },
+    "texte": {
+      "fr": "Le jeu l'ignorait parfois jusqu'à un Alt+Tab.",
+      "en": "The game sometimes ignored it until you pressed Alt+Tab.",
+      "es": "A veces el juego lo ignoraba hasta hacer Alt+Tab."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "i",
+    "icone": "ecran",
+    "titre": {
+      "fr": "À la définition de votre écran",
+      "en": "At your screen's resolution",
+      "es": "A la resolución de tu pantalla"
+    },
+    "texte": {
+      "fr": "En 16:9, jusqu'en 4K. Le jeu date des écrans carrés.",
+      "en": "In 16:9, up to 4K. The game was made for square screens.",
+      "es": "En 16:9, hasta 4K. El juego es de la época de las pantallas cuadradas."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "i",
+    "icone": "ecran",
+    "titre": {
+      "fr": "En 16:9 et en 1920×1080",
+      "en": "16:9 at 1920×1080",
+      "es": "En 16:9 y 1920×1080"
+    },
+    "texte": {
+      "fr": "Vidéos d'introduction comprises.",
+      "en": "Intro videos included.",
+      "es": "Con los vídeos de introducción."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "i",
+    "icone": "ecran",
+    "titre": {
+      "fr": "Au format de votre écran",
+      "en": "Fits your screen",
+      "es": "Al formato de tu pantalla"
+    },
+    "texte": {
+      "fr": "Le jeu restait en 4:3, même sur un écran large.",
+      "en": "The game stayed in 4:3, even on a wide screen.",
+      "es": "El juego se quedaba en 4:3 incluso en pantallas anchas."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "film",
+    "titre": {
+      "fr": "Textes et films sans étirement",
+      "en": "Text and films keep their shape",
+      "es": "Textos y vídeos sin estirar"
+    },
+    "texte": {
+      "fr": "Les icônes aussi gardent leur forme.",
+      "en": "So do the icons.",
+      "es": "Los iconos también conservan su forma."
+    }
+  },
+  {
+    "jeux": [
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "icone": "ecran",
+    "titre": {
+      "fr": "Net jusqu'en 4K",
+      "en": "Sharp up to 4K",
+      "es": "Nítido hasta 4K"
+    },
+    "texte": {
+      "fr": "Et même au-delà : le jeu peut être dessiné plus grand que votre écran.",
+      "en": "And beyond: the game can be drawn larger than your screen.",
+      "es": "Y más: el juego puede dibujarse más grande que tu pantalla."
+    }
+  },
+  {
+    "jeux": [
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "icone": "couches",
+    "titre": {
+      "fr": "Trois qualités toutes prêtes",
+      "en": "Three ready-made quality levels",
+      "es": "Tres calidades ya preparadas"
+    },
+    "texte": {
+      "fr": "Légère, Équilibrée ou Maximale, selon votre PC.",
+      "en": "Light, Balanced or Maximum, to suit your PC.",
+      "es": "Ligera, Equilibrada o Máxima, según tu PC."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "i",
+    "icone": "texte",
+    "titre": {
+      "fr": "Texte redessiné",
+      "en": "Redrawn text",
+      "es": "Texto redibujado"
+    },
+    "texte": {
+      "fr": "Lisible sur un grand écran. Vous choisissez sa taille.",
+      "en": "Readable on a big screen. You choose its size.",
+      "es": "Legible en una pantalla grande. Tú eliges el tamaño."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "i",
+    "icone": "texte",
+    "titre": {
+      "fr": "Texte agrandi",
+      "en": "Larger text",
+      "es": "Texto más grande"
+    },
+    "texte": {
+      "fr": "Lisible sur les écrans d'aujourd'hui.",
+      "en": "Readable on today's screens.",
+      "es": "Legible en las pantallas actuales."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "icone": "contours",
+    "titre": {
+      "fr": "Contours lissés",
+      "en": "Smooth edges",
+      "es": "Bordes suavizados"
+    },
+    "texte": {
+      "fr": "Moins de bords en escalier.",
+      "en": "Fewer jagged lines.",
+      "es": "Menos líneas dentadas."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "icone": "perspective",
+    "titre": {
+      "fr": "Textures nettes au loin",
+      "en": "Sharp textures in the distance",
+      "es": "Texturas nítidas a lo lejos"
+    },
+    "texte": {
+      "fr": "Les sols et les murs restent lisibles jusqu'au fond.",
+      "en": "Floors and walls stay clear all the way back.",
+      "es": "Suelos y paredes se ven bien hasta el fondo."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "i",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Ombres, reflets et relief",
+      "en": "Shadows, reflections and depth",
+      "es": "Sombras, reflejos y relieve"
+    },
+    "texte": {
+      "fr": "Ajoutés aux décors d'origine.",
+      "en": "Added to the original scenery.",
+      "es": "Añadidos a los decorados originales."
+    }
+  },
+  {
+    "jeux": [
+      "hp2"
+    ],
+    "famille": "i",
+    "icone": "boite",
+    "titre": {
+      "fr": "Détail des objets au maximum",
+      "en": "Object detail at maximum",
+      "es": "Detalle de objetos al máximo"
+    },
+    "texte": {
+      "fr": "Il était bloqué deux crans plus bas.",
+      "en": "It was stuck two notches lower.",
+      "es": "Estaba bloqueado dos niveles por debajo."
+    }
+  },
+  {
+    "jeux": [
+      "hp2"
+    ],
+    "famille": "i",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Lumos en douceur",
+      "en": "Smoother Lumos",
+      "es": "Lumos más suave"
+    },
+    "texte": {
+      "fr": "Les murs qui cachent un passage s'effacent progressivement.",
+      "en": "Walls hiding a passage fade away gradually.",
+      "es": "Las paredes que ocultan un pasadizo se desvanecen poco a poco."
+    }
+  },
+  {
+    "jeux": [
+      "hp5",
+      "hp6"
+    ],
+    "famille": "i",
+    "icone": "boite",
+    "titre": {
+      "fr": "Visages détaillés de loin",
+      "en": "Detailed faces at a distance",
+      "es": "Caras detalladas de lejos"
+    },
+    "texte": {
+      "fr": "Le jeu les simplifiait à quelques mètres.",
+      "en": "The game simplified them a few metres away.",
+      "es": "El juego las simplificaba a pocos metros."
+    }
+  },
+  {
+    "jeux": [
+      "hp5",
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Ombres plus fines et plus douces",
+      "en": "Finer, softer shadows",
+      "es": "Sombras más finas y suaves"
+    },
+    "texte": {
+      "fr": "Vous réglez leur netteté.",
+      "en": "You set how sharp they are.",
+      "es": "Tú ajustas su nitidez."
+    }
+  },
+  {
+    "jeux": [
+      "hp4",
+      "hp5",
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Ombres de contact",
+      "en": "Contact shadows",
+      "es": "Sombras de contacto"
+    },
+    "texte": {
+      "fr": "Les personnages et les objets sont mieux posés dans le décor.",
+      "en": "Characters and objects sit better in the scene.",
+      "es": "Personajes y objetos quedan mejor asentados en la escena."
+    }
+  },
+  {
+    "jeux": [
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Halo, rayons de lumière et couleurs",
+      "en": "Glow, light rays and colours",
+      "es": "Halo, rayos de luz y colores"
+    },
+    "texte": {
+      "fr": "Chaque effet se règle, ou se coupe.",
+      "en": "Adjust each effect, or turn it off.",
+      "es": "Cada efecto se ajusta o se quita."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "image",
+    "titre": {
+      "fr": "Un décor qui va plus loin",
+      "en": "Scenery that reaches further",
+      "es": "Un decorado que llega más lejos"
+    },
+    "texte": {
+      "fr": "Feuillage, effets, petits objets et horizon.",
+      "en": "Foliage, effects, small objects and horizon.",
+      "es": "Follaje, efectos, objetos pequeños y horizonte."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Un ciel bleu, ou à l'heure de votre PC",
+      "en": "A blue sky, or one that follows your clock",
+      "es": "Un cielo azul, o a la hora de tu PC"
+    },
+    "texte": {
+      "fr": "Vous pouvez aussi choisir l'heure, ou la couleur.",
+      "en": "You can also pick the time, or the colour.",
+      "es": "También puedes elegir la hora o el color."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "soleil",
+    "titre": {
+      "fr": "Sans le brouillard au loin",
+      "en": "No more distant fog",
+      "es": "Sin la niebla del fondo"
+    },
+    "texte": {
+      "fr": "Les collines redeviennent nettes.",
+      "en": "The hills are clear again.",
+      "es": "Las colinas vuelven a verse nítidas."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "b",
+    "icone": "perspective",
+    "titre": {
+      "fr": "Textures HD",
+      "en": "HD textures",
+      "es": "Texturas HD"
+    },
+    "texte": {
+      "fr": "Un pack à prendre sur le Discord.",
+      "en": "A pack you can get on the Discord.",
+      "es": "Un paquete disponible en el Discord."
+    }
+  },
+  {
+    "jeux": [
+      "hp4",
+      "hp5",
+      "qwc"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "vue",
+    "titre": {
+      "fr": "Champ de vision réglable",
+      "en": "Adjustable field of view",
+      "es": "Campo de visión ajustable"
+    },
+    "texte": {
+      "fr": "Pour voir plus large.",
+      "en": "To see more of the scene.",
+      "es": "Para ver más."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "i",
+    "marque": "o",
+    "icone": "vue",
+    "titre": {
+      "fr": "Champ de vision réglable",
+      "en": "Adjustable field of view",
+      "es": "Campo de visión ajustable"
+    },
+    "texte": {
+      "fr": "Il se resserre quand Harry court.",
+      "en": "It narrows when Harry runs.",
+      "es": "Se estrecha cuando Harry corre."
+    }
+  },
+  {
+    "jeux": [
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "i",
+    "icone": "vue",
+    "titre": {
+      "fr": "Champ de vision corrigé",
+      "en": "Fixed field of view",
+      "es": "Campo de visión corregido"
+    },
+    "texte": {
+      "fr": "L'image n'est plus coupée sur un écran large.",
+      "en": "The picture suits a wide screen.",
+      "es": "La imagen se adapta a una pantalla ancha."
+    }
+  },
+  {
+    "jeux": [
+      "hp5",
+      "hp6"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "Jusqu'à 144 images par seconde",
+      "en": "Up to 144 frames per second",
+      "es": "Hasta 144 imágenes por segundo"
+    },
+    "texte": {
+      "fr": "Au lieu de 30.",
+      "en": "Instead of 30.",
+      "es": "En lugar de 30."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "Jusqu'à 144 images par seconde",
+      "en": "Up to 144 frames per second",
+      "es": "Hasta 144 imágenes por segundo"
+    },
+    "texte": {
+      "fr": "Avec un mouvement régulier.",
+      "en": "With even motion.",
+      "es": "Con un movimiento regular."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "60 images par seconde, tenues",
+      "en": "A steady 60 frames per second",
+      "es": "60 imágenes por segundo estables"
+    },
+    "texte": {
+      "fr": "Au-delà, le jeu se dérègle.",
+      "en": "Any higher and the game goes wrong.",
+      "es": "Por encima, el juego se descontrola."
+    }
+  },
+  {
+    "jeux": [
+      "hp5",
+      "hp6"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "Un mouvement sans saccade",
+      "en": "Motion without stutter",
+      "es": "Movimiento sin tirones"
+    },
+    "texte": {
+      "fr": "Chaque image s'affiche au bon moment.",
+      "en": "Each frame shows at the right moment.",
+      "es": "Cada imagen aparece en su momento."
+    }
+  },
+  {
+    "jeux": [
+      "hp7a"
+    ],
+    "famille": "f",
+    "icone": "film",
+    "titre": {
+      "fr": "Cinématiques à la bonne vitesse",
+      "en": "Cutscenes at the right speed",
+      "es": "Cinemáticas a la velocidad correcta"
+    },
+    "texte": {
+      "fr": "Elles ne passent plus en accéléré.",
+      "en": "They no longer play too fast.",
+      "es": "Ya no van aceleradas."
+    }
+  },
+  {
+    "jeux": [
+      "hp7b"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Cinématiques sans plantage",
+      "en": "Cutscenes without crashes",
+      "es": "Cinemáticas sin cierres"
+    },
+    "texte": {
+      "fr": "Le jeu pouvait se fermer au milieu.",
+      "en": "The game could close halfway through.",
+      "es": "El juego podía cerrarse a la mitad."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "Moins de saccades",
+      "en": "Less stutter",
+      "es": "Menos tirones"
+    },
+    "texte": {
+      "fr": "Les textures sont chargées d'avance.",
+      "en": "Textures are loaded ahead of time.",
+      "es": "Las texturas se cargan por adelantado."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Alt+Tab sans plantage",
+      "en": "Alt+Tab without crashing",
+      "es": "Alt+Tab sin cierres"
+    },
+    "texte": {
+      "fr": "Le jeu passe derrière, et vous retrouvez votre souris.",
+      "en": "The game goes behind and you get your mouse back.",
+      "es": "El juego pasa detrás y recuperas el ratón."
+    }
+  },
+  {
+    "jeux": [
+      "hp1"
+    ],
+    "famille": "f",
+    "icone": "eclair",
+    "titre": {
+      "fr": "Démarre directement",
+      "en": "Starts right away",
+      "es": "Arranca directamente"
+    },
+    "texte": {
+      "fr": "Sans l'assistant de configuration à chaque fois.",
+      "en": "Without the setup wizard every time.",
+      "es": "Sin el asistente de configuración cada vez."
+    }
+  },
+  {
+    "jeux": [
+      "hp2"
+    ],
+    "famille": "f",
+    "icone": "ecran",
+    "titre": {
+      "fr": "Affichage réparé",
+      "en": "Repaired display settings",
+      "es": "Pantalla reparada"
+    },
+    "texte": {
+      "fr": "Le jeu désignait des fichiers absents. C'est vérifié à chaque lancement.",
+      "en": "The game pointed to missing files. Checked at every launch.",
+      "es": "El juego apuntaba a archivos que no existían. Se comprueba en cada arranque."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "f",
+    "icone": "vitesse",
+    "titre": {
+      "fr": "Prêt pour les cartes graphiques récentes",
+      "en": "Ready for recent graphics cards",
+      "es": "Listo para tarjetas gráficas recientes"
+    },
+    "texte": {
+      "fr": "L'affichage d'origine y passait mal.",
+      "en": "The original display struggled on them.",
+      "es": "La versión original se veía mal en ellas."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "f",
+    "icone": "texte",
+    "titre": {
+      "fr": "Sous-titres sans ralentissement",
+      "en": "Subtitles without slowdown",
+      "es": "Subtítulos sin ralentización"
+    },
+    "texte": {
+      "fr": "Le jeu ramait quand ils s'affichaient.",
+      "en": "The game slowed down whenever they appeared.",
+      "es": "El juego iba lento cuando aparecían."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Forêt interdite, lac et labyrinthe sans plantage",
+      "en": "Forbidden Forest, lake and maze without crashes",
+      "es": "Bosque Prohibido, lago y laberinto sin cierres"
+    },
+    "texte": {
+      "fr": "Et la brume est de retour.",
+      "en": "And the mist is back.",
+      "es": "Y la niebla ha vuelto."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Sauvegarde sans plantage",
+      "en": "Saving without crashes",
+      "es": "Guardado sin cierres"
+    },
+    "texte": {
+      "fr": "Le jeu pouvait se fermer en enregistrant.",
+      "en": "The game could close while saving.",
+      "es": "El juego podía cerrarse al guardar."
+    }
+  },
+  {
+    "jeux": [
+      "hp5"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Démarrage sans blocage",
+      "en": "Starts without freezing",
+      "es": "Arranque sin bloqueos"
+    },
+    "texte": {
+      "fr": "Même si une autre fenêtre passe devant.",
+      "en": "Even if another window comes to the front.",
+      "es": "Aunque otra ventana pase delante."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "f",
+    "icone": "bouclier",
+    "titre": {
+      "fr": "Se ferme sans planter",
+      "en": "Closes without crashing",
+      "es": "Se cierra sin fallos"
+    },
+    "texte": {
+      "fr": "Quitter le jeu ne provoque plus d'erreur.",
+      "en": "Quitting no longer causes an error.",
+      "es": "Salir del juego ya no da error."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "f",
+    "icone": "eclair",
+    "titre": {
+      "fr": "Démarre sous Windows 10 et 11",
+      "en": "Runs on Windows 10 and 11",
+      "es": "Funciona en Windows 10 y 11"
+    },
+    "texte": {
+      "fr": "Le jeu d'origine y était difficile à lancer.",
+      "en": "The original was hard to start on them.",
+      "es": "El original era difícil de iniciar."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "curseurs",
+    "titre": {
+      "fr": "La difficulté au choix",
+      "en": "Choose your difficulty",
+      "es": "Elige la dificultad"
+    },
+    "texte": {
+      "fr": "De Détendu à Hardcore, ou sur mesure.",
+      "en": "From Relaxed to Hardcore, or custom.",
+      "es": "De Relajado a Hardcore, o a medida."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp6"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "coeur",
+    "titre": {
+      "fr": "Une seule vie",
+      "en": "One life",
+      "es": "Una sola vida"
+    },
+    "texte": {
+      "fr": "La première mort termine la partie.",
+      "en": "Your first death ends the run.",
+      "es": "La primera muerte acaba la partida."
+    }
+  },
+  {
+    "jeux": [
+      "hp5"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "coeur",
+    "titre": {
+      "fr": "Harry invincible",
+      "en": "Invincible Harry",
+      "es": "Harry invencible"
+    },
+    "texte": {
+      "fr": "Pour suivre l'histoire sans échouer.",
+      "en": "To follow the story without failing.",
+      "es": "Para seguir la historia sin fallar."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "curseurs",
+    "titre": {
+      "fr": "Quidditch plus difficile",
+      "en": "Harder Quidditch",
+      "es": "Quidditch más difícil"
+    },
+    "texte": {
+      "fr": "Si les matchs étaient trop faciles.",
+      "en": "If the matches felt too easy.",
+      "es": "Si los partidos eran demasiado fáciles."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "chrono",
+    "titre": {
+      "fr": "Mode course",
+      "en": "Speedrun mode",
+      "es": "Modo speedrun"
+    },
+    "texte": {
+      "fr": "Un chrono, vos records et un fantôme à battre.",
+      "en": "A timer, your records and a ghost to beat.",
+      "es": "Un cronómetro, tus récords y un fantasma que batir."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3"
+    ],
+    "famille": "p",
+    "icone": "souris",
+    "titre": {
+      "fr": "Reprendre en un clic",
+      "en": "Resume in one click",
+      "es": "Continuar con un clic"
+    },
+    "texte": {
+      "fr": "Votre dernière partie, sans les logos ni le menu.",
+      "en": "Your last save, without the logos or the menu.",
+      "es": "Tu última partida, sin logos ni menú."
+    }
+  },
+  {
+    "jeux": [
+      "hp1"
+    ],
+    "famille": "p",
+    "icone": "eclair",
+    "titre": {
+      "fr": "Des images dans les sauvegardes",
+      "en": "Pictures in the save menu",
+      "es": "Imágenes en las partidas guardadas"
+    },
+    "texte": {
+      "fr": "Vous voyez où vous en étiez.",
+      "en": "You can see where you were.",
+      "es": "Ves dónde te quedaste."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "p",
+    "icone": "boite",
+    "titre": {
+      "fr": "Les personnages en 3D",
+      "en": "The characters in 3D",
+      "es": "Los personajes en 3D"
+    },
+    "texte": {
+      "fr": "À regarder de près dans les Collections.",
+      "en": "Look at them up close in Collections.",
+      "es": "Para verlos de cerca en Colecciones."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6",
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "p",
+    "icone": "livre",
+    "titre": {
+      "fr": "Folio",
+      "en": "Folio",
+      "es": "Folio"
+    },
+    "texte": {
+      "fr": "Ce que vous avez trouvé, lu dans votre sauvegarde.",
+      "en": "What you've found, read from your save.",
+      "es": "Lo que has encontrado, leído de tu partida."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2",
+      "hp3",
+      "hp4",
+      "hp5",
+      "hp6"
+    ],
+    "famille": "p",
+    "icone": "medaille",
+    "titre": {
+      "fr": "Des médailles",
+      "en": "Medals",
+      "es": "Medallas"
+    },
+    "texte": {
+      "fr": "Elles tombent au fil de votre partie.",
+      "en": "You earn them as you play.",
+      "es": "Las ganas según juegas."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "p",
+    "marque": "b",
+    "icone": "vue",
+    "titre": {
+      "fr": "Caméra libre pour vos photos",
+      "en": "Free camera for photos",
+      "es": "Cámara libre para tus fotos"
+    },
+    "texte": {
+      "fr": "F9 fige le jeu et libère la caméra.",
+      "en": "F9 freezes the game and frees the camera.",
+      "es": "F9 congela el juego y libera la cámara."
+    }
+  },
+  {
+    "jeux": [
+      "hp6"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Votre langue au démarrage",
+      "en": "Your language at startup",
+      "es": "Tu idioma al arrancar"
+    },
+    "texte": {
+      "fr": "Un Windows belge, suisse ou canadien le lançait en anglais.",
+      "en": "Some regional versions of Windows made it start in English.",
+      "es": "Algunas versiones regionales de Windows lo iniciaban en inglés."
+    }
+  },
+  {
+    "jeux": [
+      "hp7a"
+    ],
+    "famille": "p",
+    "marque": "o",
+    "icone": "film",
+    "titre": {
+      "fr": "Logos passés au démarrage",
+      "en": "Skip the startup logos",
+      "es": "Sin logos al arrancar"
+    },
+    "texte": {
+      "fr": "Vous arrivez au menu plus vite.",
+      "en": "You reach the menu sooner.",
+      "es": "Llegas antes al menú."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "p",
+    "marque": "o",
+    "icone": "film",
+    "titre": {
+      "fr": "Films passés au démarrage",
+      "en": "Skip the startup films",
+      "es": "Sin vídeos al arrancar"
+    },
+    "texte": {
+      "fr": "Environ une minute et demie de gagnée.",
+      "en": "Saves about a minute and a half.",
+      "es": "Ahorras alrededor de minuto y medio."
+    }
+  },
+  {
+    "jeux": [
+      "hp1",
+      "hp2"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Trois langues",
+      "en": "Three languages",
+      "es": "Tres idiomas"
+    },
+    "texte": {
+      "fr": "Voix comprises.",
+      "en": "Voices included.",
+      "es": "Con las voces."
+    }
+  },
+  {
+    "jeux": [
+      "hp3"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Onze langues",
+      "en": "Eleven languages",
+      "es": "Once idiomas"
+    },
+    "texte": {
+      "fr": "Voix comprises.",
+      "en": "Voices included.",
+      "es": "Con las voces."
+    }
+  },
+  {
+    "jeux": [
+      "qwc"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Onze langues",
+      "en": "Eleven languages",
+      "es": "Once idiomas"
+    },
+    "texte": {
+      "fr": "En tchèque, seuls les textes sont traduits.",
+      "en": "In Czech, only the text is translated.",
+      "es": "En checo solo están traducidos los textos."
+    }
+  },
+  {
+    "jeux": [
+      "hp4"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Douze langues",
+      "en": "Twelve languages",
+      "es": "Doce idiomas"
+    },
+    "texte": {
+      "fr": "Voix comprises.",
+      "en": "Voices included.",
+      "es": "Con las voces."
+    }
+  },
+  {
+    "jeux": [
+      "hp5"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Neuf langues",
+      "en": "Nine languages",
+      "es": "Nueve idiomas"
+    },
+    "texte": {
+      "fr": "Voix comprises.",
+      "en": "Voices included.",
+      "es": "Con las voces."
+    }
+  },
+  {
+    "jeux": [
+      "hp7a",
+      "hp7b"
+    ],
+    "famille": "p",
+    "icone": "langue",
+    "titre": {
+      "fr": "Sept langues",
+      "en": "Seven languages",
+      "es": "Siete idiomas"
+    },
+    "texte": {
+      "fr": "Voix comprises.",
+      "en": "Voices included.",
+      "es": "Con las voces."
+    }
+  }
+]

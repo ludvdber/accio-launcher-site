@@ -1,7 +1,8 @@
 name: Vérifications
 
-# Le site n'a pas d'étape de compilation : ce qui est poussé part en ligne tel
-# quel. Ces tests sont le seul filet avant la mise en production.
+# Les pages fabriquées sont dans le dépôt et partent en ligne telles quelles. Ces
+# tests vérifient qu'elles sortent bien de source/, et sont le seul filet avant
+# la mise en production.
 
 on:
   push:

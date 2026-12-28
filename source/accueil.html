@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="{{=langue}}" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{#tete}}
+  {{>icones-page}}
+  <script>document.documentElement.className = 'js';</script>
+  {{#visiteur}}
+  <link rel="preload" href="{{=racine}}assets/fonts/AccioTitres-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{=racine}}assets/fonts/Gelasio-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{=racine}}assets/backgrounds/ouverture.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="{{=racine}}css/commun.css">
+  <link rel="stylesheet" href="{{=racine}}css/accueil.css">
+  {{#donneesStructurees}}
+</head>
+<body>
+  {{@planche}}
+
+  <nav id="nav">
+    <a href="#top" class="marque">Accio Launcher</a>
+    <div class="liens" id="liens">
+      <a href="#top" data-envol>{{menu_launcher}}</a>
+      <a href="#jeux">{{menu_jeux}}</a>
+      <a href="#comparaison">{{menu_comparaison}}</a>
+      <a href="#communaute">{{menu_communaute}}</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a>
+    </div>
+    <a href="#telecharger" class="nav-dl">{{menu_telecharger}}</a>
+    <button type="button" class="musique" id="musique" aria-pressed="false" aria-label="{{musique}}" title="{{musique}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path class="muet" d="M1 1l22 22" stroke-width="2"/></svg></button>
+    {{#langues}}
+    <button type="button" class="burger" id="burger" aria-label="{{menu_ouvrir}}" aria-expanded="false" aria-controls="liens"><span></span><span></span><span></span></button>
+    <div class="avance" id="avance"></div>
+  </nav>
+
+  <main>
+  <!-- L'ouverture, l'envol des jaquettes et le launcher : une seule scène, pilotée par le défilement -->
+  <section id="top" class="scene"><div class="plateau">
+    <video class="ouv-video" autoplay muted loop playsinline preload="auto" poster="{{=racine}}assets/backgrounds/ouverture.jpg" aria-hidden="true">
+      <source media="(min-width:900px)" src="{{=racine}}assets/videos/ouverture-1080.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+      <source src="{{=racine}}assets/videos/ouverture-720.mp4" type='video/mp4; codecs="av01.0.05M.08"'>
+      <source src="{{=racine}}assets/videos/ouverture-720-h264.mp4" type="video/mp4">
+    </video>
+    <div class="voile"></div><div class="lueur"></div>
+
+    <div class="ouverture" id="telecharger"><div class="large">
+      <h1 aria-label="Accio Launcher. {{accroche}}"><span class="titre" aria-hidden="true">{{#titreAnime}}</span> <span class="accroche" aria-hidden="true"><span class="dit">{{accroche}}</span><span class="frappe"></span></span></h1>
+      {{>telecharger}}
+      <div class="merci" id="merci" role="status" hidden>
+        <p class="merci-titre">{{merci_titre}}</p>
+        <p data-os="windows" hidden>{{merci_windows}}</p>
+        <p data-os="linux" hidden>{{merci_linux}}</p>
+        <p>{{merci_etoile}}</p>
+      </div>
+      <p class="infos"><a id="version" href="https://github.com/ludvdber/AccioLauncher/releases/latest" target="_blank" rel="noopener" title="{{notes_version}}">{{notes_version}}</a><span class="sep">·</span><a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">{{gratuit}}</a><span class="sep">·</span><a href="https://github.com/ludvdber/AccioLauncher/releases/latest" target="_blank" rel="noopener">{{ic:verifie}}VirusTotal</a></p>
+      <p class="compte" id="compte" hidden></p>
+      {{>aide}}
+    </div></div>
+
+    <div class="envol"><h2>{{envol_titre}}</h2></div>
+    <div class="monde">
+      <div class="fen">
+        <img src="{{=racine}}assets/launcher/{{=langue}}/catalogue-vide.webp" alt="" width="1920" height="1080">
+        <img src="{{=racine}}assets/launcher/{{=langue}}/catalogue.webp" alt="{{image_catalogue}}" width="1920" height="1080">
+        <div class="ec e-import" role="img" aria-label="{{image_import}}"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/import.webp" alt="" draggable="false"></div>
+        <div class="ec e-image" role="img" aria-label="{{image_reglages}}"><span class="toile"></span><span class="toile"></span><b class="trait"></b><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/reglages.webp" alt="" draggable="false"></div>
+        <div class="ec e-pers" role="img" aria-label="{{image_personnages}}"><span class="toile"></span><img class="p a" src="{{=racine}}assets/personnages/hp1-dumbledore.webp" alt="" draggable="false"><img class="p e" src="{{=racine}}assets/personnages/hp1-hagrid.webp" alt="" draggable="false"><img class="p b" src="{{=racine}}assets/personnages/hp3-ron.webp" alt="" draggable="false"><img class="p d" src="{{=racine}}assets/personnages/hp3-hermione.webp" alt="" draggable="false"><span class="p harry" data-film="{{=racine}}assets/personnages/harry.mp4"><img src="{{=racine}}assets/personnages/harry.webp" alt="" width="480" height="640" draggable="false"></span></div>
+        <div class="ec e-folio" role="img" aria-label="{{image_folio}}"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/folio.webp" alt="" draggable="false"><div class="main"><i class="k k5"></i><i class="k k1"></i><i class="k k2"></i><i class="k k3"></i><i class="k k4"></i><i class="k k0"></i></div></div>
+      </div>
+      {{#enVol}}
+    </div>
+    <div class="etapes"><div class="large">
+      <div class="et"><h2>{{etape_jouer_titre}}</h2><p>{{etape_jouer_texte}}</p></div>
+      <div class="et"><h2>{{etape_copie_titre}}</h2><p>{{etape_copie_texte}}</p></div>
+      <div class="et"><h2>{{etape_image_titre}}</h2><p>{{etape_image_texte}}</p></div>
+      <div class="et"><h2>{{etape_personnages_titre}}</h2><p>{{etape_personnages_texte}}</p></div>
+      <div class="et"><h2>{{etape_folio_titre}}</h2><p>{{etape_folio_texte}}</p></div>
+      <div class="pas"><button type="button">{{etape_jouer_onglet}}</button><button type="button">{{etape_copie_onglet}}</button><button type="button">{{etape_image_onglet}}</button><button type="button">{{etape_personnages_onglet}}</button><button type="button">{{etape_folio_onglet}}</button></div>
+    </div></div>
+    <button type="button" class="passer" hidden>{{passer}}{{ic:droite}}</button>
+    <div class="bas">
+      <button type="button" class="suite">{{voir_launcher}}{{ic:bas}}</button>
+      <button type="button" class="pause" aria-pressed="false" aria-label="{{video_pause}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arret" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="marche" d="M7 4l13 8-13 8z"/></svg></button>
+    </div>
+  </div></section>
+
+  <section id="jeux" class="jeux">
+    <div class="fondjeu" aria-hidden="true">{{#decors}}</div>
+    <div class="large jtete">
+      <div><h2>{{jeux_titre}}</h2><p>{{jeux_nombre}}</p></div>
+      <div class="fleches"><button type="button" aria-label="{{jeu_precedent}}">{{ic:gauche}}</button><button type="button" aria-label="{{jeu_suivant}}">{{ic:droite}}</button></div>
+    </div>
+    <div class="rayon">
+      {{#boites}}
+    </div>
+    <div class="large fiches">
+      {{#fiches}}
+    </div>
+  </section>
+
+  <section class="anneau">
+    <div class="large"><h2>{{anneau_titre}}</h2></div>
+    <div class="cercle">
+      <button type="button" class="ecran3" aria-label="{{releve_titre}}"><span class="ec e-stats"><span class="toile"></span><img class="m a" src="{{=racine}}assets/launcher/{{=langue}}/releve.webp" alt="" loading="lazy" draggable="false"><img class="m b" src="{{=racine}}assets/launcher/{{=langue}}/mois.webp" alt="" loading="lazy" draggable="false"></span></button>
+      <button type="button" class="ecran3" aria-label="{{course_titre}}"><span class="ec e-course"><span class="toile"></span><img class="p fantome" src="{{=racine}}assets/personnages/hp1-dos.webp" alt="" loading="lazy" draggable="false"><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/course.webp" alt="" loading="lazy" draggable="false"></span></button>
+      <button type="button" class="ecran3" aria-label="{{bestiaire_titre}}"><span class="ec e-best"><span class="toile"></span><img class="p a" src="{{=racine}}assets/personnages/hp1-troll.webp" alt="" loading="lazy" draggable="false"><img class="p b" src="{{=racine}}assets/personnages/hp2-fumseck.webp" alt="" loading="lazy" draggable="false"><img class="p c" src="{{=racine}}assets/personnages/hp3-hippogriffe.webp" alt="" loading="lazy" draggable="false"><img class="p d" src="{{=racine}}assets/personnages/hp1-touffu.webp" alt="" loading="lazy" draggable="false"><img class="p e" src="{{=racine}}assets/personnages/hp2-lutin-de-cornouailles.webp" alt="" loading="lazy" draggable="false"></span></button>
+      <button type="button" class="ecran3" aria-label="{{cinematiques_titre}}"><span class="ec e-cine"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/cinematiques.webp" alt="" loading="lazy" draggable="false"><b class="lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></b></span></button>
+      <button type="button" class="ecran3" aria-label="{{medailles_titre}}"><span class="ec e-med"><span class="toile"></span><span class="md argent"><img src="{{=racine}}assets/launcher/medaille-argent.webp" alt="" loading="lazy" draggable="false"></span><span class="md or"><img src="{{=racine}}assets/launcher/medaille-or.webp" alt="" loading="lazy" draggable="false"></span><span class="md bronze"><img src="{{=racine}}assets/launcher/medaille-bronze.webp" alt="" loading="lazy" draggable="false"></span></span></button>
+    </div>
+    <div class="large">
+      <div class="dit3">
+        <div class="d3"><h3>{{releve_titre}}</h3><p>{{releve_texte}}</p></div>
+        <div class="d3"><h3>{{course_titre}}</h3><p>{{course_texte}}</p></div>
+        <div class="d3"><h3>{{bestiaire_titre}}</h3><p>{{bestiaire_texte}}</p></div>
+        <div class="d3"><h3>{{cinematiques_titre}}</h3><p>{{cinematiques_texte}}</p></div>
+        <div class="d3"><h3>{{medailles_titre}}</h3><p>{{medailles_texte}}</p></div>
+      </div>
+      <div class="points" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <ul class="petits">
+        <li>{{ic:alerte}}{{plus_sauvegardes}}</li>
+        <li>{{ic:photo}}{{plus_captures}}</li>
+        <li>{{ic:manette}}{{plus_manette}}</li>
+        <li>{{ic:plantage}}{{plus_plantages}}</li>
+        <li>{{ic:actualiser}}{{plus_mises_a_jour}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="comparaison" class="comparaison">
+    <div class="ctitre large"><h2>{{comparaison_titre}}</h2><p>{{comparaison_texte}}</p></div>
+    <div class="vue">
+      <div class="ambi" aria-hidden="true"></div>
+      <button type="button" class="voisin g" aria-label="{{scene_precedente}}"><span></span><i>{{ic:gauche}}</i></button>
+      <button type="button" class="voisin d" aria-label="{{scene_suivante}}"><span></span><i>{{ic:droite}}</i></button>
+      <div class="cadre">
+        <div class="glissiere" id="glissiere" role="slider" aria-label="{{comparaison_curseur}}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+          <img class="avant" src="{{=racine}}assets/compare/hp1-couloir-before.avif" alt="{{sans_accio}}" width="1920" height="1080" loading="lazy" draggable="false">
+          <img class="apres" src="{{=racine}}assets/compare/hp1-couloir-after.avif" alt="{{avec_accio}}" width="1920" height="1080" loading="lazy" draggable="false">
+          <span class="poignee"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3L1 8l4 5M11 3l4 5-4 5"/></svg></span>
+        </div>
+        <div class="camps" aria-hidden="true"><span>{{sans_accio}}</span><span>{{avec_accio}}</span></div>
+        <p class="lieu" aria-live="polite"><b>HP1</b> <span>{{scene_hp1_couloir}}</span></p>
+      </div>
+    </div>
+    <div class="vignettes">
+      {{#vignettes}}
+    </div>
+  </section>
+
+  <section id="videos" class="chaines">
+    <div class="large ctete">
+      <div><h2>{{videos_titre}}</h2><p>{{videos_texte}}</p></div>
+      <div><a class="bt or" href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">{{videos_bouton}}</a><p>{{videos_note}}</p></div>
+    </div>
+    <div class="mur">
+      <div class="ecr" style="--k:-2"><span class="im" style="background-image:url({{=racine}}assets/chaines/hp2.webp)"><i>{{>lecture}}</i></span><b>{{videos_vide}}</b></div>
+      <div class="ecr" style="--k:-1"><span class="im" style="background-image:url({{=racine}}assets/chaines/hp4.webp)"><i>{{>lecture}}</i></span><b>{{videos_vide}}</b></div>
+      <div class="ecr" style="--k:0"><span class="im" style="background-image:url({{=racine}}assets/chaines/hp5.webp)"><i>{{>lecture}}</i></span><b>{{videos_exemple_titre}}</b><small>{{videos_exemple_chaine}}</small></div>
+      <div class="ecr" style="--k:1"><span class="im" style="background-image:url({{=racine}}assets/chaines/hp7b.webp)"><i>{{>lecture}}</i></span><b>{{videos_vide}}</b></div>
+      <div class="ecr" style="--k:2"><span class="im" style="background-image:url({{=racine}}assets/chaines/hp3.webp)"><i>{{>lecture}}</i></span><b>{{videos_vide}}</b></div>
+    </div>
+  </section>
+
+  <section id="communaute" class="commu"><div class="large">
+    <div class="gauche">
+      <h2>{{communaute_titre}}</h2>
+      <p>{{communaute_texte}}</p>
+      <div class="disc muet" id="discord">
+        <div class="corps"><b class="nom">ASTeam</b><span class="nbs"><span class="vert"><b id="d-ligne">–</b> {{discord_en_ligne}}</span><span><b id="d-total">–</b> {{discord_membres}}</span></span></div>
+        <div class="liste-d"><h3>{{discord_liste}}</h3><ul id="d-gens" tabindex="0"></ul></div>
+        <a class="bt" href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">{{discord_bouton}}</a>
+      </div>
+    </div>
+    <ul class="liste">
+      <li><a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener"><i>{{ic:insecte}}</i><span><b>{{bug_titre}}</b><small>{{bug_texte}}</small></span>{{ic:droite}}</a></li>
+      <li><a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener"><i>{{ic:image}}</i><span><b>{{captures_titre}}</b><small>{{captures_texte}}</small></span>{{ic:droite}}</a></li>
+      <li><a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener"><i>{{ic:ampoule}}</i><span><b>{{idee_titre}}</b><small>{{idee_texte}}</small></span>{{ic:droite}}</a></li>
+      <li><a href="https://github.com/ludvdber/AccioLauncher/blob/main/docs/TRANSLATORS.md" target="_blank" rel="noopener"><i>{{ic:traduire}}</i><span><b>{{traduire_titre}}</b><small>{{traduire_texte}}</small></span>{{ic:droite}}</a></li>
+      <li><a href="atelier.html"><i>{{ic:crayon}}</i><span><b>{{dessiner_titre}}</b><small>{{dessiner_texte}}</small></span>{{ic:droite}}</a></li>
+    </ul>
+  </div></section>
+
+  <section id="faq" class="faq"><div class="large">
+    <h2>{{faq_titre}}</h2>
+    <div class="reponses">
+      {{#questions}}
+    </div>
+  </div></section>
+
+  <section class="soutien"><div class="large">
+    <button type="button" class="table" aria-label="{{soutien_piece}}"><span class="piece"><span class="face"><img src="{{=racine}}assets/brand/mark.svg" alt=""></span><span class="face dos"><img src="{{=racine}}assets/brand/mark.svg" alt=""></span></span><span class="ombre"></span></button>
+    <div>
+      <h2>{{soutien_titre}}</h2>
+      <p class="grand">{{soutien_texte}}</p>
+      <p>{{soutien_dons}}</p>
+      <div class="gestes"><a class="bt or" href="https://ko-fi.com/ludovic01" target="_blank" rel="noopener">{{soutien_kofi}}</a><a class="bt vide" href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">{{ic:etoile}}{{soutien_etoile}}</a></div>
+    </div>
+  </div></section>
+
+  <section class="fin">
+    <div class="pile" aria-hidden="true">
+      {{>pile}}
+    </div>
+    <div class="large">
+      <h2>{{fin_titre}}</h2>
+      {{>telecharger}}
+      {{>aide}}
+    </div>
+  </section>
+  </main>
+
+  <footer class="pied">
+    <p>{{pied_source}}</p>
+    <div class="pied-liens">
+      <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">{{pied_launcher}}</a>
+      <a href="https://github.com/ludvdber/AccioLauncher/issues" target="_blank" rel="noopener">{{pied_bug}}</a>
+      <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a>
+      <a href="https://ko-fi.com/ludovic01" target="_blank" rel="noopener">Ko-fi</a>
+    </div>
+    <p>{{pied_marques}}</p>
+    <p>{{pied_licence}}</p>
+  </footer>
+
+  <div class="maraudeur" id="maraudeur" aria-hidden="true"><p>{{maraudeur}}</p><small>{{maraudeur_fin}}</small></div>
+  <button type="button" id="haut" class="haut" aria-label="{{haut_de_page}}">{{ic:haut}}</button>
+  <audio id="ambiance" loop preload="none" src="{{=racine}}assets/audio/ambient.mp3"></audio>
+  {{#mots}}
+  <script type="module" src="{{=racine}}js/accueil.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<script>
+    // Première visite sur l'adresse principale : la page dans la langue du navigateur.
+    // Un choix fait dans le menu passe avant, et les robots gardent la page demandée.
+    (function () {
+      var choix = '';
+      try { choix = localStorage.getItem('accio-lang') || ''; } catch (e) {}
+      if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+      var langue = choix || (navigator.language || 'fr').slice(0, 2).toLowerCase();
+      if (langue !== 'fr') location.replace((langue === 'es' ? 'es/' : 'en/') + location.pathname.replace(/^.*\//, '').replace('index.html', '') + location.search + location.hash);
+    })();
+  </script>
