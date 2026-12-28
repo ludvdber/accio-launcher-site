@@ -52,7 +52,6 @@ const ameliorations = JSON.parse(lire('ameliorations.json'));
 const icones = JSON.parse(lire('icones.json'));
 
 const attribut = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-const sansBalises = (s) => s.replace(/<[^>]+>/g, '');
 const icone = (nom) => {
   if (!icones[nom]) throw new Error(`icône inconnue : ${nom}`);
   return `<svg class="ic" aria-hidden="true"><use href="#ic-${nom}"/></svg>`;
@@ -118,7 +117,7 @@ function donneesStructurees({ langue, t }) {
     },
     {
       '@type': 'ItemList',
-      name: sansBalises(t('jeux_titre')),
+      name: t('jeux_titre'),
       itemListElement: jeux.map((jeu, i) => ({
         '@type': 'ListItem',
         position: i + 1,
