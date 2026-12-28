@@ -118,9 +118,11 @@
 .e-import .toile { background: url(../assets/backgrounds/hp1.avif) 50% 20% / cover; }
 .e-import .m { left: 5%; bottom: 7%; width: 74%; }
 
-.e-image .toile { background-image: url(../assets/compare/hp4-foret-interdite-after.avif); }
-.e-image .toile + .toile { background-image: url(../assets/compare/hp4-foret-interdite-before.avif); clip-path: inset(0 52% 0 0); }
+.e-image .toile { background-image: url(../assets/compare/qwc-stade-after.avif); }
+.e-image .toile + .toile { background-image: url(../assets/compare/qwc-stade-before.avif); clip-path: inset(0 52% 0 0); }
 .trait { position: absolute; inset: 0 auto 0 48%; width: 3px; background: var(--or-clair); }
+.cote { position: absolute; top: 4%; right: 54%; padding: .5cqw 1.2cqw; border-radius: 99px; background: rgba(7, 7, 15, .78); color: #fff; font-size: max(11px, 1.7cqw); font-weight: 600; white-space: nowrap; }
+.cote.avec { right: auto; left: 50%; color: var(--or-clair); }
 .e-image .m { right: 4%; bottom: 7%; width: 55%; }
 
 .e-pers .toile { inset: -6%; background-image: url(../assets/backgrounds/hp3.avif); filter: blur(2.2cqw) brightness(.62) saturate(1.3); }

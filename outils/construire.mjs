@@ -58,7 +58,9 @@ const icone = (nom) => {
 };
 const desJeux = (jeu, famille) =>
   ameliorations.filter((a) => a.jeux.includes(jeu.id) && a.famille === famille);
+// « Plus de 150 » : le palier de 50 juste en dessous, pour ne pas changer à chaque ajout.
 const NOMBRE = jeux.reduce((n, jeu) => n + FAMILLES.reduce((m, f) => m + desJeux(jeu, f).length, 0), 0);
+const PALIER = Math.floor((NOMBRE - 1) / 50) * 50;
 
 const adresse = (page, langue) => SITE + LANGUES[langue].dossier + PAGES[page].adresse;
 
@@ -215,7 +217,7 @@ const BLOCS = { tete, visiteur, donneesStructurees, langues, titreAnime, boites,
 function rendre(page, langue) {
   const { dossier } = LANGUES[langue];
   const racine = dossier ? '../' : '';
-  const valeurs = { langue, racine, ameliorations: String(NOMBRE) };
+  const valeurs = { langue, racine, ameliorations: String(PALIER) };
   const t = (cle) => {
     const texte = textes[cle]?.[langue];
     if (!texte) throw new Error(`texte absent : ${cle} (${langue})`);
