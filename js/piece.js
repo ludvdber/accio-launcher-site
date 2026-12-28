@@ -21,7 +21,7 @@ export function demarre() {
 
   const pose = () => {
     const h = saut > 0 ? Math.sin(saut * Math.PI) : 0;
-    piece.style.transform = `translateY(${-h * 130}px) rotateX(${-10 + penche}deg) rotateY(${angle}deg)`;
+    piece.style.transform = `translateY(${-h * 40}px) rotateX(${-10 + penche}deg) rotateY(${angle}deg)`;
     ombre.style.transform = `scale(${1 - h * 0.45})`;
     ombre.style.opacity = 1 - h * 0.55;
   };

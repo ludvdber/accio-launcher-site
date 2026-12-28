@@ -1,6 +1,6 @@
 // La poussière d'or : elle monte doucement, file avec le défilement, et des
 // étincelles partent des jaquettes, de la pièce ou de la souris qui tient le clic.
-import { $, $$, borne, calme } from './outils.js';
+import { $, $$, borne, calme, petit } from './outils.js';
 
 const hasard = (a, b) => a + Math.random() * (b - a);
 const MAX = 340;
@@ -62,7 +62,7 @@ export function demarre() {
     const change = innerWidth !== largeur;
     largeur = innerWidth;
     hauteur = innerHeight;
-    finScene = scene.offsetHeight - hauteur;
+    finScene = petit.matches ? 0 : scene.offsetHeight - hauteur;
     toile.width = largeur * d;
     toile.height = hauteur * d;
     x.setTransform(d, 0, 0, d, 0, 0);

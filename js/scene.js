@@ -1,7 +1,7 @@
 // L'ouverture, l'envol des neuf jaquettes et le launcher : une seule scène fixe,
 // dessinée selon `u`, le défilement compté en hauteurs d'écran.
 import { gerbeSur } from './etincelles.js';
-import { $, $$, borne, calme, doux, freine, lance, mix, part } from './outils.js';
+import { $, $$, borne, calme, doux, freine, lance, mix, part, petit } from './outils.js';
 
 // Centre et largeur de chaque jaquette dans la capture du launcher (1920 × 1080).
 const CASES = [[530, 949, 79], [633, 949, 79], [1389.5, 949, 79], [736, 949, 79], [839.5, 949, 79], [947, 940, 88], [1063, 932, 96], [1179, 940, 88], [1286.5, 949, 79]];
@@ -47,7 +47,9 @@ export function demarre() {
   const textes = $$('.et');
   const onglets = $$('.pas button');
 
-  let W, H, L, J, telephone;
+  // Sur un petit écran, rien n'est collé ni animé : la feuille de style pose tout à la suite.
+  const dessines = [ouverture, contenu, bas, envol, fenetre, etapes, video, ...ecrans, ...textes, ...jaquettes.map((j) => j.element)];
+  let W, H, L, J;
   let cible = 0; // où en est la page
   let u = 0; // où en est le dessin, qui la rattrape en douceur
   let tourne = false;
@@ -62,12 +64,17 @@ export function demarre() {
 
   function mesure() {
     W = plateau.clientWidth;
-    H = plateau.clientHeight;
-    telephone = W <= 768;
-    L = telephone ? W - 32 : Math.min(1240, W * 0.55, ((H - 190) * 16) / 9);
-    J = telephone ? W * 0.25 : Math.min(176, W * 0.094, H * 0.25);
+    H = petit.matches ? innerHeight : plateau.clientHeight;
+    L = Math.min(1240, W * 0.55, ((H - 190) * 16) / 9);
+    J = Math.min(176, W * 0.094, H * 0.25);
     plateau.style.setProperty('--L', `${L}px`);
     plateau.style.setProperty('--J', `${J}px`);
+  }
+
+  function joueVideo() {
+    const cachee = u > 1.5;
+    if (cachee && !video.paused) video.pause();
+    else if (!cachee && video.paused && !pauseVoulue) video.play().catch(() => {});
   }
 
   function dessineOuverture() {
@@ -80,19 +87,15 @@ export function demarre() {
     }
     voile.style.opacity = part(u, 0.15, 1.15) * 0.94;
     lueur.style.opacity = part(u, 0.7, 1.7);
-    const cachee = u > 1.5;
-    if (cachee && !video.paused) video.pause();
-    else if (!cachee && video.paused && !pauseVoulue) video.play().catch(() => {});
     visible(envol, doux(part(u, 0.75, 1.05)) * (1 - part(u, 1.55, 1.8)));
     if (!calme) envol.style.transform = `translateZ(${mix(-260, 0, part(u, 0.7, 1.2))}px)`;
   }
 
   function dessineFenetre(pose, fin) {
     const leve = calme ? 1 : lance(part(u, 1.4, 2.15));
-    const cote = telephone ? 0 : fin;
-    const penche = calme ? 0 : cote;
-    const x = telephone ? 0 : mix(0, W * 0.5 - L * 0.5 - W * 0.05, cote);
-    const y = telephone ? mix(0, -H * 0.13, fin) : mix(H * 0.02, -H * 0.01, cote);
+    const penche = calme ? 0 : fin;
+    const x = mix(0, W * 0.5 - L * 0.5 - W * 0.05, fin);
+    const y = mix(H * 0.02, -H * 0.01, fin);
     const ry = mix(0, -15, penche) + regard.x * 5 * pose;
     const rx = mix(66, 0, leve) + mix(0, 5, penche) - regard.y * 4 * pose;
     visible(fenetre, calme ? part(u, 1.6, 1.9) : part(u, 1.4, 1.62));
@@ -112,13 +115,11 @@ export function demarre() {
       visible(element, opacite);
       if (!opacite) continue;
       const arrive = freine(part(u, 0.1 + retard, 1.02 + retard));
-      const arc = telephone
-        ? { x: ((rang % 3) - 1) * J * 1.16, y: (Math.floor(rang / 3) - 1) * J * 1.66 + H * 0.07, z: 0, ry: (1 - (rang % 3)) * 10 }
-        : { x: k * Math.min(W * 0.086, J * 1.02), y: H * 0.11 - k * k * H * 0.0035, z: k * k * 15 - 40, ry: -k * 9 };
+      const arc = { x: k * Math.min(W * 0.086, J * 1.02), y: H * 0.11 - k * k * H * 0.0035, z: k * k * 15 - 40, ry: -k * 9 };
       const loin = { x: Math.sin(rang * 2.4) * W * 0.55, y: Math.cos(rang * 1.7) * H * 0.55 - H * 0.1, z: -5200 };
       const vague = Math.sin(range * Math.PI);
       const x = mix(mix(loin.x, arc.x, arrive), (place[0] / 1920 - 0.5) * L, range);
-      const y = mix(mix(loin.y, arc.y, arrive), (place[1] / 1080 - 0.5) * 0.5625 * L + (telephone ? 0 : H * 0.02), range) - vague * H * 0.1;
+      const y = mix(mix(loin.y, arc.y, arrive), (place[1] / 1080 - 0.5) * 0.5625 * L + H * 0.02, range) - vague * H * 0.1;
       const z = mix(mix(loin.z, arc.z, arrive), 1, range) + vague * 160;
       const ry = mix(mix(420 + k * 30, arc.ry, arrive), 0, range);
       const rz = mix(mix(k * 22, 0, arrive), 0, range);
@@ -155,12 +156,14 @@ export function demarre() {
     textes.forEach((element, i) => {
       const d = i - s;
       visible(element, borne(1 - Math.abs(d) * 2.4));
-      element.style.transform = telephone ? `translateY(${d * 30}px)` : `translateY(calc(-50% + ${calme ? 0 : d * 90}px))`;
+      element.style.transform = `translateY(calc(-50% + ${calme ? 0 : d * 90}px))`;
     });
     onglets.forEach((element, i) => element.setAttribute('aria-current', i === Math.round(s) && u > 2.5));
   }
 
   function dessine() {
+    joueVideo();
+    if (petit.matches) return;
     const pose = part(u, 2.26, 2.4);
     const fin = doux(part(u, 2.5, 2.98));
     dessineOuverture();
@@ -185,6 +188,7 @@ export function demarre() {
   }
   function reveille() {
     lis();
+    if (petit.matches) { u = cible; dessine(); return; }
     if (u > 8 && cible > 8) { u = cible; return; } // la scène est loin au-dessus
     if (!tourne) { tourne = true; requestAnimationFrame(boucle); }
   }
@@ -216,7 +220,13 @@ export function demarre() {
     const depart = (scrollY - debut()) / H;
     mene((t) => (t >= duree ? fini : mix(depart, fini, 0.5 - Math.cos((t / duree) * Math.PI) / 2)), fini);
   }
+  /** Droit au launcher, là où il se trouve : un point de la scène, ou plus bas sur un petit écran. */
+  const auLauncher = (duree) => {
+    if (petit.matches) textes[0].scrollIntoView({ behavior: calme || duree < 2 ? 'instant' : 'smooth' });
+    else vers(POSE, duree);
+  };
   function envole() {
+    if (petit.matches) { auLauncher(600); return; }
     const depart = (scrollY - debut()) / H;
     parti = true;
     mene((t) => Math.max(depart, lieuA(t)), POSE);
@@ -226,7 +236,7 @@ export function demarre() {
   /** Droit au launcher : l'envol ne retient jamais personne. */
   function saute() {
     passer.hidden = true;
-    vers(POSE, 260);
+    auLauncher(260);
   }
   passer.onclick = saute;
 
@@ -238,10 +248,10 @@ export function demarre() {
   const enVol = () => voyage && !passer.hidden;
   addEventListener('scroll', () => {
     const y = scrollY;
-    if (!voyage && !parti && !calme && y > dernierY && y < H * 0.6) envole();
+    if (!petit.matches && !voyage && !parti && !calme && y > dernierY && y < H * 0.6) envole();
     if (y < 4 && y < dernierY) parti = false;
     dernierY = y;
-    document.body.classList.toggle('dansscene', y < debut() + scene.offsetHeight - H * 0.6);
+    document.body.classList.toggle('dansscene', y < (petit.matches ? H * 0.3 : debut() + scene.offsetHeight - H * 0.6));
     reveille();
   }, { passive: true });
   addEventListener('wheel', (e) => {
@@ -262,7 +272,7 @@ export function demarre() {
   const DESCENDRE = ['ArrowDown', 'PageDown', ' '];
   addEventListener('keydown', (e) => {
     // Le navigateur ajouterait son propre défilement à celui du voyage.
-    if (!voyage && !parti && !calme && DESCENDRE.includes(e.key) && !e.target.closest('a, button, input, [tabindex]')) {
+    if (!petit.matches && !voyage && !parti && !calme && DESCENDRE.includes(e.key) && !e.target.closest('a, button, input, [tabindex]')) {
       e.preventDefault();
       envole();
       return;
@@ -284,7 +294,7 @@ export function demarre() {
     arrete();
     parti = true;
     if ('envol' in lien.dataset) {
-      vers(POSE, 1);
+      auLauncher(1);
     } else if (section.closest('.plateau') || section === scene) {
       scrollTo({ top: 0, behavior: 'instant' });
       parti = false;
@@ -314,6 +324,12 @@ export function demarre() {
   montre();
 
   addEventListener('resize', () => { mesure(); recale(); });
+  petit.addEventListener('change', () => {
+    arrete();
+    dessines.forEach((element) => element.removeAttribute('style'));
+    mesure();
+    recale();
+  });
   mesure();
   recale();
 }

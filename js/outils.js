@@ -5,6 +5,9 @@ export const $$ = (q, dans = document) => [...dans.querySelectorAll(q)];
 /** Le visiteur a demandé moins de mouvement : pas d'animation, des fondus. */
 export const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/** Petit écran : la scène est à plat (même requête que dans accueil.css). */
+export const petit = matchMedia('(max-width: 768px), (max-height: 480px)');
+
 export const borne = (x, min = 0, max = 1) => Math.min(max, Math.max(min, x));
 /** Où en est `x` entre `a` et `b`, de 0 à 1. */
 export const part = (x, a, b) => borne((x - a) / (b - a));

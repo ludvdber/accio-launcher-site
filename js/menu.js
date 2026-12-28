@@ -26,7 +26,7 @@ export function demarre() {
     if (isIntersecting) lien.setAttribute('aria-current', 'location');
     else lien.removeAttribute('aria-current');
   }), { rootMargin: '-45% 0px -55% 0px' });
-  $$('main > section').forEach((section) => guet.observe(section));
+  $$('main section').forEach((section) => guet.observe(section));
 
   const ouvre = (oui) => {
     liens.classList.toggle('ouvert', oui);

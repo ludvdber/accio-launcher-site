@@ -41,7 +41,8 @@ function peintre(toile) {
 export function demarre() {
   const harry = $('.harry');
   if (calme) return; // l'image fixe reste en place
-  aLApproche(harry, () => {
+  // La scène reste collée à l'écran : sans ce premier défilement, le film se chargerait dès l'ouverture.
+  addEventListener('scroll', () => aLApproche(harry, () => {
     const toile = document.createElement('canvas');
     toile.width = 480;
     toile.height = 640;
@@ -66,5 +67,5 @@ export function demarre() {
       peins(film);
       if (!toile.isConnected) { harry.append(toile); harry.classList.add('vivant'); }
     });
-  }, '300% 0px');
+  }), { once: true, passive: true });
 }

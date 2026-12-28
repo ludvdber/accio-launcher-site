@@ -1,5 +1,5 @@
-// Avant / après : treize scènes, un trait à glisser entre les deux mots du titre.
-import { $, $$, aLApproche, borne, calme, lance, mix } from './outils.js';
+// Avant / après : quelques scènes, un trait à glisser entre les deux images.
+import { $, $$, aLApproche, borne } from './outils.js';
 
 const charge = (adresse) => {
   const image = new Image();
@@ -9,46 +9,27 @@ const charge = (adresse) => {
 
 export function demarre() {
   const section = $('.comparaison');
-  const cadre = $('.cadre', section);
   const glissiere = $('#glissiere');
   const avant = $('.avant', glissiere);
   const apres = $('.apres', glissiere);
-  const lieu = $('.lieu', section);
-  const fleches = $$('.fleches button', section);
-  const zone = $('.vignettes', section);
-  const scenes = $$('.vignette', section);
-  const N = scenes.length;
-  let ici = 0;
+  const change = $('.change', section);
+  const scenes = $$('.scenes button', section);
   let demande = 0;
   let place = 50;
 
   const pose = (pourcent) => {
     place = borne(pourcent, 0, 100);
-    section.style.setProperty('--p', `${place}%`);
-    section.style.setProperty('--part', place / 100);
+    glissiere.style.setProperty('--p', `${place}%`);
     glissiere.setAttribute('aria-valuenow', Math.round(place));
   };
+  const apercu = (scene) => { glissiere.style.backgroundImage = `url(${scene.dataset.apercu})`; };
 
-  const habille = () => { glissiere.style.backgroundImage = `url(${scenes[ici].dataset.apercu})`; };
-
-  async function choisis(i) {
-    const precedent = ici;
+  async function choisis(scene) {
     const moi = ++demande;
-    ici = (i + N) % N;
-    const scene = scenes[ici];
-    scenes.forEach((s, k) => {
-      s.classList.toggle('on', k === ici);
-      s.setAttribute('aria-pressed', k === ici);
-    });
-    lieu.firstElementChild.textContent = $('b', scene).textContent;
-    lieu.lastElementChild.textContent = scene.title;
-    habille();
+    scenes.forEach((s) => s.setAttribute('aria-pressed', s === scene));
+    change.textContent = scene.dataset.change;
+    apercu(scene);
     pose(50);
-    zone.scrollTo({ left: scene.offsetLeft - zone.clientWidth / 2 + scene.offsetWidth / 2, behavior: calme ? 'auto' : 'smooth' });
-    if (!calme && precedent !== ici) {
-      const sens = ici === (precedent + 1) % N ? 1 : precedent === (ici + 1) % N ? -1 : Math.sign(ici - precedent);
-      cadre.animate([{ transform: `translateX(${sens * 38}%) scale(.86)`, opacity: 0.35 }, { transform: 'none', opacity: 1 }], { duration: 520, easing: 'cubic-bezier(.2,.85,.2,1)' });
-    }
     glissiere.classList.add('attend');
     await Promise.all([charge(scene.dataset.avant), charge(scene.dataset.apres)]);
     if (moi !== demande) return; // une autre scène a été choisie entre-temps
@@ -56,20 +37,18 @@ export function demarre() {
     apres.src = scene.dataset.apres;
     requestAnimationFrame(() => glissiere.classList.remove('attend'));
   }
-
-  scenes.forEach((scene, i) => { scene.onclick = () => choisis(i); });
-  fleches.forEach((fleche, k) => { fleche.onclick = () => choisis(ici + (k ? 1 : -1)); });
+  scenes.forEach((scene) => { scene.onclick = () => choisis(scene); });
+  aLApproche(section, () => apercu(scenes[0]));
 
   // Le trait suit le doigt ou la souris ; un geste vertical continue de faire défiler la page.
   let tenu = false;
-  let touche = false;
   const suis = (e) => {
     const b = glissiere.getBoundingClientRect();
     pose(((e.clientX - b.left) / b.width) * 100);
   };
   glissiere.addEventListener('pointerdown', (e) => {
     if (e.button) return;
-    touche = tenu = true;
+    tenu = true;
     glissiere.setPointerCapture(e.pointerId);
     suis(e);
   });
@@ -79,27 +58,6 @@ export function demarre() {
     const cible = { ArrowLeft: place - 2, ArrowDown: place - 2, ArrowRight: place + 2, ArrowUp: place + 2, PageDown: place - 10, PageUp: place + 10, Home: 0, End: 100 }[e.key];
     if (cible === undefined) return;
     e.preventDefault();
-    touche = true;
     pose(cible);
   });
-
-  aLApproche(section, async () => {
-    habille();
-    for (const { dataset } of scenes) await Promise.all([charge(dataset.avant), charge(dataset.apres)]);
-  }, '150% 0px');
-
-  // En arrivant, le trait balaie l'image une fois, sauf si on y a déjà touché.
-  if (calme) return;
-  new IntersectionObserver((entrees, observateur) => {
-    if (!entrees[0].isIntersecting) return;
-    observateur.disconnect();
-    const t0 = performance.now();
-    const image = (t) => {
-      if (touche || ici !== 0) return;
-      const k = borne((t - t0) / 1700);
-      pose(mix(96, 50, lance(k)));
-      if (k < 1) requestAnimationFrame(image);
-    };
-    requestAnimationFrame(image);
-  }, { threshold: 0.45 }).observe(glissiere);
 }

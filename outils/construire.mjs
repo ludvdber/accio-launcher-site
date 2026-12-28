@@ -28,21 +28,13 @@ const FAMILLES = ['c', 'i', 'f', 'p'];
 const FAMILLE_OUVERTE = 'i';
 const ICONES_FAMILLES = { c: 'manette', i: 'image', f: 'vitesse', p: 'baguette' };
 const JEU_OUVERT = 'hp3';
-const QUESTIONS = ['installer', 'legal', 'sur', 'avertissement', 'configuration', 'linux'];
+const QUESTIONS = ['sur', 'legal', 'installer', 'configuration', 'avertissement', 'linux'];
+// Seulement des paires au même cadrage, et dont la différence saute aux yeux.
 const SCENES = [
-  ['HP1', 'hp1_couloir', 'hp1-couloir'],
-  ['HP2', 'hp2_couloir', 'hp2-couloir-aux-torches'],
-  ['HP3', 'hp3_couloir', 'hp3-couloir-de-poudlard'],
-  ['HP4', 'hp4_foret', 'hp4-foret-interdite'],
-  ['HP5', 'hp5_salle_commune', 'hp5-salle-commune'],
-  ['HP5', 'hp5_bibliotheque', 'hp5-bibliotheque'],
-  ['HP5', 'hp5_chateau', 'hp5-chateau'],
-  ['HP6', 'hp6_terrier', 'hp6-terrier'],
-  ['HP6', 'hp6_parc', 'hp6-parc'],
-  ['HP7A', 'hp7a_mariage', 'hp7a-mariage'],
-  ['HP7B', 'hp7b_gringotts', 'hp7b-gringotts'],
-  ['Quidditch', 'qwc_defi', 'qwc-defi'],
-  ['Quidditch', 'qwc_stade', 'qwc-stade'],
+  ['HP2', 'hp2', 'hp2-couloir-aux-torches'],
+  ['HP5', 'hp5', 'hp5-salle-commune'],
+  ['HP6', 'hp6', 'hp6-parc'],
+  ['Quidditch', 'qwc', 'qwc-stade'],
 ];
 
 const lire = (chemin) => readFileSync(join(RACINE, 'source', chemin), 'utf8');
@@ -185,13 +177,18 @@ function fiches({ langue, t }) {
   }).join('\n      ');
 }
 
-const vignettes = ({ racine, t }) => SCENES.map(([jeu, cle, image], n) => {
-  const base = `${racine}assets/compare/${image}`;
-  return `<button type="button" class="vignette${n ? '' : ' on'}" data-avant="${base}-before.avif" data-apres="${base}-after.avif" data-apercu="${base}-mini.webp" title="${attribut(t(`scene_${cle}`))}" aria-pressed="${!n}"><img src="${base}-mini.webp" alt="" width="320" height="180" loading="lazy"><b>${jeu}</b><span class="vh">${t(`scene_${cle}`)}</span></button>`;
+const adresseScene = (racine, image) => `${racine}assets/compare/${image}`;
+const scenes = ({ racine, t }) => SCENES.map(([jeu, cle, image], n) => {
+  const base = adresseScene(racine, image);
+  return `<button type="button" data-avant="${base}-before.avif" data-apres="${base}-after.avif" data-apercu="${base}-mini.webp" data-change="${attribut(t(`scene_${cle}`))}" aria-pressed="${!n}">${jeu}</button>`;
 }).join('\n      ');
+const premiereScene = ({ racine, t }) => [['avant', 'before', 'sans_accio'], ['apres', 'after', 'avec_accio']].map(([classe, suffixe, texte]) =>
+  `<img class="${classe}" src="${adresseScene(racine, SCENES[0][2])}-${suffixe}.avif" alt="${attribut(t(texte))}" width="1920" height="1080" loading="lazy" draggable="false">`,
+).join('\n      ');
+const premierChangement = ({ t }) => t(`scene_${SCENES[0][1]}`);
 
 const questions = ({ t }) => QUESTIONS.map((q) =>
-  `<div><h3>${t(`faq_${q}_q`)}</h3><p>${t(`faq_${q}_r`)}</p></div>`).join('\n      ');
+  `<details name="faq"><summary><h3>${t(`faq_${q}_q`)}</h3>${icone('bas')}</summary><p>${t(`faq_${q}_r`)}</p></details>`).join('\n      ');
 
 // Les mots que seul le script écrit.
 const mots = ({ t }) => `<script type="application/json" id="mots">${JSON.stringify({
@@ -210,7 +207,7 @@ const motsAtelier = ({ t }) => `<script type="application/json" id="mots">${JSON
 // Seule l'adresse principale choisit une langue : /en/ et /es/ restent ce qu'on a demandé.
 const visiteur = ({ langue }) => (langue === 'fr' ? lire('morceaux/langue-du-visiteur.html').trim() : '');
 
-const BLOCS = { tete, visiteur, donneesStructurees, langues, titreAnime, boites, enVol, decors, fiches, vignettes, questions, mots, motsAtelier };
+const BLOCS = { tete, visiteur, donneesStructurees, langues, titreAnime, boites, enVol, decors, fiches, scenes, premiereScene, premierChangement, questions, mots, motsAtelier };
 
 // --- assemblage -------------------------------------------------------------
 
