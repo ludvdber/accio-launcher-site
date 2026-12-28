@@ -57,17 +57,16 @@
 
   <!-- ==================== HERO ==================== -->
   <section id="top" class="hero">
-    <video class="hero-video" autoplay muted loop playsinline preload="none" poster="assets/backgrounds/hp1.jpg">
+    <video class="hero-video" autoplay muted loop playsinline preload="none" poster="assets/backgrounds/hero.jpg">
       <source src="assets/videos/trailer-hp3.mp4" type="video/mp4">
     </video>
     <div class="hero-fade"></div>
     <div class="hero-content">
       <h1 class="hero-stagger hero-stagger--1">Accio Launcher</h1>
-      <p class="hero-sub hero-stagger hero-stagger--2" id="hero-typed">Revivez les 9 jeux Harry Potter PC avec des graphismes modernes.</p>
+      <p class="hero-sub hero-stagger hero-stagger--2" data-i18n="hero_sub">Rejouez aux 9 jeux Harry Potter sur PC.</p>
       <div class="dl-choice hero-stagger hero-stagger--3">
         <a href="https://github.com/ludvdber/AccioLauncher/releases/latest/download/AccioLauncher.exe" class="cta" data-os="windows" target="_blank" rel="noopener">
           <span class="cta-text" data-i18n="hero_cta">Télécharger pour Windows</span>
-          <span class="cta-shimmer"></span>
         </a>
         <a href="https://github.com/ludvdber/AccioLauncher/releases/latest/download/AccioLauncher-x86_64.AppImage" class="cta cta--alt" data-os="linux" target="_blank" rel="noopener">
           <span class="cta-text">Linux</span>
@@ -75,23 +74,14 @@
       </div>
       <div class="dl-thanks" id="dl-thanks" role="status" hidden>
         <p class="dl-thanks-title" data-i18n="dl_thanks_title">Le téléchargement a commencé. Bon jeu !</p>
-        <p data-i18n="dl_thanks_star">Si vous l'aimez, une <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">étoile sur GitHub</a> l'aidera à se faire connaître.</p>
+        <p class="dl-thanks-win" data-i18n="dl_thanks_win" hidden>Windows affichera un avertissement au premier lancement : cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
+        <p data-i18n="dl_thanks_star">Si le launcher vous plaît, laissez une <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">étoile sur GitHub</a>.</p>
         <p class="dl-thanks-linux" data-i18n="dl_thanks_linux" hidden>Sous Linux, rendez le fichier exécutable (clic droit → Propriétés), puis lancez-le. Un souci ? Dites-le sur <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> ou <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.</p>
       </div>
       <p class="hero-dl hero-stagger hero-stagger--4">
         <span id="dl-build"><a href="https://github.com/ludvdber/AccioLauncher/releases/latest" target="_blank" rel="noopener">Notes de version</a><span class="hero-sep">·</span>Gratuit et open-source</span>
       </p>
-      <details class="hero-note hero-stagger hero-stagger--5">
-        <summary data-i18n="hero_warn_q">Windows affichera un avertissement au premier lancement — c'est normal.</summary>
-        <p data-i18n="hero_warn_a">Le launcher est gratuit et n'est pas signé par un certificat payant : Windows affiche donc « Windows a protégé votre ordinateur ». Cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
-      </details>
-      <div class="hero-meta hero-stagger hero-stagger--6">
-        <span id="dl-count">—</span> <span data-i18n="hero_downloads">téléchargements</span>
-      </div>
-      <p class="hero-own hero-stagger hero-stagger--6" data-i18n="hero_own">Les jeux restent la propriété de Warner Bros. et d'Electronic Arts : pour y jouer légalement, il faut en posséder une copie originale (CD, DVD ou achat numérique).</p>
-    </div>
-    <div class="scroll-hint" aria-hidden="true">
-      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#d6a72c" stroke-width="1.5"><polyline points="4 7 10 13 16 7"/></svg>
+      <p class="hero-own hero-stagger hero-stagger--5" data-i18n="hero_own">Il faut posséder une copie originale des jeux. Ils appartiennent à Warner Bros. et Electronic Arts.</p>
     </div>
   </section>
 
@@ -191,7 +181,6 @@
       <div class="dl-choice">
         <a href="https://github.com/ludvdber/AccioLauncher/releases/latest/download/AccioLauncher.exe" class="cta" data-os="windows" target="_blank" rel="noopener">
           <span class="cta-text" data-i18n="games_cta">Télécharger pour Windows</span>
-          <span class="cta-shimmer"></span>
         </a>
         <a href="https://github.com/ludvdber/AccioLauncher/releases/latest/download/AccioLauncher-x86_64.AppImage" class="cta cta--alt" data-os="linux" target="_blank" rel="noopener">
           <span class="cta-text">Linux</span>
@@ -203,7 +192,7 @@
   <!-- ==================== LAUNCHER PREVIEW ==================== -->
   <section id="preview" class="preview">
     <h2 class="section-heading" data-reveal data-i18n="preview_heading">Le launcher</h2>
-    <p class="preview-sub" data-reveal data-i18n="preview_sub">Tout est prêt dès le premier lancement. Choisissez un jeu, cliquez, jouez.</p>
+    <p class="preview-sub" data-reveal data-i18n="preview_sub">Choisissez un jeu, installez-le et jouez. Les réglages sont déjà faits.</p>
     <div class="preview-tabs" data-reveal>
       <button class="preview-tab active" data-src="assets/screenshots/launcher-catalogue.jpg" data-src-en="assets/screenshots/en-launcher-catalogue.jpg" data-desc="Le launcher Accio, fiche d'un jeu et carrousel des neuf jaquettes" data-i18n-desc="alt_launcher" data-i18n="preview_tab1">Catalogue</button>
       <button class="preview-tab" data-src="assets/screenshots/launcher-installed.jpg" data-src-en="assets/screenshots/en-launcher-installed.jpg" data-desc="Un jeu installé : le bouton Jouer, le temps de jeu et l'engrenage des réglages" data-i18n-desc="alt_prev2" data-i18n="preview_tab2">Jeu installé</button>
@@ -230,7 +219,7 @@
   <!-- ==================== BEFORE / AFTER ==================== -->
   <section id="compare" class="compare">
     <h2 class="section-heading" data-reveal data-i18n="compare_heading">Avant / Après</h2>
-    <p class="compare-sub" data-reveal data-i18n="compare_sub">L'impact des améliorations graphiques sur les jeux Harry Potter.</p>
+    <p class="compare-sub" data-reveal data-i18n="compare_sub">Le même endroit, sans et avec Accio.</p>
 
     <!-- Le jeu d'abord, puis la scene quand un jeu en a plusieurs -->
     <div class="compare-picker" data-reveal>
@@ -291,13 +280,12 @@
         <div class="slider-line"></div>
       </div>
     </div>
-    <p class="slider-caption" data-reveal data-i18n="compare_caption">Avant : le jeu tel qu'il était à sa sortie. Après : le même instant avec Accio Launcher.</p>
   </section>
 
   <!-- ==================== COMMUNAUTÉ ==================== -->
   <section id="community" class="community">
     <h2 class="section-heading" data-reveal data-i18n="community_heading">La communauté</h2>
-    <p class="community-sub" data-reveal data-i18n="community_sub">Le launcher avance avec ceux qui y jouent. Un bug signalé, c'est un bug corrigé — et une belle capture, c'est la meilleure vitrine du projet.</p>
+    <p class="community-sub" data-reveal data-i18n="community_sub">Un problème, une question, une idée ? Venez en parler.</p>
 
     <div class="community-grid" data-reveal>
 
@@ -306,7 +294,7 @@
           <path d="M12 3.5 2 20.5h20L12 3.5z"/><path d="M12 10v4.4"/><path d="M12 17.6v.1"/>
         </svg>
         <h3 data-i18n="ccard1_t">Signaler un bug</h3>
-        <p data-i18n="ccard1_d">Un jeu qui refuse de démarrer, un téléchargement qui s'arrête, un affichage de travers ? Ouvrez un ticket sur GitHub. C'est le chemin le plus court pour que ce soit réparé — et ça évite à dix autres personnes de perdre la même soirée.</p>
+        <p data-i18n="ccard1_d">Un jeu ne se lance pas, quelque chose s'affiche mal ? Décrivez le problème sur GitHub, avec une capture si possible.</p>
         <div class="ccard-links">
           <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener" data-i18n="ccard1_cta">Ouvrir un ticket</a>
         </div>
@@ -317,7 +305,7 @@
           <rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8" cy="10" r="1.7"/><path d="M3.5 17.5l5-5 3.5 3.5 3.5-3 5 4.5"/>
         </svg>
         <h3 data-i18n="ccard2_t">Partager vos captures</h3>
-        <p data-i18n="ccard2_d">Un couloir de Poudlard sous la bonne lumière, un duel pris au bon moment, un château au coucher du soleil : postez-les dans le salon #accio-medias du Discord, directement depuis la galerie du launcher. Les plus belles seront mises en avant sur ce site, avec votre pseudo. Poster là-bas, c'est l'accepter.</p>
+        <p data-i18n="ccard2_d">Postez-les dans #accio-medias sur Discord. Certaines seront affichées sur ce site, avec votre pseudo : en postant, vous donnez votre accord.</p>
         <div class="ccard-links">
           <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a>
         </div>
@@ -328,7 +316,7 @@
           <path d="M12 2.5A6.5 6.5 0 0 0 8 14.2v2.3h8v-2.3A6.5 6.5 0 0 0 12 2.5z"/><path d="M9.5 19.5h5"/><path d="M10.5 21.8h3"/>
         </svg>
         <h3 data-i18n="ccard3_t">Proposer une idée</h3>
-        <p data-i18n="ccard3_d">Une fonction qui manque, un détail qui agace ? Dites-le. Le launcher parle français, anglais et espagnol, et ajouter une langue ne demande pas une ligne de code — juste un fichier de traduction.</p>
+        <p data-i18n="ccard3_d">Il manque une option ? Dites-le sur GitHub. Vous pouvez aussi traduire le launcher dans votre langue.</p>
         <div class="ccard-links">
           <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener" data-i18n="ccard3_cta">Proposer</a>
           <a href="https://github.com/ludvdber/AccioLauncher/blob/main/docs/TRANSLATORS.md" target="_blank" rel="noopener" data-i18n="ccard3_cta2">Traduire</a>
@@ -340,7 +328,7 @@
           <path d="M14.5 4.5l5 5L9 20H4v-5L14.5 4.5z"/><path d="M12.5 6.5l5 5"/>
         </svg>
         <h3 data-i18n="ccard4_t">Vous dessinez ?</h3>
-        <p data-i18n="ccard4_d">Jaquettes, bandes-annonces, cartes de sorciers, écrans de chargement : le launcher et les jeux cherchent des artistes. Chaque œuvre retenue porte le nom de son auteur.</p>
+        <p data-i18n="ccard4_d">On cherche des jaquettes, des cartes de sorciers et des écrans de chargement. Votre nom est affiché avec votre dessin.</p>
         <div class="ccard-links">
           <a href="atelier.html" data-i18n="ccard4_cta">Voir ce qu'on cherche</a>
         </div>
@@ -365,49 +353,48 @@
         </details>
         <details class="faq-item">
           <summary data-i18n="faq2_q">C'est gratuit ?</summary>
-          <p data-i18n="faq2_a">Oui, entièrement. Open-source, pas de pub, pas de tracking.</p>
+          <p data-i18n="faq2_a">Oui. Pas de pub, pas de compte à créer, et le code est ouvert.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq3_q">C'est sûr ?</summary>
-          <p data-i18n="faq3_a">Le code est public sur GitHub. Chaque archive est vérifiée par son empreinte pendant le téléchargement : un fichier abîmé ou modifié en route est refusé. Aucun compte, aucune donnée collectée, aucune pub.</p>
+          <p data-i18n="faq3_a">Le code est public sur GitHub et chaque téléchargement est vérifié. Aucune donnée n'est collectée.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq4_q">Quelle qualité graphique ?</summary>
-          <p data-i18n="faq4_a">L'image suit la résolution de votre écran, jusqu'à la 4K, avec des contours nettoyés et une lumière retravaillée selon les jeux. Trois préréglages, de Légère à Maximale, se choisissent dans les réglages du jeu : tout est déjà configuré, vous n'avez rien à installer.</p>
+          <p data-i18n="faq4_a">L'image suit la résolution de votre écran, jusqu'à la 4K. Trois niveaux au choix, de Légère à Maximale, dans les réglages de chaque jeu.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq5_q">Les 9 jeux sont tous disponibles ?</summary>
-          <p data-i18n="faq5_a">Oui : les huit jeux tirés des films, plus Coupe du Monde de Quidditch depuis la version 1.6.1.</p>
+          <p data-i18n="faq5_a">Oui, les huit jeux tirés des films et Coupe du Monde de Quidditch.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq6_q">Windows affiche un avertissement ?</summary>
-          <p data-i18n="faq6_a">« Windows a protégé votre ordinateur » est attendu : le launcher est gratuit et n'a pas de certificat de signature, qui coûte plusieurs centaines d'euros par an. Cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Le fichier vient directement de GitHub, publié par le dépôt du projet : c'est la même source que le code.</p>
+          <p data-i18n="faq6_a">C'est normal. Pour l'éviter, il faudrait un certificat à plusieurs centaines d'euros par an, et Accio est gratuit. Cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq7_q">Il faut le réinstaller à chaque version ?</summary>
-          <p data-i18n="faq7_a">Non. Le launcher se met à jour lui-même, en un clic, et les jeux déjà installés restent en place.</p>
+          <p data-i18n="faq7_a">Non, il se met à jour en un clic. Vos jeux restent installés.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq8_q">Quelle configuration ?</summary>
-          <p data-i18n="faq8_a">Windows 10 ou 11, ou Linux, 8 Go de mémoire, 2 Go de mémoire vidéo. Comptez la place du jeu le plus lourd : le launcher vérifie l'espace libre et prévient avant de télécharger.</p>
+          <p data-i18n="faq8_a">Windows 10 ou 11, ou Linux. 8 Go de mémoire et une carte graphique avec 2 Go. Le launcher vous prévient s'il manque de la place sur le disque.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq9_q">Et sur Linux ou Steam Deck ?</summary>
-          <p data-i18n="faq9_a">Oui : Steam Deck, Bazzite, Fedora, Ubuntu… Téléchargez le fichier Linux, rendez-le exécutable (clic droit → Propriétés), puis lancez-le. Les jeux tournent avec Proton ou Wine, et le launcher installe lui-même ce qui leur manque ; le <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guide Linux</a> détaille l'installation. Les neuf jeux ont été essayés sous Linux et fonctionnent. Un souci ? Dites-le sur <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> ou sur <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.</p>
+          <p data-i18n="faq9_a">Oui, les neuf jeux ont été essayés sous Linux et fonctionnent. Téléchargez le fichier Linux, rendez-le exécutable (clic droit → Propriétés), puis lancez-le. Le reste est dans le <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guide Linux</a>.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="faq10_q">Peut-on régler la difficulté ?</summary>
-          <p data-i18n="faq10_a">Oui, depuis la version 1.4, de l'École des sorciers au Prince de sang-mêlé : Détendu, Normal, Difficile ou Hardcore, Récit dans l'Ordre du Phénix, et « Sur mesure » pour régler chaque modificateur. Pour les plus courageux, une seule vie : la première mort termine la partie, sans jamais toucher à vos sauvegardes habituelles. Ces modes sont encore en test : vos retours sont les bienvenus sur Discord.</p>
+          <p data-i18n="faq10_a">Oui, pour les jeux des années 1 à 6 : Détendu, Normal, Difficile, Hardcore ou sur mesure. Il y a aussi un mode à une seule vie, qui ne touche pas à vos sauvegardes. Tout ça est encore en test.</p>
         </details>
     </div>
 
     <div class="support-band" data-reveal>
       <h2 class="section-heading" data-i18n="support_heading">Soutenir le projet</h2>
-        <p class="support-text" data-i18n="support_text">Développé par un seul passionné, sur son temps libre. Pas de pub, pas de monétisation — juste l'envie de redonner vie à ces jeux.</p>
-        <p class="support-text support-goal" data-i18n="support_goal">Objectif sur Ko-fi : 100 €, pour les noms de domaine, l'hébergement et les sauvegardes d'Accio et des autres projets gratuits. Les dons ne paient aucun jeu.</p>
+        <p class="support-text" data-i18n="support_text">Accio est fait par une seule personne, sur son temps libre. Si le launcher vous plaît, vous pouvez offrir un café.</p>
+        <p class="support-text support-goal" data-i18n="support_goal">Les dons paient les noms de domaine, l'hébergement et les sauvegardes d'Accio et des autres projets gratuits. Ils ne paient aucun jeu. Objectif : 100 €.</p>
         <a href="https://ko-fi.com/ludovic01" class="cta cta--kofi" target="_blank" rel="noopener">
           <span class="cta-text" data-i18n="kofi_cta">Offrir un café sur Ko-fi</span>
-          <span class="cta-shimmer"></span>
         </a>
         <div class="support-links">
           <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">

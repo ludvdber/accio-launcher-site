@@ -9,57 +9,32 @@
   var heroVid = document.querySelector('.hero-video');
   if (heroVid) {
     heroVid.addEventListener('playing', function () { heroVid.classList.add('playing'); });
+    // La bande-annonce commence et finit au noir : on boucle entre les deux.
+    var DEBUT = 1.3, FIN = 41.7;
+    heroVid.addEventListener('loadedmetadata', function () { heroVid.currentTime = DEBUT; });
+    heroVid.addEventListener('timeupdate', function () { if (heroVid.currentTime > FIN) heroVid.currentTime = DEBUT; });
   }
 
-  /* --- Particles --- */
+  /* --- Particules : seulement pour le clin d'oeil « marauder » --- */
   var c = document.getElementById('particles');
   var ctx = c.getContext('2d');
-  var ps = [], N = 30, running = false;
+  var ps = [], running = false;
 
   function resize() { c.width = innerWidth; c.height = innerHeight; }
 
-  function make(init) {
-    var g = Math.random() > 0.3;
-    var o = Math.random() * 0.4 + 0.1;
-    return {
-      x: Math.random() * c.width,
-      y: init ? Math.random() * c.height : c.height + 10,
-      r: Math.random() * 1.8 + 0.5,
-      s: Math.random() * 0.35 + 0.1,
-      osc: Math.random() * 1.2 + 0.4,
-      os: Math.random() * 0.007 + 0.002,
-      ph: Math.random() * Math.PI * 2,
-      col: g ? 'rgba(214,167,44,' + o + ')' : 'rgba(190,190,210,' + o + ')'
-    };
-  }
-
   function tick() {
-    if (!running) return;
     ctx.clearRect(0, 0, c.width, c.height);
-    for (var i = 0; i < ps.length; i++) {
-      var p = ps[i];
+    ps = ps.filter(function (p) { return p.y > -10; });
+    ps.forEach(function (p) {
       p.y -= p.s;
       p.ph += p.os;
       ctx.beginPath();
       ctx.arc(p.x + Math.sin(p.ph) * p.osc, p.y, p.r, 0, 6.28);
       ctx.fillStyle = p.col;
       ctx.fill();
-      if (p.y < -10) ps[i] = make(false);
-    }
-    requestAnimationFrame(tick);
-  }
-
-  if (!reduced) {
-    resize();
-    for (var i = 0; i < N; i++) ps.push(make(true));
-    running = true;
-    tick();
-    var rt;
-    addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(resize, 150); });
-    document.addEventListener('visibilitychange', function () {
-      if (document.hidden) running = false;
-      else { running = true; tick(); }
     });
+    running = ps.length > 0;
+    if (running) requestAnimationFrame(tick);
   }
 
   /* --- Nav scroll --- */
@@ -116,37 +91,37 @@
   /* --- Game grid: click to expand detail inline --- */
   var gameDescs = {
     fr: [
-      { y:'2001', t:'À l\'école des sorciers', d:'Jeu d\'action-aventure en 3D où vous incarnez Harry lors de sa première année à Poudlard. Apprenez les sortilèges comme Flipendo et Lumos, explorez le château et ses environs, collectez les dragées surprises de Bertie Crochue et les cartes de sorciers célèbres. Des cours de vol sur balai aux affrontements dans les souterrains, revivez l\'aventure qui a fait découvrir Poudlard à toute une génération de joueurs.' },
-      { y:'2002', t:'La Chambre des secrets', d:'Retournez à Poudlard pour une deuxième année encore plus riche. Le château est désormais un véritable monde ouvert à explorer librement entre les cours. Nouveaux sortilèges, duels de sorciers, matchs de Quidditch jouables et un bestiaire élargi avec les elfes de maison, les acromantules et le Basilic. Le jeu qui a défini ce que pouvait être un monde Harry Potter interactif.' },
+      { y:'2001', t:'À l\'école des sorciers', d:'Première année à Poudlard. Vous suivez les cours, apprenez vos premiers sorts, dont Flipendo, et fouillez le château pour trouver des dragées surprises et des cartes de sorciers.' },
+      { y:'2002', t:'La Chambre des secrets', d:'Deuxième année. Entre deux cours, vous vous promenez où vous voulez dans le château. Il y a aussi des duels et des matchs de Quidditch.' },
       { y:'2003', t:'Coupe du Monde de Quidditch', d:'Un jeu entièrement consacré au Quidditch. Vous commencez avec l\'équipe de votre maison à Poudlard, puis vous jouez la Coupe du Monde avec l\'une des neuf équipes nationales. On peut y jouer à deux sur le même écran.' },
-      { y:'2004', t:'Le Prisonnier d\'Azkaban', d:'Pour la première fois, jouez trois personnages : Harry, Ron et Hermione. Chacun possède des capacités uniques indispensables pour résoudre les énigmes. Harry repousse les Détraqueurs avec Expecto Patronum, Hermione transforme les statues en créatures, Ron attire les objets à lui avec Carpe Retractum. Le gameplay coopératif donne une vraie profondeur à l\'exploration de Poudlard et de ses environs, de la Cabane Hurlante à la Forêt Interdite.' },
-      { y:'2005', t:'La Coupe de feu', d:'Le Tournoi des Trois Sorciers en coopération jusqu\'à 3 joueurs. Affrontez le Magyar à pointes, plongez dans le Lac Noir et parcourez le labyrinthe du Tournoi. Le jeu mise sur l\'action et le travail d\'équipe : lancez des sorts combinés, protégez vos alliés et adaptez votre stratégie à chaque épreuve. Un gameplay nerveux qui change radicalement du reste de la série.' },
-      { y:'2007', t:'L\'Ordre du Phénix', d:'Poudlard en monde ouvert comme jamais auparavant. Chaque couloir, chaque salle, chaque passage secret est modélisé et explorable librement. Recrutez les membres de l\'Armée de Dumbledore, apprenez de nouveaux sorts en traçant des gestes avec la baguette, et affrontez Ombrage et les Mangemorts. La représentation la plus fidèle et la plus ambitieuse du château jamais créée dans un jeu vidéo.' },
-      { y:'2009', t:'Le Prince de sang-mêlé', d:'Trois piliers de gameplay : les duels de sorciers en temps réel, la préparation de potions et l\'exploration libre de Poudlard. Le château s\'est encore enrichi avec de nouvelles zones et des missions secondaires. Affrontez des adversaires de plus en plus redoutables en duel, maîtrisez l\'art subtil des potions du Prince de Sang-Mêlé, et découvrez les secrets les plus sombres de l\'école.' },
-      { y:'2010', t:'Les Reliques de la Mort — Partie 1', d:'Rupture totale avec les épisodes précédents. Fini l\'exploration de Poudlard : place à un jeu d\'action à la troisième personne où Harry, Ron et Hermione fuient les Mangemorts à travers l\'Angleterre. Système de couverture, sorts offensifs variés et missions d\'infiltration. Du Ministère de la Magie à la forêt de Dean, la chasse aux Horcruxes commence.' },
-      { y:'2011', t:'Les Reliques de la Mort — Partie 2', d:'La Bataille de Poudlard. Le dernier jeu de la série concentre toute son action sur l\'affrontement final. Incarnez Harry, mais aussi Hermione, Ron, Ginny, Seamus, Neville et même le Professeur McGonagall dans des missions variées. Défendez le château salle par salle, détruisez les derniers Horcruxes et affrontez Voldemort dans un duel ultime.' }
+      { y:'2004', t:'Le Prisonnier d\'Azkaban', d:'Vous jouez Harry, Ron et Hermione. Chacun a ses propres sorts, et il faut les trois pour résoudre les énigmes.' },
+      { y:'2005', t:'La Coupe de feu', d:'Le Tournoi des Trois Sorciers, seul ou jusqu\'à trois joueurs. C\'est un jeu d\'action découpé en niveaux : le dragon, le lac, le labyrinthe.' },
+      { y:'2007', t:'L\'Ordre du Phénix', d:'Poudlard se visite librement, du parc aux passages secrets. Vous réunissez l\'Armée de Dumbledore et lancez les sorts en faisant des gestes avec la baguette.' },
+      { y:'2009', t:'Le Prince de sang-mêlé', d:'Sixième année. Poudlard se visite toujours librement, avec des duels, des potions à préparer et des matchs de Quidditch.' },
+      { y:'2010', t:'Les Reliques de la Mort — Partie 1', d:'Harry, Ron et Hermione ont quitté Poudlard et sont recherchés. C\'est un jeu d\'action où l\'on se met à couvert pour lancer des sorts, avec quelques passages en infiltration.' },
+      { y:'2011', t:'Les Reliques de la Mort — Partie 2', d:'La bataille de Poudlard. Le jeu ressemble à la première partie, mais vous jouez aussi Hermione, Ron, Ginny, Neville, Seamus et McGonagall.' }
     ],
     en: [
-      { y:'2001', t:'Philosopher’s Stone', d:'A 3D action-adventure where you play Harry through his first year at Hogwarts. Learn spells like Flipendo and Lumos, explore the castle and its grounds, and collect Bertie Bott’s Every Flavour Beans and Famous Witches and Wizards cards. From flying lessons to the dungeons below, relive the adventure that introduced a whole generation of players to Hogwarts.' },
-      { y:'2002', t:'Chamber of Secrets', d:'Back to Hogwarts for a second year with far more to do. The castle becomes a true open world you can roam freely between lessons. New spells, wizard duels, playable Quidditch matches and a bigger bestiary, with house-elves, giant spiders and the Basilisk. The game that set the standard for what a Harry Potter game could be.' },
+      { y:'2001', t:'Philosopher’s Stone', d:'First year at Hogwarts. You go to lessons, learn your first spells, Flipendo included, and search the castle for Every Flavour Beans and wizard cards.' },
+      { y:'2002', t:'Chamber of Secrets', d:'Second year. Between lessons, you can wander the castle as you like. There are also duels and Quidditch matches.' },
       { y:'2003', t:'Quidditch World Cup', d:'A whole game about Quidditch. You start with your house team at Hogwarts, then play the World Cup with one of nine national teams. Two people can play on the same screen.' },
-      { y:'2004', t:'Prisoner of Azkaban', d:'For the first time you play as three characters — Harry, Ron and Hermione — each with abilities you’ll need to solve the puzzles. Harry drives off Dementors with Expecto Patronum, Hermione turns statues into creatures, and Ron pulls things towards him with Carpe Retractum. Working as a team gives real depth to exploring Hogwarts and beyond, from the Shrieking Shack to the Forbidden Forest.' },
-      { y:'2005', t:'Goblet of Fire', d:'The Triwizard Tournament, in co-op for up to three players. Face the Hungarian Horntail, dive into the Black Lake and find your way through the maze. This one is all about action and teamwork: cast combined spells, protect your friends and adapt your tactics to each task. Fast-paced action unlike anything else in the series.' },
-      { y:'2007', t:'Order of the Phoenix', d:'Hogwarts as you’ve never seen it: a fully open castle where every corridor, room and secret passage can be explored. Recruit Dumbledore’s Army, learn new spells with wand gestures, and stand up to Umbridge and the Death Eaters. The most faithful and ambitious version of the castle ever put in a video game.' },
-      { y:'2009', t:'Half-Blood Prince', d:'Three ways to play: real-time wizard duels, potion-making and free exploration of Hogwarts. The castle is bigger than ever, with new areas and side quests. Take on tougher and tougher opponents, master the Half-Blood Prince’s potions and uncover the school’s darkest secrets.' },
-      { y:'2010', t:'Deathly Hallows — Part 1', d:'A complete change of direction. Hogwarts is behind you: this is a third-person action game, with Harry, Ron and Hermione on the run from the Death Eaters across England. Take cover, fight with a range of attack spells and slip through stealth missions. From the Ministry of Magic to the Forest of Dean, the hunt for the Horcruxes begins.' },
-      { y:'2011', t:'Deathly Hallows — Part 2', d:'The Battle of Hogwarts. The last game in the series is all about the final showdown. Play as Harry, but also as Hermione, Ron, Ginny, Seamus, Neville and even Professor McGonagall. Defend the castle room by room, destroy the last Horcruxes and face Voldemort in one final duel.' }
+      { y:'2004', t:'Prisoner of Azkaban', d:'You play as Harry, Ron and Hermione. Each has their own spells, and it takes all three to solve the puzzles.' },
+      { y:'2005', t:'Goblet of Fire', d:'The Triwizard Tournament, alone or with up to three players. It’s an action game split into levels: the dragon, the lake, the maze.' },
+      { y:'2007', t:'Order of the Phoenix', d:'Hogwarts is open to explore, from the grounds to the secret passages. You bring together Dumbledore’s Army and cast spells with wand gestures.' },
+      { y:'2009', t:'Half-Blood Prince', d:'Sixth year. Hogwarts is still open to explore, with duels, potions to brew and Quidditch matches.' },
+      { y:'2010', t:'Deathly Hallows — Part 1', d:'Harry, Ron and Hermione have left Hogwarts and are being hunted. It’s an action game where you take cover to cast spells, with a few stealth sections.' },
+      { y:'2011', t:'Deathly Hallows — Part 2', d:'The Battle of Hogwarts. It plays like Part 1, but you also get to be Hermione, Ron, Ginny, Neville, Seamus and McGonagall.' }
     ],
     es: [
-      { y:'2001', t:'La piedra filosofal', d:'Aventura de acción en 3D en la que te pones en la piel de Harry durante su primer curso en Hogwarts. Aprende hechizos como Flipendo y Lumos, explora el castillo y sus alrededores, y colecciona grageas Bertie Bott de todos los sabores y cromos de magos famosos. De las clases de vuelo a los subterráneos del castillo, revive la aventura con la que toda una generación de jugadores descubrió Hogwarts.' },
-      { y:'2002', t:'La cámara secreta', d:'Vuelve a Hogwarts para un segundo curso con mucho más que hacer. El castillo se convierte en un auténtico mundo abierto que puedes recorrer libremente entre clase y clase. Nuevos hechizos, duelos de magos, partidos de quidditch y un bestiario más amplio, con elfos domésticos, acromántulas y el basilisco. El juego que marcó cómo tenía que ser un Harry Potter interactivo.' },
+      { y:'2001', t:'La piedra filosofal', d:'Primer curso en Hogwarts. Vas a clase, aprendes tus primeros hechizos, Flipendo entre ellos, y buscas grageas y cromos de magos por el castillo.' },
+      { y:'2002', t:'La cámara secreta', d:'Segundo curso. Entre clase y clase puedes pasear por el castillo a tu aire. También hay duelos y partidos de quidditch.' },
       { y:'2003', t:'Quidditch, Copa del Mundo', d:'Un juego dedicado por completo al quidditch. Empiezas con el equipo de tu casa en Hogwarts y después juegas la Copa del Mundo con una de las nueve selecciones. Pueden jugar dos personas en la misma pantalla.' },
-      { y:'2004', t:'El prisionero de Azkaban', d:'Por primera vez juegas con tres personajes —Harry, Ron y Hermione—, cada uno con habilidades propias que necesitarás para resolver los acertijos. Harry ahuyenta a los dementores con Expecto Patronum, Hermione convierte las estatuas en criaturas y Ron atrae objetos hacia él con Carpe Retractum. Jugar en equipo le da mucha más profundidad a explorar Hogwarts y sus alrededores, de la Casa de los Gritos al Bosque Prohibido.' },
-      { y:'2005', t:'El cáliz de fuego', d:'El Torneo de los Tres Magos en cooperativo, hasta para tres jugadores. Enfréntate al Colacuerno Húngaro, sumérgete en el Lago Negro y recorre el laberinto. Aquí mandan la acción y el trabajo en equipo: lanza hechizos combinados, protege a tus compañeros y adapta tu estrategia a cada prueba. Un ritmo frenético que no se parece a nada del resto de la saga.' },
-      { y:'2007', t:'La Orden del Fénix', d:'Un Hogwarts abierto como nunca se había visto: cada pasillo, cada sala y cada pasadizo secreto se puede recorrer libremente. Recluta al Ejército de Dumbledore, aprende nuevos hechizos con gestos de varita y plántales cara a Umbridge y a los mortífagos. La versión más fiel y ambiciosa del castillo que se ha hecho nunca en un videojuego.' },
-      { y:'2009', t:'El misterio del príncipe', d:'Tres formas de jugar: duelos de magos en tiempo real, preparación de pociones y exploración libre de Hogwarts. El castillo es más grande que nunca, con nuevas zonas y misiones secundarias. Enfréntate a rivales cada vez más duros, domina las pociones del Príncipe Mestizo y descubre los secretos más oscuros del colegio.' },
-      { y:'2010', t:'Las Reliquias de la Muerte — Parte 1', d:'Un cambio radical respecto a las entregas anteriores. Se acabó explorar Hogwarts: es un juego de acción en tercera persona en el que Harry, Ron y Hermione huyen de los mortífagos por toda Inglaterra. Coberturas, hechizos de ataque variados y misiones de sigilo. Del Ministerio de Magia al bosque de Dean, empieza la caza de los Horrocruxes.' },
-      { y:'2011', t:'Las Reliquias de la Muerte — Parte 2', d:'La Batalla de Hogwarts. El último juego de la saga se centra por completo en el enfrentamiento final. Juega como Harry, pero también como Hermione, Ron, Ginny, Seamus, Neville e incluso la profesora McGonagall. Defiende el castillo sala por sala, destruye los últimos Horrocruxes y enfréntate a Voldemort en un duelo final.' }
+      { y:'2004', t:'El prisionero de Azkaban', d:'Juegas con Harry, Ron y Hermione. Cada uno tiene sus propios hechizos, y hacen falta los tres para resolver los acertijos.' },
+      { y:'2005', t:'El cáliz de fuego', d:'El Torneo de los Tres Magos, en solitario o hasta tres jugadores. Es un juego de acción dividido en niveles: el dragón, el lago, el laberinto.' },
+      { y:'2007', t:'La Orden del Fénix', d:'Puedes recorrer Hogwarts libremente, de los terrenos a los pasadizos secretos. Reúnes al Ejército de Dumbledore y lanzas los hechizos con gestos de varita.' },
+      { y:'2009', t:'El misterio del príncipe', d:'Sexto curso. Hogwarts se sigue recorriendo libremente, con duelos, pociones que preparar y partidos de quidditch.' },
+      { y:'2010', t:'Las Reliquias de la Muerte — Parte 1', d:'Harry, Ron y Hermione han dejado Hogwarts y los están buscando. Es un juego de acción en el que te pones a cubierto para lanzar hechizos, con algunas partes de sigilo.' },
+      { y:'2011', t:'Las Reliquias de la Muerte — Parte 2', d:'La Batalla de Hogwarts. Se juega como la primera parte, pero también llevas a Hermione, Ron, Ginny, Neville, Seamus y McGonagall.' }
     ]
   };
   var bgMap = [
@@ -471,18 +446,17 @@
   });
 
   /* --- GitHub data --- */
-  var dlEl = document.getElementById('dl-count');
   var verEl = document.getElementById('version');
   var buildEl = document.getElementById('dl-build');
-  var latestTag = '';
+  var latestTag = '', downloads = 0;
 
   // Version et poids reels sous le bouton. Sans reponse de l'API, la ligne garde
   // son texte de repli ecrit dans le HTML : elle ne doit jamais rester vide.
   var RELEASES_URL = 'https://github.com/ludvdber/AccioLauncher/releases/latest';
   var buildWords = {
-    fr: { oss: 'Gratuit et open-source', notes: 'Notes de version' },
-    en: { oss: 'Free and open source', notes: 'Release notes' },
-    es: { oss: 'Gratis y de código abierto', notes: 'Notas de la versión' }
+    fr: { oss: 'Gratuit et open-source', notes: 'Notes de version', dl: 'téléchargements' },
+    en: { oss: 'Free and open source', notes: 'Release notes', dl: 'downloads' },
+    es: { oss: 'Gratis y de código abierto', notes: 'Notas de la versión', dl: 'descargas' }
   };
   // Le numero de version est lui-meme le lien vers le changelog. Tant que l'API
   // n'a pas repondu, le lien garde son libelle : le changelog reste joignable.
@@ -492,8 +466,9 @@
     var label = latestTag ? 'Version ' + latestTag.replace(/^v/, '') : w.notes;
     var parts = ['<a href="' + RELEASES_URL + '" target="_blank" rel="noopener" title="' +
                  w.notes + '">' + label + '</a>'];
-    parts.push(w.oss);
-    buildEl.innerHTML = parts.join('<span class="hero-sep">·</span>');
+    parts.push('<span class="dl-info">' + w.oss + '</span>');
+    if (downloads) parts.push('<span class="dl-info">' + downloads.toLocaleString(currentLang) + ' ' + w.dl + '</span>');
+    buildEl.innerHTML = parts.join(' <span class="hero-sep">·</span> ');
   }
   fetch('https://api.github.com/repos/ludvdber/AccioLauncher/releases?per_page=100')
     .then(function (r) { if (!r.ok) throw r; return r.json(); })
@@ -504,7 +479,7 @@
       rel.forEach(function (r) {
         r.assets.forEach(function (a) { if (/\.(exe|AppImage)$/.test(a.name)) t += a.download_count; });
       });
-      if (dlEl) animateCount(dlEl, t);
+      downloads = t;
       var latest = rel.find(function (r) { return !r.prerelease; }) || rel[0];
       if (latest) {
         latestTag = latest.tag_name || '';
@@ -544,11 +519,14 @@
      et le bloc s'afficherait loin de l'endroit ou le visiteur regarde. */
   var thanks = document.getElementById('dl-thanks');
   var thanksLinux = thanks && thanks.querySelector('.dl-thanks-linux');
+  var thanksWin = thanks && thanks.querySelector('.dl-thanks-win');
   if (thanks) {
     document.querySelectorAll('a.cta[href*="releases/latest/download/"]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         (btn.closest('.dl-choice') || btn).insertAdjacentElement('afterend', thanks);
-        if (thanksLinux) thanksLinux.hidden = btn.getAttribute('data-os') !== 'linux';
+        var os = btn.getAttribute('data-os');
+        if (thanksLinux) thanksLinux.hidden = os !== 'linux';
+        if (thanksWin) thanksWin.hidden = os !== 'windows';
         thanks.hidden = false;
       });
     });
@@ -614,59 +592,6 @@
     });
   }
 
-  /* --- Animated count (triggered when visible) --- */
-  function animateCount(el, target) {
-    if (!el || target === 0) { if (el) el.textContent = '0'; return; }
-    function run() {
-      var dur = 1400, start = performance.now();
-      (function step(now) {
-        var p = Math.min((now - start) / dur, 1);
-        el.textContent = Math.round((1 - Math.pow(1 - p, 3)) * target).toLocaleString();
-        if (p < 1) requestAnimationFrame(step);
-      })(performance.now());
-    }
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) { run(); io.disconnect(); }
-      }, { threshold: 0.5 });
-      io.observe(el);
-    } else { run(); }
-  }
-
-  /* --- Typing animation on hero subtitle --- */
-  var typed = document.getElementById('hero-typed');
-  var frPhrase = 'Revivez les 9 jeux Harry Potter PC avec des graphismes modernes.';
-  var phrase = frPhrase;
-  var typedLang = 'fr';
-  var ti = 0, typeRun = 0;
-  // Chaque frappe porte un jeton : changer de langue en cours de route annule
-  // la precedente au lieu de melanger deux phrases dans le meme element.
-  function typeNext(run) {
-    if (run !== typeRun || !typed) return;
-    if (ti < phrase.length) {
-      typed.textContent += phrase[ti];
-      ti++;
-      setTimeout(function () { typeNext(run); }, 35 + Math.random() * 25);
-    } else {
-      typed.classList.add('typed-done');
-    }
-  }
-  function startTyping(delay) {
-    typeRun++;
-    var run = typeRun;
-    ti = 0;
-    typed.textContent = '';
-    typed.classList.remove('typed-done');
-    setTimeout(function () { typeNext(run); }, delay);
-  }
-  if (typed) {
-    if (reduced) {
-      typed.classList.add('typed-done');
-    } else {
-      startTyping(800);
-    }
-  }
-
   /* --- Back to top --- */
   var btt = document.getElementById('btt');
   if (btt) {
@@ -683,12 +608,7 @@
   if (heroFade && !reduced) {
     addEventListener('scroll', function () {
       var ratio = Math.min(scrollY / (innerHeight * 0.7), 1);
-      // Les valeurs de depart doivent etre celles du CSS : sinon le hero
-      // s'assombrit d'un coup au premier pixel de defilement, et n'y revient
-      // jamais puisque ce style en ligne l'emporte ensuite sur la feuille.
-      heroFade.style.background =
-        'radial-gradient(ellipse at center, rgba(6,6,17,' + (0.12 + ratio * 0.68) + ') 0%, rgba(6,6,17,1) ' + (92 - ratio * 37) + '%),' +
-        'linear-gradient(180deg, rgba(6,6,17,' + (0.06 + ratio * 0.64) + ') 0%, rgba(6,6,17,' + (0.22 + ratio * 0.68) + ') 50%, rgba(6,6,17,1) 100%)';
+      heroFade.style.setProperty('--sombre', ratio * 0.7);
     });
   }
 
@@ -833,8 +753,8 @@
       if (eeBuffer === eeTarget) {
         eeMsg.classList.add('show');
         // Burst of gold particles
-        if (c && c.width) {
-          if (!running) { resize(); running = true; tick(); }
+        if (!reduced) {
+          if (!running) resize();
           for (var i = 0; i < 60; i++) {
             ps.push({
               x: c.width / 2 + (Math.random() - 0.5) * 600,
@@ -844,9 +764,10 @@
               osc: Math.random() * 4,
               os: Math.random() * 0.03,
               ph: Math.random() * 6.28,
-              col: 'rgba(242,215,117,' + (Math.random() * 0.7 + 0.3) + ')'
+      col: 'rgba(242,215,117,' + (Math.random() * 0.7 + 0.3) + ')'
             });
           }
+          if (!running) tick();
         }
         setTimeout(function () { eeMsg.classList.remove('show'); eeBuffer = ''; }, 4000);
       }
@@ -863,10 +784,8 @@
   var i18n = {
     en: {
       nav_games: 'Games', nav_compare: 'Before/After', nav_community: 'Community', nav_dl: 'Download',
-      hero_cta: 'Download for Windows', hero_downloads: 'downloads', hero_own: 'The games remain the property of Warner Bros. and Electronic Arts: to play them legally, you must own an original copy (CD, DVD or digital purchase).',
-      hero_typed: 'Relive all 9 Harry Potter PC games with modern graphics.',
-      hero_warn_q: 'Windows will show a warning the first time you run it — that’s normal.',
-      hero_warn_a: 'The launcher is free and isn’t signed with a paid certificate, so Windows shows “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>.',
+      hero_cta: 'Download for Windows', hero_own: 'You need to own an original copy of the games. They belong to Warner Bros. and Electronic Arts.',
+      hero_sub: 'Play all 9 Harry Potter PC games again.',
       games_heading: 'The Games', games_sub: 'Released between 2001 and 2011. All nine are playable in the launcher, including Quidditch World Cup.', games_cta: 'Download for Windows',
       game1_title: "Philosopher’s Stone",
       game2_title: 'Chamber of Secrets',
@@ -877,7 +796,7 @@
       game7_title: 'Deathly Hallows — 1',
       game8_title: 'Deathly Hallows — 2',
       gameq_title: 'Quidditch World Cup',
-      preview_heading: 'The Launcher', preview_sub: 'Everything is set up from the very first launch. Pick a game and play.',
+      preview_heading: 'The Launcher', preview_sub: 'Pick a game, install it and play. The settings are already done for you.',
       preview_tab1: 'Catalogue', preview_tab2: 'Installed game', preview_tab3: 'Settings',
       preview_tab4: 'Collections', preview_tab5: 'Characters', preview_tab6: 'Folio',
       preview_tab7: 'Your copy', preview_tab8: 'Speedrun (beta)',
@@ -887,7 +806,7 @@
       pf4: 'One-click Resume',
       pf5: 'The games’ music and cutscenes',
       pf6: 'Folio, medals and 3D characters',
-      compare_heading: 'Before / After', compare_sub: 'What the graphics upgrade changes, game by game.',
+      compare_heading: 'Before / After', compare_sub: 'The same spot, without and with Accio.',
       ctab1: 'Hogwarts corridors', ctab2: 'Common room',
       ctab3: 'Library', ctab4: 'The castle',
       ctab5: 'The Burrow', ctab6: 'The grounds at night',
@@ -895,35 +814,34 @@
       ctab10: 'The wedding', ctab11: 'Gringotts',
       ctab12: 'The passing challenge', ctab13: 'The stadium',
       slider_hint: 'Drag to compare',
-      compare_caption: 'Before: the game as it was on release. After: the same moment with Accio Launcher.',
       community_heading: 'Community',
-      community_sub: 'Accio Launcher is shaped by the people who use it. Your bug reports get things fixed, and your screenshots show others what it can do.',
+      community_sub: 'Got a problem, a question or an idea? Come and talk about it.',
       ccard1_t: 'Report a bug',
-      ccard1_d: 'Game won’t start? Download stuck? Something looks off? Open an issue on GitHub. It’s the fastest way to get it fixed — and it saves everyone else from running into the same problem.',
+      ccard1_d: 'A game won’t start, or something looks wrong? Describe the problem on GitHub, with a screenshot if you can.',
       ccard1_cta: 'Open an issue',
       ccard2_t: 'Share your screenshots',
-      ccard2_d: 'A Hogwarts corridor in perfect light, a duel caught at just the right moment, the castle at sunset: post them in the #accio-medias channel on Discord, straight from the launcher’s gallery. The best ones will be featured on this site, credited to you. Posting there means you agree to it.',
+      ccard2_d: 'Post them in #accio-medias on Discord. Some will be shown on this site with your username: by posting, you agree to that.',
       ccard4_t: 'Do you draw?',
-      ccard4_d: 'Covers, trailers, wizard cards, loading screens: the launcher and the games are looking for artists. Every piece we use carries its author’s name.',
+      ccard4_d: 'We’re looking for covers, wizard cards and loading screens. Your name is shown with your artwork.',
       ccard4_cta: 'See what we need',
       ccard3_t: 'Share an idea',
-      ccard3_d: 'Missing a feature, or something that bugs you? Suggest it. The launcher is available in English, French and Spanish, and adding a language doesn’t take any code — just a translation file.',
+      ccard3_d: 'Is an option missing? Say so on GitHub. You can also translate the launcher into your language.',
       ccard3_cta: 'Suggest', ccard3_cta2: 'Help translate',
       faq_heading: 'FAQ',
       faq1_q: 'Is it legal?', faq1_a: 'Accio Launcher contains no game files. The archives it installs replace original discs that are damaged, lost or unreadable on a modern PC: they are meant for people who own an original copy of each game (CD, DVD or digital purchase). The games remain the property of Warner Bros. and Electronic Arts, and the project is affiliated with neither. A rights holder who asks for a file to be removed gets it removed within 48 hours.',
       faq11_q: 'I already own the games, can I use my copy?', faq11_a: 'Yes, you can start from your CD or DVD, an ISO image, an archive or a game that’s already installed.',
-      faq2_q: 'Is it free?', faq2_a: 'Yes, completely. It’s open-source, with no ads and no tracking.',
-      faq3_q: 'Is it safe?', faq3_a: 'The code is public on GitHub. Every download is verified as it comes in: if a file is damaged or tampered with along the way, it’s rejected. No account, no data collection, no ads.',
-      faq4_q: 'What do the graphics look like?', faq4_a: 'The picture follows your screen’s resolution, up to 4K, with cleaner edges and reworked lighting, depending on the game. Three presets, from Light to Maximum, are one click away in the game’s settings. Everything comes pre-configured, so there’s nothing else to install.',
-      faq5_q: 'Are all 9 games available?', faq5_a: 'Yes: the eight games based on the films, plus Quidditch World Cup since version 1.6.1.',
-      faq6_q: 'Why does Windows show a warning?', faq6_a: 'That’s expected. The launcher is free, and a code-signing certificate costs several hundred euros a year, so Windows shows “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>. The file comes straight from the project’s GitHub page — the same place as the source code.',
-      faq7_q: 'Do I need to reinstall it for every update?', faq7_a: 'No. The launcher updates itself in one click, and your installed games stay put.',
-      faq8_q: 'What do I need?', faq8_a: 'Windows 10 or 11, or Linux, 8 GB of RAM and a graphics card with 2 GB of video memory. Make sure you have room for the biggest game — the launcher checks your free space and warns you before downloading.',
-      faq9_q: 'What about Linux or Steam Deck?', faq9_a: 'Yes: Steam Deck, Bazzite, Fedora, Ubuntu… Download the Linux file, make it executable (right-click → Properties), then run it. The games run through Proton or Wine, and the launcher installs what they need by itself; the <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">Linux guide</a> covers the setup. All nine games have been tried on Linux and work. Something wrong? Tell us on <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> or <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
-      faq10_q: 'Can I change the difficulty?', faq10_a: 'Yes, since version 1.4, from Philosopher’s Stone to Half-Blood Prince: Relaxed, Normal, Hard or Hardcore, Story in Order of the Phoenix, and “Custom” to set each modifier. For the bravest, one life: the first death ends the run, and your usual saves are never touched. These modes are still being tested, so your feedback on Discord is welcome.',
+      faq2_q: 'Is it free?', faq2_a: 'Yes. No ads, no account to create, and the code is open.',
+      faq3_q: 'Is it safe?', faq3_a: 'The code is public on GitHub and every download is checked. No data is collected.',
+      faq4_q: 'What do the graphics look like?', faq4_a: 'The picture follows your screen’s resolution, up to 4K. Each game’s settings have three quality levels, from Light to Maximum.',
+      faq5_q: 'Are all 9 games available?', faq5_a: 'Yes, the eight games based on the films and Quidditch World Cup.',
+      faq6_q: 'Why does Windows show a warning?', faq6_a: 'That’s normal. Avoiding it takes a certificate that costs several hundred euros a year, and Accio is free. Click <em>More info</em>, then <em>Run anyway</em>.',
+      faq7_q: 'Do I need to reinstall it for every update?', faq7_a: 'No, it updates in one click. Your games stay installed.',
+      faq8_q: 'What do I need?', faq8_a: 'Windows 10 or 11, or Linux. 8 GB of RAM and a graphics card with 2 GB. The launcher warns you if your disk is too full.',
+      faq9_q: 'What about Linux or Steam Deck?', faq9_a: 'Yes, all nine games have been tried on Linux and work. Download the Linux file, make it executable (right-click → Properties), then run it. The rest is in the <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">Linux guide</a>.',
+      faq10_q: 'Can I change the difficulty?', faq10_a: 'Yes, for the games covering years 1 to 6: Relaxed, Normal, Hard, Hardcore or custom. There’s also a one-life mode, which leaves your saves alone. All of this is still being tested.',
       support_heading: 'Support the project',
-      support_text: 'Made by one person in their spare time, with no ads and nothing to buy — simply to bring these games back to life.',
-      support_goal: 'Ko-fi goal: €100, for the domain names, hosting and backups of Accio and the other free projects. Donations pay for no game.',
+      support_text: 'Accio is made by one person in their spare time. If you like the launcher, you can buy them a coffee.',
+      support_goal: 'Donations pay for the domain names, hosting and backups of Accio and the other free projects. They don’t pay for any game. Goal: €100.',
       kofi_cta: 'Buy me a coffee on Ko-fi',
       footer_oss: 'Source code on <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">GitHub</a> — GNU GPL v3 licence.',
       fl_launcher: 'The launcher', fl_catalog: 'The game catalogue', fl_issues: 'Report a bug',
@@ -953,17 +871,16 @@
       aria_music: 'Music', title_music: 'Ambient music', aria_menu: 'Menu',
       aria_close: 'Close', aria_compare: 'Before/after comparison', aria_top: 'Back to top',
       dl_thanks_title: 'Your download has started. Enjoy the games!',
+      dl_thanks_win: 'Windows will show a warning the first time: click <em>More info</em>, then <em>Run anyway</em>.',
       dl_thanks_linux: 'On Linux, make the file executable (right-click → Properties), then run it. Something wrong? Tell us on <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> or <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
-      dl_thanks_star: 'If you enjoy it, a <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">star on GitHub</a> helps other players find it.',
+      dl_thanks_star: 'If you like the launcher, leave a <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">star on GitHub</a>.',
       ee_main: 'I solemnly swear that I am up to no good.',
       ee_sub: 'Mischief managed.'
     },
     es: {
       nav_games: 'Juegos', nav_compare: 'Antes/Después', nav_community: 'Comunidad', nav_dl: 'Descargar',
-      hero_cta: 'Descargar para Windows', hero_downloads: 'descargas', hero_own: 'Los juegos siguen siendo propiedad de Warner Bros. y Electronic Arts: para jugarlos legalmente, hay que poseer una copia original (CD, DVD o compra digital).',
-      hero_typed: 'Revive los 9 juegos de Harry Potter para PC con gráficos modernos.',
-      hero_warn_q: 'Windows mostrará una advertencia la primera vez que lo abras. Es normal.',
-      hero_warn_a: 'Como el launcher es gratuito, no está firmado con un certificado de pago, así que Windows muestra «Windows protegió su PC». Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>.',
+      hero_cta: 'Descargar para Windows', hero_own: 'Tienes que poseer una copia original de los juegos. Pertenecen a Warner Bros. y Electronic Arts.',
+      hero_sub: 'Vuelve a jugar a los 9 juegos de Harry Potter para PC.',
       games_heading: 'Los juegos', games_sub: 'Publicados entre 2001 y 2011. Los nueve se pueden jugar en el launcher, incluida la Copa del Mundo de Quidditch.', games_cta: 'Descargar para Windows',
       game1_title: 'La piedra filosofal',
       game2_title: 'La cámara secreta',
@@ -974,7 +891,7 @@
       game7_title: 'Las Reliquias de la Muerte — 1',
       game8_title: 'Las Reliquias de la Muerte — 2',
       gameq_title: 'Quidditch, Copa del Mundo',
-      preview_heading: 'El launcher', preview_sub: 'Todo está listo desde el primer arranque. Elige un juego y a jugar.',
+      preview_heading: 'El launcher', preview_sub: 'Elige un juego, instálalo y juega. Los ajustes ya están hechos.',
       preview_tab1: 'Catálogo', preview_tab2: 'Juego instalado', preview_tab3: 'Ajustes',
       preview_tab4: 'Colecciones', preview_tab5: 'Personajes', preview_tab6: 'Folio',
       preview_tab7: 'Tu copia', preview_tab8: 'Carrera (beta)',
@@ -984,7 +901,7 @@
       pf4: 'Continuar en un clic',
       pf5: 'La música y las cinemáticas',
       pf6: 'Folio, medallas y personajes en 3D',
-      compare_heading: 'Antes / Después', compare_sub: 'Así cambian los gráficos, juego a juego.',
+      compare_heading: 'Antes / Después', compare_sub: 'El mismo sitio, sin Accio y con Accio.',
       ctab1: 'Pasillos de Hogwarts', ctab2: 'Sala común',
       ctab3: 'Biblioteca', ctab4: 'El castillo',
       ctab5: 'La Madriguera', ctab6: 'Los terrenos de noche',
@@ -992,35 +909,34 @@
       ctab10: 'La boda', ctab11: 'Gringotts',
       ctab12: 'El desafío de pases', ctab13: 'El estadio',
       slider_hint: 'Arrastra para comparar',
-      compare_caption: 'Antes: el juego tal como salió. Después: el mismo momento con Accio Launcher.',
       community_heading: 'Comunidad',
-      community_sub: 'Accio Launcher crece gracias a su comunidad. Tus reportes ayudan a corregir errores, y tus capturas, a que más gente lo descubra.',
+      community_sub: '¿Un problema, una duda, una idea? Ven a contárnoslo.',
       ccard1_t: 'Reporta un error',
-      ccard1_d: 'Si un juego no arranca, una descarga se queda a medias o algo se ve raro, abre un reporte en GitHub. Es la forma más rápida de que se arregle, y así les ahorras el mismo problema a los demás.',
+      ccard1_d: '¿Un juego no arranca o algo se ve mal? Describe el problema en GitHub, con una captura si puedes.',
       ccard1_cta: 'Abrir un reporte',
       ccard2_t: 'Comparte tus capturas',
-      ccard2_d: 'Un pasillo de Hogwarts bien iluminado, un duelo captado en el momento justo, el castillo al atardecer… Si haces una captura que te gusta, publícala en el canal #accio-medias de Discord, directamente desde la galería del launcher. Las mejores aparecerán en esta web, con tu nombre: al publicar allí, aceptas que se muestren aquí.',
+      ccard2_d: 'Publícalas en #accio-medias, en Discord. Algunas se mostrarán en esta web con tu nombre de usuario: al publicarlas, das tu permiso.',
       ccard4_t: '¿Dibujas?',
-      ccard4_d: 'Portadas, tráileres, cromos de magos, pantallas de carga: el launcher y los juegos buscan artistas. Cada obra que se use lleva el nombre de su autor.',
+      ccard4_d: 'Buscamos portadas, cromos de magos y pantallas de carga. Tu nombre aparece junto a tu dibujo.',
       ccard4_cta: 'Ver qué buscamos',
       ccard3_t: '¿Tienes una idea?',
-      ccard3_d: 'Si crees que al launcher le falta alguna función o hay algo que cambiarías, cuéntalo en GitHub. Ya está en español, francés e inglés, y para añadir otro idioma no hace falta programar: basta con traducir un archivo.',
+      ccard3_d: '¿Falta alguna opción? Dilo en GitHub. También puedes traducir el launcher a tu idioma.',
       ccard3_cta: 'Sugerir', ccard3_cta2: 'Ayudar a traducir',
       faq_heading: 'Preguntas frecuentes',
       faq1_q: '¿Es legal?', faq1_a: 'Accio Launcher no contiene ningún archivo de los juegos. Los archivos que instala sustituyen discos originales dañados, perdidos o ilegibles en un PC actual: están pensados para quienes poseen una copia original de cada juego (CD, DVD o compra digital). Los juegos siguen siendo propiedad de Warner Bros. y Electronic Arts, y el proyecto no tiene relación con ninguna de las dos. Si un titular de derechos pide retirar un archivo, se retira en 48 horas.',
       faq11_q: 'Ya tengo los juegos, ¿puedo usar mi copia?', faq11_a: 'Sí, puedes usar tu CD o DVD, una imagen ISO, un archivo comprimido o un juego ya instalado.',
-      faq2_q: '¿Es gratis?', faq2_a: 'Sí, completamente. Es de código abierto, no tiene anuncios y no recopila tus datos.',
-      faq3_q: '¿Es seguro?', faq3_a: 'El código es público en GitHub. Cada descarga se verifica: si un archivo llega dañado o modificado, se descarta. No hace falta crear una cuenta, no se recopila ningún dato y no hay anuncios.',
-      faq4_q: '¿Cómo se ven los gráficos?', faq4_a: 'La imagen se adapta a la resolución de tu pantalla, hasta 4K, con bordes más limpios y una iluminación retocada, según el juego. En los ajustes del juego puedes elegir entre tres niveles, de Ligera a Máxima. Todo viene ya configurado, así que no tienes que instalar nada más.',
-      faq5_q: '¿Están disponibles los 9 juegos?', faq5_a: 'Sí: los ocho juegos basados en las películas y, desde la versión 1.6.1, Quidditch, Copa del Mundo.',
-      faq6_q: '¿Por qué Windows muestra una advertencia?', faq6_a: 'Es normal. El launcher es gratuito y no tiene certificado de firma, que cuesta varios cientos de euros al año, así que Windows muestra «Windows protegió su PC». Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>. El archivo se descarga directamente de la página del proyecto en GitHub, el mismo sitio donde está el código.',
-      faq7_q: '¿Tengo que reinstalarlo con cada actualización?', faq7_a: 'No. El launcher se actualiza con un solo clic y tus juegos instalados se quedan como están.',
-      faq8_q: '¿Qué necesito para jugar?', faq8_a: 'Windows 10 u 11, o Linux, 8 GB de RAM y una tarjeta gráfica con 2 GB de memoria. Asegúrate de tener espacio para el juego más grande: el launcher comprueba el espacio libre y te avisa antes de descargar.',
-      faq9_q: '¿Y en Linux o Steam Deck?', faq9_a: 'Sí: Steam Deck, Bazzite, Fedora, Ubuntu… Descarga el archivo para Linux, hazlo ejecutable (clic derecho → Propiedades) y ábrelo. Los juegos funcionan con Proton o Wine, y el launcher instala él mismo lo que les falta; la <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guía para Linux</a> explica la instalación. Los nueve juegos se han probado en Linux y funcionan. ¿Algún problema? Cuéntanoslo en <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
-      faq10_q: '¿Se puede ajustar la dificultad?', faq10_a: 'Sí, desde la versión 1.4, de La piedra filosofal a El misterio del príncipe: Relajado, Normal, Difícil o Hardcore, Relato en La Orden del Fénix, y «Personalizada» para ajustar cada modificador. Para los más valientes, una sola vida: la primera muerte termina la partida, sin tocar nunca tus partidas habituales. Estos modos aún están en pruebas: tus comentarios son bienvenidos en Discord.',
+      faq2_q: '¿Es gratis?', faq2_a: 'Sí. Sin anuncios, sin crear una cuenta y con el código abierto.',
+      faq3_q: '¿Es seguro?', faq3_a: 'El código es público en GitHub y cada descarga se verifica. No se recopila ningún dato.',
+      faq4_q: '¿Cómo se ven los gráficos?', faq4_a: 'La imagen sigue la resolución de tu pantalla, hasta 4K. En los ajustes de cada juego hay tres niveles de calidad, de Ligera a Máxima.',
+      faq5_q: '¿Están disponibles los 9 juegos?', faq5_a: 'Sí, los ocho juegos basados en las películas y Quidditch, Copa del Mundo.',
+      faq6_q: '¿Por qué Windows muestra una advertencia?', faq6_a: 'Es normal. Para evitarlo haría falta un certificado de varios cientos de euros al año, y Accio es gratis. Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>.',
+      faq7_q: '¿Tengo que reinstalarlo con cada actualización?', faq7_a: 'No, se actualiza con un clic. Tus juegos siguen instalados.',
+      faq8_q: '¿Qué necesito para jugar?', faq8_a: 'Windows 10 u 11, o Linux. 8 GB de RAM y una tarjeta gráfica con 2 GB. El launcher te avisa si falta espacio en el disco.',
+      faq9_q: '¿Y en Linux o Steam Deck?', faq9_a: 'Sí, los nueve juegos se han probado en Linux y funcionan. Descarga el archivo para Linux, hazlo ejecutable (clic derecho → Propiedades) y ábrelo. El resto está en la <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guía para Linux</a>.',
+      faq10_q: '¿Se puede ajustar la dificultad?', faq10_a: 'Sí, en los juegos de los cursos 1 a 6: Relajado, Normal, Difícil, Hardcore o personalizada. También hay un modo de una sola vida, que no toca tus partidas guardadas. Todo esto sigue en pruebas.',
       support_heading: 'Apoya el proyecto',
-      support_text: 'Lo desarrolla una sola persona en su tiempo libre, sin anuncios ni nada que comprar, solo por las ganas de devolverles la vida a estos juegos.',
-      support_goal: 'Objetivo en Ko-fi: 100 €, para los dominios, el alojamiento y las copias de seguridad de Accio y de los demás proyectos gratuitos. Las donaciones no pagan ningún juego.',
+      support_text: 'Accio lo hace una sola persona en su tiempo libre. Si te gusta el launcher, puedes invitar a un café.',
+      support_goal: 'Las donaciones pagan los dominios, el alojamiento y las copias de seguridad de Accio y de los demás proyectos gratuitos. No pagan ningún juego. Objetivo: 100 €.',
       kofi_cta: 'Invítame a un café en Ko-fi',
       footer_oss: 'Código fuente en <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">GitHub</a> — licencia GNU GPL v3.',
       fl_launcher: 'El launcher', fl_catalog: 'El catálogo de juegos', fl_issues: 'Reportar un error',
@@ -1050,8 +966,9 @@
       aria_music: 'Música', title_music: 'Música ambiental', aria_menu: 'Menú',
       aria_close: 'Cerrar', aria_compare: 'Comparación antes/después', aria_top: 'Volver arriba',
       dl_thanks_title: 'Ya se está descargando. ¡Que lo disfrutes!',
+      dl_thanks_win: 'Windows mostrará un aviso la primera vez: haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>.',
       dl_thanks_linux: 'En Linux, haz el archivo ejecutable (clic derecho → Propiedades) y ábrelo. ¿Algún problema? Cuéntanoslo en <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
-      dl_thanks_star: 'Si te gusta, <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">dale una estrella en GitHub</a>: así más jugadores lo descubren.',
+      dl_thanks_star: 'Si te gusta el launcher, deja una <a href="https://github.com/ludvdber/AccioLauncher" target="_blank" rel="noopener">estrella en GitHub</a>.',
       ee_main: 'Juro solemnemente que mis intenciones no son buenas.',
       ee_sub: 'Travesura realizada.'
     }
@@ -1126,12 +1043,6 @@
     }
     renderBuild();
     renderDiscord();
-    // Re-run typing animation with correct language
-    if (typed && lang !== typedLang) {
-      typedLang = lang;
-      phrase = lang === 'fr' ? frPhrase : i18n[lang].hero_typed;
-      if (reduced) { typed.textContent = phrase; } else { startTyping(200); }
-    }
   }
 
   function pickLang(lang) {

@@ -12,7 +12,7 @@ const gameFixes = objetDe('gameFixes');
 
 const contenus = valeursDe(/data-i18n="([^"]+)"/g);
 const attributs = valeursDe(/data-i18n-(?:alt|label|title|desc)="([^"]+)"/g);
-const horsDom = ['page_title', 'page_desc', 'hero_typed'];
+const horsDom = ['page_title', 'page_desc'];
 const attendues = [...contenus, ...attributs, ...horsDom];
 
 test('le HTML porte bien des textes à traduire', () => {
