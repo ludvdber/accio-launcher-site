@@ -384,41 +384,6 @@
     "en": "The stadium",
     "es": "El estadio"
   },
-  "videos_titre": {
-    "fr": "Vos vidéos",
-    "en": "Your videos",
-    "es": "Tus vídeos"
-  },
-  "videos_texte": {
-    "fr": "Vous filmez les jeux Harry Potter, ou vous les jouez en live ? Montrez votre chaîne ici.",
-    "en": "Do you film the Harry Potter games, or stream them? Show your channel here.",
-    "es": "¿Grabas los juegos de Harry Potter o los juegas en directo? Enseña tu canal aquí."
-  },
-  "videos_bouton": {
-    "fr": "Apparaître ici",
-    "en": "Get featured",
-    "es": "Aparecer aquí"
-  },
-  "videos_note": {
-    "fr": "Envoyez-nous le lien sur Discord. On ajoute votre vidéo, votre nom et votre chaîne.",
-    "en": "Send us the link on Discord. We add your video, your name and your channel.",
-    "es": "Envíanos el enlace por Discord. Añadimos tu vídeo, tu nombre y tu canal."
-  },
-  "videos_vide": {
-    "fr": "Votre vidéo ici",
-    "en": "Your video here",
-    "es": "Tu vídeo aquí"
-  },
-  "videos_exemple_titre": {
-    "fr": "Le titre de votre vidéo",
-    "en": "Your video title",
-    "es": "El título de tu vídeo"
-  },
-  "videos_exemple_chaine": {
-    "fr": "Votre chaîne · exemple",
-    "en": "Your channel · example",
-    "es": "Tu canal · ejemplo"
-  },
   "communaute_titre": {
     "fr": "La communauté",
     "en": "Community",
@@ -468,6 +433,16 @@
     "fr": "Dans #accio-medias sur Discord. En les postant, vous acceptez qu'elles soient affichées ici avec votre pseudo.",
     "en": "In #accio-medias on Discord. By posting them, you agree to have them shown here with your username.",
     "es": "En #accio-medias, en Discord. Al publicarlas, aceptas que se muestren aquí con tu nombre de usuario."
+  },
+  "videos_titre": {
+    "fr": "Montrer votre chaîne",
+    "en": "Get your channel featured",
+    "es": "Mostrar tu canal"
+  },
+  "videos_texte": {
+    "fr": "Vous filmez ou streamez les jeux Harry Potter ? Proposez votre vidéo et votre chaîne sur Discord pour apparaître sur ce site.",
+    "en": "Do you film or stream the Harry Potter games? Send us your video and channel on Discord to appear on this site.",
+    "es": "¿Grabas o transmites los juegos de Harry Potter? Propón tu vídeo y tu canal en Discord para aparecer en esta web."
   },
   "idee_titre": {
     "fr": "Proposer une idée",

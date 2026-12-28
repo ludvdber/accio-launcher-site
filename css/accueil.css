@@ -305,23 +305,6 @@
 .vignette.on { box-shadow: 0 0 0 3px var(--or); }
 .vignette b { position: absolute; inset: auto 0 0; padding: 14px 6px 4px; text-align: center; background: linear-gradient(transparent, rgba(7, 7, 15, .9)); }
 
-/* ---------- vos vidéos : un mur d'écrans ---------- */
-.chaines { padding: clamp(70px, 11svh, 120px) 0 30px; overflow: hidden; }
-.ctete { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(28px, 5vw, 80px); align-items: end; }
-.ctete p { max-width: 44ch; margin-top: 14px; font-size: 20px; color: var(--clair); }
-.ctete .bt + p { font-size: 16px; color: var(--doux); }
-.mur { --e: min(17.2vw, 340px); display: flex; justify-content: center; align-items: center; gap: calc(var(--e) * .05); margin-top: 54px; perspective: 1300px; transform-style: preserve-3d; }
-.ecr { --a: max(var(--k), calc(var(--k) * -1)); flex: none; width: var(--e); text-align: center; color: #fff; transform: rotateY(calc(var(--k) * -17deg)) translateZ(calc(var(--a) * 22px)); transition: transform .7s cubic-bezier(.2, .8, .2, 1); }
-.ecr:nth-child(3) { width: calc(var(--e) * 1.25); }
-.ecr:hover { transform: rotateY(calc(var(--k) * -9deg)) translateZ(calc(var(--a) * 22px + 40px)); }
-.ecr .im { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; margin-bottom: 14px; overflow: hidden; border-radius: 10px; background: center / cover; box-shadow: 0 0 0 1px #3b3b56, 0 30px 60px rgba(0, 0, 0, .55); }
-.ecr .im::before { content: ""; position: absolute; inset: 0; background: rgba(7, 7, 15, .45); transition: opacity .4s; }
-.ecr:hover .im::before { opacity: .2; }
-.ecr i { position: relative; width: 60px; height: 60px; display: grid; place-items: center; padding-left: 3px; border-radius: 50%; background: rgba(7, 7, 15, .72); color: var(--or-clair); }
-.ecr svg { width: 22px; height: 22px; fill: currentColor; }
-.ecr b { display: block; font-size: 18px; font-weight: 600; line-height: 1.3; }
-.ecr small { font-size: 15px; color: var(--doux); }
-
 /* ---------- communauté ---------- */
 .commu { padding: clamp(70px, 10svh, 110px) 0 60px; }
 .commu .large { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px clamp(32px, 5vw, 80px); align-items: end; }
@@ -450,7 +433,7 @@
 
   .rayon { --b: 52vw; }
   .fleches button { width: 46px; height: 46px; }
-  .coffret, .commu .large, .ctete, .soutien .large { display: block; }
+  .coffret, .commu .large, .soutien .large { display: block; }
   .volet { min-height: 430px; padding: 20px; border-radius: 14px 14px 3px 3px; }
   .livret { padding: 16px 16px 22px; border-radius: 3px 3px 14px 14px; }
   .ouvre .volet { animation: none; }
@@ -476,11 +459,6 @@
   .vignettes { justify-content: flex-start; max-width: none; padding: 8px 20px; overflow-x: auto; scrollbar-width: none; }
   .vignette { flex: 0 0 112px; }
 
-  .ctete > div + div { margin-top: 24px; }
-  .mur { --e: 70vw; align-items: flex-start; justify-content: flex-start; gap: 16px; margin-top: 34px; padding: 0 20px 10px; overflow-x: auto; perspective: none; scroll-snap-type: x mandatory; scroll-padding: 20px; scrollbar-width: none; }
-  .ecr:nth-child(3) { width: 70vw; }
-  .ecr, .ecr:hover { transform: none; scroll-snap-align: start; }
-
   #d-gens { grid-template-columns: 1fr; }
   .nbs { gap: 12px; font-size: 15px; }
   .liste { margin-top: 36px; }
@@ -496,7 +474,7 @@
 /* ---------- mouvement réduit : des fondus seulement ---------- */
 @media (prefers-reduced-motion: reduce) {
   .suite .ic, .mot i, .livret li, .ouvre .livret, .ouvre .volet, .vert::before, .frappe::after, .merci { animation: none !important; }
-  .telecharge, .boite, .fondjeu i, .ecr, .ecran3, .d3, .vignette { transition: none; }
+  .telecharge, .boite, .fondjeu i, .ecran3, .d3, .vignette { transition: none; }
 }
 
 /* ---------- sans JavaScript : la scène se réduit à son ouverture, tout le reste se lit ---------- */
