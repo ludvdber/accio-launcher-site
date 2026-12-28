@@ -170,17 +170,20 @@
 
 body { --depart: 34%; } /* le ciel ne glisse qu'une fois la scène passée */
 
-/* ---------- le rythme : un bloc par section, du ciel entre deux. Chacun a les couleurs d'une maison,
-   toutes aussi sombres ; les coins creusés viennent de l'étoile du logo ---------- */
-.atouts, .comparaison, .commu, .faq, .soutien { --coin: clamp(18px, 2.2vw, 40px); position: relative; isolation: isolate; overflow: hidden; width: min(100% - 2 * var(--bords), 1720px); margin: 0 auto var(--entre); padding: var(--dedans) 0; background: linear-gradient(var(--haut), var(--fond-maison));
+/* ---------- le rythme : un bloc par section, du ciel entre deux. Chacun est la tenture d'une maison :
+   son écu, son cadre gravé, son tissu (dessinés par outils/maisons.mjs) ---------- */
+.atouts, .comparaison, .commu, .faq, .soutien { --cadre: clamp(52px, 6.2vw, 104px); --coin: calc(var(--cadre) * .47); position: relative; isolation: isolate; scroll-margin-top: 36px; width: min(100% - 2 * var(--bords), 1720px); margin: 0 auto var(--entre); padding: var(--dedans) 0; }
+.comparaison { --haut: #54141f; --fond-maison: #370c15; --ecu: url(../assets/maisons/gryffondor-ecu.svg); --gravure: url(../assets/maisons/gryffondor-cadre.svg); --tissu: url(../assets/maisons/gryffondor-tenture.svg); }
+.atouts { --haut: #17336a; --fond-maison: #0f2249; --or: #c08a57; --or-clair: #e6b88c; --ecu: url(../assets/maisons/serdaigle-ecu.svg); --gravure: url(../assets/maisons/serdaigle-cadre.svg); --tissu: url(../assets/maisons/serdaigle-tenture.svg); }
+.commu { --lueur: 11%; --haut: #3a2a08; --fond-maison: #181208; --or: #f0bd2a; --or-clair: #ffd75e; --ecu: url(../assets/maisons/poufsouffle-ecu.svg); --gravure: url(../assets/maisons/poufsouffle-cadre.svg); --tissu: url(../assets/maisons/poufsouffle-tenture.svg); }
+.paire { --haut: #10402f; --fond-maison: #0a2a20; --or: #b9c4c9; --or-clair: #dfe7ea; --ecu: url(../assets/maisons/serpentard-ecu.svg); --gravure: url(../assets/maisons/serpentard-cadre.svg); --tissu: url(../assets/maisons/serpentard-tenture.svg); }
+:is(.atouts, .comparaison, .commu, .faq, .soutien)::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(60% 340px at 50% 0, color-mix(in srgb, var(--or) var(--lueur, 24%), transparent), transparent), var(--tissu) 50% 0 / 120px, linear-gradient(var(--haut), var(--fond-maison));
   mask: radial-gradient(circle var(--coin) at 0 0, transparent 98%, #000) 0 0 / 51% 51% no-repeat, radial-gradient(circle var(--coin) at 100% 0, transparent 98%, #000) 100% 0 / 51% 51% no-repeat, radial-gradient(circle var(--coin) at 0 100%, transparent 98%, #000) 0 100% / 51% 51% no-repeat, radial-gradient(circle var(--coin) at 100% 100%, transparent 98%, #000) 100% 100% / 51% 51% no-repeat; }
-.comparaison { --haut: #54141f; --fond-maison: #370c15; } /* Gryffondor : rouge et or */
-.atouts { --haut: #17336a; --fond-maison: #0f2249; --or: #c08a57; --or-clair: #e6b88c; } /* Serdaigle : bleu et bronze */
-.commu { --haut: #3a2a08; --fond-maison: #181208; --or: #f0bd2a; --or-clair: #ffd75e; } /* Poufsouffle : jaune et noir */
-.paire { --haut: #10402f; --fond-maison: #0a2a20; --or: #b9c4c9; --or-clair: #dfe7ea; } /* Serpentard : vert et argent */
-@supports (corner-shape: scoop) {
-  :is(.atouts, .comparaison, .commu, .faq, .soutien)::before { content: ""; position: absolute; inset: 10px; z-index: -1; border: 1px solid color-mix(in srgb, var(--or-clair) 42%, transparent); border-radius: var(--coin); corner-shape: scoop; pointer-events: none; }
-}
+:is(.atouts, .comparaison, .commu, .faq, .soutien)::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border: var(--cadre) solid transparent; border-image: var(--gravure) 110 / var(--cadre) stretch; }
+.ecu { position: absolute; left: 50%; top: 0; width: clamp(72px, 6.4vw, 104px); aspect-ratio: 100 / 124; translate: -50% -52%; background: var(--ecu) center / contain no-repeat; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .55)); pointer-events: none; }
+:is(.atouts, .comparaison, .commu, .faq, .soutien) h2::after { content: ""; display: block; width: 200px; height: 16px; margin-top: 14px; background: var(--or); mask: url(../assets/maisons/filet.svg) center / contain no-repeat; }
+.comparaison h2::after { margin-inline: auto; }
 /* les questions et le soutien, côte à côte */
 .paire { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); gap: clamp(16px, 2vw, 32px); width: min(100% - 2 * var(--bords), 1720px); margin: 0 auto var(--entre); }
 .paire > section { width: 100%; margin: 0; }
@@ -353,7 +356,7 @@ body { --depart: 34%; } /* le ciel ne glisse qu'une fois la scène passée */
 .soutien p { margin-top: 16px; color: var(--clair); }
 .soutien .grand { font-size: 18px; color: #ececf4; }
 .gestes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.table { --d: 104px; display: grid; place-items: center; width: calc(var(--d) * 1.5); height: calc(var(--d) * 1.4); position: relative; float: right; margin: calc(var(--d) * -.25) calc(var(--d) * -.22) 0 0; background: radial-gradient(closest-side, rgba(214, 167, 44, .26), transparent); perspective: 1100px; }
+.table { --d: clamp(84px, 6vw, 104px); position: absolute; left: 50%; top: 0; display: grid; place-items: center; width: calc(var(--d) * 1.5); height: calc(var(--d) * 1.4); translate: -50% -50%; perspective: 1100px; }
 .piece { position: relative; width: var(--d); height: var(--d); transform-style: preserve-3d; }
 /* la tranche : treize disques empilés, posés par le script */
 .piece i { position: absolute; inset: 0; border-radius: 50%; background: repeating-conic-gradient(#8a6314 0 2deg, #e2b541 2deg 4deg); transform: translateZ(calc(var(--z) * .7px)); }
@@ -436,10 +439,6 @@ body { --depart: 34%; } /* le ciel ne glisse qu'une fois la scène passée */
   .livret ul { grid-template-columns: 1fr; grid-auto-rows: auto; min-height: 0; gap: 0; }
   .livret li { padding: 12px 0; border-radius: 0; background: none; }
   .livret li + li { border-top: 1px solid rgba(255, 255, 255, .1); }
-
-  /* un seul bord : le liseré doublait la marge et rétrécissait le texte */
-  :is(.atouts, .comparaison, .commu, .faq, .soutien)::before { content: none; }
-  .table { --d: 84px; }
 
   .glissiere { aspect-ratio: 4 / 3; }
   .scenes button { padding: 0 13px; }

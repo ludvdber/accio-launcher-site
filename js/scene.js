@@ -49,7 +49,7 @@ export function demarre() {
   }
 
   function dessineOuverture() {
-    const o = 1 - part(u, 0.05, 0.5);
+    const o = 1 - part(u, 0.05, 0.45);
     visible(ouverture, o);
     visible(bas, 1 - part(u, 0.02, 0.25));
     if (!calme) {
@@ -62,12 +62,12 @@ export function demarre() {
 
   // Le launcher monte et se pose à droite, sans détour.
   function dessineFenetre() {
-    const leve = calme ? 1 : freine(part(u, 0.3, 1.05));
+    const leve = calme ? 1 : freine(part(u, 0.45, 1.08));
     const x = W * 0.5 - L * 0.5 - W * 0.05;
     const y = -H * 0.01 + (1 - leve) * H * 0.5;
     const ry = (calme ? 0 : -15) + regard.x * 5 * leve;
     const rx = (calme ? 0 : 5) + (1 - leve) * 24 - regard.y * 4 * leve;
-    visible(fenetre, part(u, 0.3, 0.6));
+    visible(fenetre, part(u, 0.46, 0.72));
     fenetre.style.transform = `translate3d(${x}px,${y}px,0) rotateX(${rx}deg) rotateY(${ry}deg)`;
   }
 
@@ -136,7 +136,7 @@ export function demarre() {
   // --- le voyage automatique -------------------------------------------------
   let voyage = 0; // numéro du voyage en cours, 0 si aucun
   let numero = 0;
-  let parti = scrollY > H * 0.3;
+  let sens = 1; // 1 vers le bas, -1 vers le haut
 
   function mene(position, fini) {
     if (calme) { scrollTo(0, debut() + fini * H); return; }
@@ -155,6 +155,7 @@ export function demarre() {
   const arrete = () => { voyage = 0; };
   function vers(fini, duree) {
     const depart = (scrollY - debut()) / H;
+    sens = Math.sign(fini - depart);
     mene((t) => (t >= duree ? fini : mix(depart, fini, 0.5 - Math.cos((t / duree) * Math.PI) / 2)), fini);
   }
   /** Droit au launcher, là où il se trouve : un point de la scène, ou plus bas sur un petit écran. */
@@ -163,26 +164,29 @@ export function demarre() {
     else vers(POSE, duree);
   };
   function envole() {
-    parti = true;
     auLauncher(900);
   }
 
-  // Le premier geste vers le bas mène au launcher ; remonter ou toucher l'écran rend la main.
+  // Entre l'ouverture et le launcher, un geste mène d'un bout à l'autre, dans les deux sens.
+  // Repartir dans l'autre sens ou toucher l'écran rend la main.
   let dernierY = scrollY;
   addEventListener('scroll', () => {
     const y = scrollY;
-    if (!petit.matches && !voyage && !parti && !calme && y > dernierY && y < H * 0.6) envole();
-    if (y < 4 && y < dernierY) parti = false;
+    const lieu = (y - debut()) / H;
+    if (!petit.matches && !voyage && !calme && y !== dernierY && lieu > 0.004 && lieu < POSE - 0.01) {
+      if (y > dernierY) envole();
+      else vers(0, 900);
+    }
     dernierY = y;
     document.body.classList.toggle('dansscene', y < (petit.matches ? H * 0.3 : debut() + scene.offsetHeight - H * 0.6));
     reveille();
   }, { passive: true });
-  addEventListener('wheel', (e) => { if (e.deltaY < 0) arrete(); }, { passive: true });
+  addEventListener('wheel', (e) => { if (voyage && Math.sign(e.deltaY) !== sens) arrete(); }, { passive: true });
   addEventListener('touchstart', arrete, { passive: true });
   const DESCENDRE = ['ArrowDown', 'PageDown', ' '];
   addEventListener('keydown', (e) => {
     // Le navigateur ajouterait son propre défilement à celui du voyage.
-    if (!petit.matches && !voyage && !parti && !calme && DESCENDRE.includes(e.key) && !e.target.closest('a, button, input, [tabindex]')) {
+    if (!petit.matches && !voyage && !calme && scrollY < 4 && DESCENDRE.includes(e.key) && !e.target.closest('a, button, input, [tabindex]')) {
       e.preventDefault();
       envole();
       return;
@@ -200,12 +204,10 @@ export function demarre() {
     if (!section) return;
     e.preventDefault();
     arrete();
-    parti = true;
     if ('envol' in lien.dataset) {
       auLauncher(1);
     } else if (section.closest('.plateau') || section === scene) {
       scrollTo({ top: 0, behavior: 'instant' });
-      parti = false;
       recale();
     } else {
       section.scrollIntoView({ behavior: 'instant' });

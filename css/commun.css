@@ -23,7 +23,7 @@
   --air: clamp(88px, 15svh, 180px); /* au-dessus et au-dessous de chaque section */
   --bords: clamp(10px, 3vw, 60px); /* de chaque côté d'un panneau */
   --dedans: clamp(64px, 11svh, 120px); /* en haut et en bas d'un panneau */
-  --entre: clamp(56px, 11svh, 120px); /* entre deux panneaux */
+  --entre: clamp(84px, 13svh, 140px); /* entre deux panneaux */
   --sous-titre: clamp(40px, 7svh, 80px); /* entre un titre et son contenu */
 }
 
@@ -83,5 +83,5 @@ h1, h2 { font: 600 clamp(30px, 3.1vw, 54px)/1.15 var(--titres); letter-spacing: 
 .pied-liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; }
 .pied-liens a { font-size: 16px; color: var(--clair); padding: 10px 0; }
 .pied-liens a:hover { color: var(--or-clair); }
-@media (max-width: 768px) { :root { --air: 56px; --bords: 8px; --dedans: 36px; --entre: 40px; --sous-titre: 28px; } #nav { padding: 0 16px; gap: 12px; } }
+@media (max-width: 768px) { :root { --air: 56px; --bords: 8px; --dedans: 60px; --entre: 72px; --sous-titre: 28px; } #nav { padding: 0 16px; gap: 12px; } }
 @media (prefers-reduced-motion: reduce) { .bt { transition: none; } }
