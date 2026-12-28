@@ -144,6 +144,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .hero-dl .dl-info { white-space:nowrap; }
 .hero-dl a { color:inherit; border-bottom:1px solid rgba(232,232,232,0.4); transition:color 0.2s, border-color 0.2s; }
 .hero-dl a:hover { color:var(--gold); border-bottom-color:var(--gold); }
+.hero-own a { color:var(--text); border-bottom:1px solid rgba(232,232,232,0.4); }
+.hero-own a:hover { color:var(--gold); border-bottom-color:var(--gold); }
 .hero-own { margin-top:4px; font-size:14px; line-height:1.5; color:#b9b9cf; }
 .hero-sep { margin:0 4px; opacity:0.5; }
 
@@ -189,19 +191,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   transition:background 0.3s, box-shadow 0.3s, color 0.3s, transform 0.3s;
 }
 .cta:hover { background:var(--gold-l); border-color:var(--gold-l); color:#14100a; }
-/* Deux fichiers, deux boutons. Windows reste l'appel principal ; Linux est une
-   preversion, donc un bouton plus discret qui le dit dans son libelle. */
+/* Windows et Linux : deux boutons identiques, seul le logo change. */
 .dl-choice { display:flex; flex-wrap:wrap; justify-content:center; align-items:stretch; gap:14px; }
-.cta--alt {
-  display:inline-flex; align-items:center; gap:10px;
-  background:rgba(6,6,17,0.5); border-color:var(--gold); color:var(--text);
-  padding:15px 30px;
-}
-.cta--alt:hover { background:rgba(214,167,44,0.18); color:#fff; }
-.cta-tag {
-  font-size:10px; font-weight:400; letter-spacing:1.5px; color:var(--muted);
-  border:1px solid rgba(154,154,184,0.35); padding:2px 6px; line-height:1.4;
-}
+.cta--os { display:inline-flex; align-items:center; gap:14px; min-width:220px; padding:12px 24px; font-size:21px; line-height:1.15; text-align:left; }
+.cta--os svg { flex:none; }
+.cta--os small { display:block; font-family:Georgia,'Times New Roman',serif; font-size:14px; font-weight:400; letter-spacing:0; }
 .dl-thanks-linux { margin-top:8px; padding-top:8px; border-top:1px solid rgba(214,167,44,0.15); }
 .cta--kofi { font-size:15px; padding:14px 36px; border-color:var(--gold-d); }
 .cta--kofi:hover { border-color:var(--gold); }
@@ -782,7 +776,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   .nav-links a { font-size:18px; }
   .nav-dl { margin-left:auto; font-size:10px; padding:4px 10px; }
   .cta { font-size:14px; padding:14px 32px; }
-  .cta--alt { font-size:13px; padding:12px 26px; }
   .gcard-grid { grid-template-columns:repeat(3, minmax(0, 1fr)); gap:10px; }
   .gcard, .gcard[data-game="5"] { grid-column:auto; }
   .gcard-overlay { padding:8px; }
@@ -798,9 +791,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   .nav-dl { padding:4px 8px; letter-spacing:1px; }
   .slider { aspect-ratio:4/3; }
   .preview-features { grid-template-columns:auto; }
-  .dl-choice { flex-direction:column; align-items:center; gap:10px; }
-  .dl-choice .cta { width:100%; max-width:320px; justify-content:center; text-align:center; }
-  .hero .dl-choice .cta { max-width:none; }
+  .dl-choice { flex-wrap:nowrap; gap:10px; padding:0 16px; }
+  .hero .dl-choice { padding:0; }
+  .cta--os { flex:1; min-width:0; justify-content:center; gap:10px; padding:12px 8px; font-size:18px; }
+  .cta--os svg { width:26px; height:26px; }
+  .cta--os small { font-size:13px; }
   .gcard-detail-content { padding:20px 32px 20px 16px; }
 }
 
