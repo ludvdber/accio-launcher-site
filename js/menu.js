@@ -19,6 +19,15 @@ export function demarre() {
   suit();
   haut.onclick = () => scrollTo({ top: 0, behavior: 'instant' });
 
+  // La section au milieu de l'écran s'allume dans le menu.
+  const guet = new IntersectionObserver((entrees) => entrees.forEach(({ target, isIntersecting }) => {
+    const lien = target.id && $(`#liens a[href="#${target.id}"]`);
+    if (!lien) return;
+    if (isIntersecting) lien.setAttribute('aria-current', 'location');
+    else lien.removeAttribute('aria-current');
+  }), { rootMargin: '-45% 0px -55% 0px' });
+  $$('main > section').forEach((section) => guet.observe(section));
+
   const ouvre = (oui) => {
     liens.classList.toggle('ouvert', oui);
     burger.setAttribute('aria-expanded', oui);

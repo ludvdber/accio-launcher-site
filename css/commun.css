@@ -21,11 +21,14 @@
   --interface: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, 'Noto Sans', sans-serif;
   --marge: clamp(20px, 4vw, 48px);
   --air: clamp(88px, 15svh, 180px); /* au-dessus et au-dessous de chaque section */
+  --bords: clamp(10px, 3vw, 60px); /* de chaque côté d'un panneau */
+  --dedans: clamp(64px, 11svh, 120px); /* en haut et en bas d'un panneau */
+  --entre: clamp(56px, 11svh, 120px); /* entre deux panneaux */
   --sous-titre: clamp(40px, 7svh, 80px); /* entre un titre et son contenu */
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-padding-top: 52px; scrollbar-width: thin; scrollbar-color: var(--or-sombre) var(--fond); }
+html { scroll-padding-top: 76px; scrollbar-width: thin; scrollbar-color: var(--or-sombre) var(--fond); }
 body { font: 17px/1.55 var(--texte); color: #e8e8e8; background: var(--fond); overflow-x: clip; }
 /* le ciel : des lueurs et des étoiles derrière toute la page, qui glissent moins vite qu'elle */
 body::before, body::after { content: ""; position: fixed; inset: 0 0 auto; z-index: -1; pointer-events: none; }

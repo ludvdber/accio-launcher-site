@@ -92,6 +92,7 @@ export function demarre() {
   let avant = 0;
   let defile = scrollY;
   let elan = 0;
+  let force = 1;
   const image = (t) => {
     requestAnimationFrame(image);
     if (document.hidden) return;
@@ -100,11 +101,11 @@ export function demarre() {
     elan += (borne(scrollY - defile, -90, 90) - elan) * 0.25;
     if (Math.abs(elan) < 0.05) elan = 0;
     defile = scrollY;
-    // Pleine lumière dans la scène, plus discrète sur les textes qui suivent.
-    const force = defile < finScene ? 1 : 0.4;
+    // Rien ne bouge devant les textes : la poussière s'éteint à la sortie de la scène.
+    force = borne(force + (defile < finScene ? dt : -dt) * 2);
     x.clearRect(0, 0, largeur, hauteur);
     x.globalCompositeOperation = 'lighter';
-    for (const g of grains) {
+    if (force) for (const g of grains) {
       g.phase += g.rythme * dt;
       g.y -= g.v * g.z * dt + elan * g.z * 0.55;
       if (g.y < -20) { g.y = hauteur + 15; g.x = hasard(0, largeur); } else if (g.y > hauteur + 20) { g.y = -15; g.x = hasard(0, largeur); }
