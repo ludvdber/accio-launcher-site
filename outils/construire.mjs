@@ -41,7 +41,7 @@ const SCENES = [
   ['HP7B', [['hp7b_gringotts', 'hp7b-gringotts']]],
   ['Quidditch', [['qwc_stade', 'qwc-stade'], ['qwc_defi', 'qwc-defi']]],
 ];
-const JEU_COMPARE = 'HP2'; // montré en premier
+const JEU_COMPARE = 'HP1'; // montré en premier
 
 const lire = (chemin) => readFileSync(join(RACINE, 'source', chemin), 'utf8');
 const textes = JSON.parse(lire('textes.json'));
