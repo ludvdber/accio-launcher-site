@@ -1,111 +1,74 @@
-// Ce qui casse une page statique sans qu'on s'en aperçoive : une image renommée,
-// une ancre qui ne mène nulle part, un identifiant en double, une accolade oubliée.
+// Ce qui casse une page statique sans qu'on s'en aperçoive : une page oubliée à la
+// construction, une image renommée, une ancre perdue, un bouton vers un fichier absent.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { join } from 'node:path';
-import { html, css, js, RACINE, valeursDe } from './lib.mjs';
+import { dirname, join } from 'node:path';
+import { construire } from '../outils/construire.mjs';
+import { RACINE, accueils, fichiers, lire, pages, valeursDe } from './lib.mjs';
 
-const estLocal = (chemin) =>
-  chemin &&
-  !/^(https?:|mailto:|tel:|data:|#|\/\/)/.test(chemin) &&
-  !chemin.startsWith('/');
+const estLocal = (chemin) => chemin && !/^(https?:|mailto:|data:|#)/.test(chemin);
+const existe = (depuis, ref) => {
+  const chemin = ref.split(/[?#]/)[0];
+  const base = chemin.startsWith('/') ? RACINE : join(RACINE, dirname(depuis));
+  return existsSync(join(base, chemin));
+};
+const absents = (depuis, refs) => refs.filter((r) => estLocal(r) && !existe(depuis, r));
 
-test('chaque fichier référencé par le HTML existe', () => {
-  const refs = [
-    ...valeursDe(/(?:src|href|poster)="([^"]+)"/g),
-    ...valeursDe(/data-(?:src|src-en|before|after)="([^"]+)"/g),
-  ].filter(estLocal);
-
-  assert.ok(refs.length > 10, `seulement ${refs.length} références trouvées`);
-  const absents = refs.filter((r) => !existsSync(join(RACINE, r)));
-  assert.deepEqual(absents, [], 'fichiers référencés mais absents du dépôt');
+test('les pages publiées sortent bien de source/', () => {
+  for (const [chemin, contenu] of Object.entries(construire())) {
+    assert.ok(lire(chemin) === contenu.replace(/\r\n/g, '\n'), `${chemin} n'est plus à jour : node outils/construire.mjs`);
+  }
 });
 
-test('les chemins d’images des onglets passent le filtre de main.js', () => {
-  // main.js refuse tout chemin qui ne ressemble pas à assets/…/nom.jpg. Une image
-  // en .png ou avec une majuscule donnerait un onglet qui ne fait rien au clic.
-  const source = js.match(/function localImage[\s\S]*?if \((\/\^.+?\$\/)\.test\(/);
-  assert.ok(source, 'filtre de localImage introuvable dans main.js');
-  const filtre = eval(source[1]);
-  const refuses = valeursDe(/data-(?:src|src-en|before|after)="([^"]+)"/g).filter((c) => !filtre.test(c));
-  assert.deepEqual(refuses, [], 'chemins que main.js refusera de charger');
+for (const { chemin, html } of [...pages, { chemin: '404.html', html: lire('404.html') }]) {
+  test(`${chemin} : fichiers, ancres, identifiants, images`, () => {
+    const refs = [
+      ...valeursDe(/\s(?:src|href|poster|data-film|data-avant|data-apres|data-apercu)="([^"]+)"/g, html),
+      ...valeursDe(/url\(['"]?([^'")]+)['"]?\)/g, html),
+    ];
+    assert.deepEqual(absents(chemin, refs), [], 'fichiers référencés mais absents du dépôt');
+
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(ids.filter((id, i) => ids.indexOf(id) !== i), [], 'identifiants en double');
+    const perdues = valeursDe(/href="#([^"]+)"/g, html).filter((a) => !ids.includes(a));
+    assert.deepEqual(perdues, [], 'ancres vers une section inexistante');
+
+    const sansAlt = [...html.matchAll(/<img\s[^>]*>/g)].map((m) => m[0]).filter((b) => !/\salt="/.test(b));
+    assert.deepEqual(sansAlt, [], 'images sans attribut alt');
+    assert.equal(html.match(/<h1[\s>]/g)?.length, 1, 'une page a un seul titre principal');
+  });
+}
+
+test('chaque fichier référencé par les feuilles de style existe', () => {
+  for (const feuille of fichiers('css', '.css')) {
+    assert.deepEqual(absents(feuille, valeursDe(/url\(['"]?([^'")]+)['"]?\)/g, lire(feuille))), [], feuille);
+  }
 });
 
-test('chaque fichier référencé par le CSS existe', () => {
-  const refs = valeursDe(/url\(['"]?([^'")]+)['"]?\)/g, css)
-    .filter(estLocal)
-    .map((r) => r.replace(/^\.\.\//, ''));
-
-  const absents = refs.filter((r) => !existsSync(join(RACINE, r)));
-  assert.deepEqual(absents, [], 'fichiers référencés par la feuille de style mais absents');
-});
-
-test('aucun identifiant en double', () => {
-  const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
-  const doublons = ids.filter((id, i) => ids.indexOf(id) !== i);
-  assert.deepEqual([...new Set(doublons)], [], 'identifiants présents plusieurs fois');
-});
-
-test('chaque ancre interne mène quelque part', () => {
-  const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
-  const ancres = valeursDe(/href="#([^"]+)"/g).filter((a) => a !== 'top' || !ids.has('top'));
-  const perdues = ancres.filter((a) => !ids.has(a));
-  assert.deepEqual(perdues, [], 'liens de navigation vers une section inexistante');
-});
-
-test('chaque image porte un texte alternatif', () => {
-  const sansAlt = [...html.matchAll(/<img\s[^>]*>/g)]
-    .map((m) => m[0])
-    .filter((balise) => !/\salt="/.test(balise));
-  assert.deepEqual(sansAlt, [], 'images sans attribut alt');
-});
-
-test('les images lourdes sont chargées à la demande', () => {
-  // Une image sous la ligne de flottaison qui part au chargement, c'est du poids
-  // dépensé pour rien sur la première visite.
-  const pressees = [...html.matchAll(/<img\s[^>]*>/g)]
-    .map((m) => m[0])
-    .filter((b) => /src="assets\/(covers|compare|screenshots)\//.test(b))
-    .filter((b) => !/loading="lazy"/.test(b));
-  assert.deepEqual(pressees, [], 'images de contenu sans loading="lazy"');
-});
-
-test('le JavaScript est syntaxiquement valide', () => {
-  execFileSync(process.execPath, ['--check', join(RACINE, 'js/main.js')]);
-});
-
-test('les données structurées sont du JSON valide', () => {
-  const bloc = html.match(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/);
-  assert.ok(bloc, 'bloc application/ld+json introuvable');
-  const donnees = JSON.parse(bloc[1]);
-  assert.equal(donnees['@type'], 'SoftwareApplication');
-  assert.deepEqual(donnees.inLanguage, ['fr', 'en', 'es']);
-  // La version est remplie depuis l'API : la figer ici, c'est mentir à Google
-  // à la sortie suivante.
-  assert.equal(donnees.softwareVersion, undefined, 'softwareVersion ne doit pas être écrit en dur');
+test('le JavaScript est valide et chaque module importé existe', () => {
+  for (const module of fichiers('js', '.js')) {
+    execFileSync(process.execPath, ['--check', join(RACINE, module)]);
+    assert.deepEqual(absents(module, valeursDe(/from '([^']+)'/g, lire(module))), [], module);
+  }
 });
 
 test('les boutons de téléchargement visent le fichier, pas la page', () => {
   // GitHub résout « latest » tout seul, mais seulement si le nom du fichier ne
   // bouge pas : renommé, un fichier fait tomber ses boutons en 404 silencieux.
   const base = 'https://github.com/ludvdber/AccioLauncher/releases/latest/download/';
-  const attendu = base + 'AccioLauncher.exe';
-  const fichiers = { windows: attendu, linux: base + 'AccioLauncher-x86_64.AppImage' };
-  const boutons = [...html.matchAll(/<a\s[^>]*href="([^"]*releases\/latest\/download\/[^"]*)"[^>]*>/g)];
-  // Le hero et la fin de la grille des jeux proposent chacun les deux systèmes.
-  for (const [os, url] of Object.entries(fichiers)) {
-    const n = boutons.filter((b) => b[1] === url && b[0].includes(`data-os="${os}"`)).length;
-    assert.ok(n >= 2, `${n} bouton(s) ${os} vers ${url}`);
+  const attendus = { windows: `${base}AccioLauncher.exe`, linux: `${base}AccioLauncher-x86_64.AppImage` };
+  for (const { chemin, html } of accueils) {
+    const boutons = [...html.matchAll(/<a\s[^>]*href="([^"]*releases\/latest\/download\/[^"]*)"[^>]*>/g)];
+    for (const [os, url] of Object.entries(attendus)) {
+      const n = boutons.filter((b) => b[1] === url && b[0].includes(`data-os="${os}"`)).length;
+      assert.equal(n, 2, `${chemin} : ${n} bouton(s) ${os}, un en haut et un en bas attendus`);
+    }
+    assert.equal(boutons.length, 4, `${chemin} : lien vers un fichier que la release ne publie pas`);
   }
-  const inconnus = boutons.map((b) => b[1]).filter((u) => !Object.values(fichiers).includes(u));
-  assert.deepEqual(inconnus, [], 'lien de téléchargement vers un fichier que la release ne publie pas');
-
-  const ld = html.match(/"downloadUrl":\s*"([^"]+)"/);
-  assert.equal(ld?.[1], attendu, 'les données structurées doivent pointer au même endroit');
 });
 
-test('la page se déclare en français au départ', () => {
-  assert.match(html, /<html lang="fr"/, 'le JavaScript change ensuite lang selon le visiteur');
+test('les réponses de GitHub et de Discord ne passent jamais par innerHTML', () => {
+  for (const module of fichiers('js', '.js')) assert.doesNotMatch(lire(module), /\.innerHTML|insertAdjacentHTML/, module);
 });

@@ -1,0 +1,87 @@
+/* Ce que partagent l'accueil et l'atelier : polices, couleurs, menu, boutons, pied de page. */
+
+@font-face { font-family: Cinzel; src: url(../assets/fonts/Cinzel-Variable.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
+/* Cinzel Decorative Bold, dont le h est celui de Cinzel Bold : son crochet mordait sur le C de « Launcher » (OFL : renommée). */
+@font-face { font-family: 'Accio Titres'; src: url(../assets/fonts/AccioTitres-Bold.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: Gelasio; src: url(../assets/fonts/Gelasio-Variable.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --fond: #07070f;
+  --or: #d6a72c;
+  --or-clair: #f2d775;
+  --or-sombre: #9c7711;
+  --ivoire: #fbf3df;
+  --encre: #15110a;
+  --doux: #b9b9cc;
+  --clair: #d2d2e0;
+  --bord: #26263c;
+  --texte: Gelasio, Georgia, serif;
+  --titres: Cinzel, Georgia, serif;
+  --enseigne: 'Accio Titres', Georgia, serif;
+  --interface: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, 'Noto Sans', sans-serif;
+  --marge: clamp(20px, 4vw, 48px);
+  --air: clamp(88px, 15svh, 180px); /* au-dessus et au-dessous de chaque section */
+  --bords: clamp(10px, 3vw, 60px); /* de chaque côté d'un panneau */
+  --dedans: clamp(64px, 11svh, 120px); /* en haut et en bas d'un panneau */
+  --entre: clamp(84px, 13svh, 140px); /* entre deux panneaux */
+  --sous-titre: clamp(40px, 7svh, 80px); /* entre un titre et son contenu */
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-padding-top: 76px; scrollbar-width: thin; scrollbar-color: var(--or-sombre) var(--fond); }
+body { font: 17px/1.55 var(--texte); color: #e8e8e8; background: var(--fond); overflow-x: clip; }
+/* le ciel : des lueurs et des étoiles derrière toute la page, qui glissent moins vite qu'elle */
+body::before, body::after { content: ""; position: fixed; inset: 0 0 auto; z-index: -1; pointer-events: none; }
+body::before { height: 240vh; background:
+  radial-gradient(62vw 62vh at 50% 22%, rgba(58, 112, 178, .5), rgba(30, 56, 112, .24) 55%, transparent),
+  radial-gradient(52vw 60vh at 88% 44%, rgba(104, 66, 172, .42), rgba(62, 40, 120, .18) 55%, transparent),
+  radial-gradient(56vw 62vh at 10% 62%, rgba(40, 116, 168, .44), rgba(24, 62, 112, .2) 55%, transparent),
+  radial-gradient(60vw 60vh at 70% 86%, rgba(76, 84, 188, .42), rgba(42, 44, 116, .2) 55%, transparent); }
+body::after { height: 150vh; background: url(../assets/backgrounds/etoiles.svg); }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body::before, body::after { animation: ciel linear both; animation-timeline: scroll(root); animation-range: var(--depart, 0%) 100%; }
+    body::before { --glisse: -140vh; }
+    body::after { --glisse: -50vh; }
+  }
+}
+@keyframes ciel { to { transform: translateY(var(--glisse)); } }
+img { max-width: 100%; display: block; }
+a { color: var(--or); text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+h1, h2 { font: 600 clamp(30px, 3.1vw, 54px)/1.15 var(--titres); letter-spacing: .03em; color: #fff; text-wrap: balance; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--or-clair); outline-offset: 3px; }
+
+.large { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 var(--marge); }
+.ic { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.planche { position: absolute; width: 0; height: 0; overflow: hidden; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* menu */
+#nav { position: fixed; inset: 0 0 auto; z-index: 100; height: 52px; display: flex; align-items: center; gap: 20px; padding: 0 32px; transition: background .4s; }
+#nav.plein { background: rgba(6, 6, 17, .92); backdrop-filter: blur(10px); }
+.marque { font: 700 16px var(--enseigne); white-space: nowrap; padding: 12px 0; }
+.langues { display: flex; flex: none; overflow: hidden; border: 1px solid #3a3a58; border-radius: 6px; background: rgba(7, 7, 15, .55); }
+.langues a { display: grid; place-items: center; min-width: 38px; min-height: 34px; font-size: 14px; color: var(--clair); }
+.langues a + a { border-left: 1px solid #3a3a58; }
+.langues a:hover { color: var(--or-clair); }
+.langues a[aria-current] { color: var(--or-clair); background: rgba(214, 167, 44, .16); }
+.langues a:focus-visible { outline-offset: -3px; }
+
+/* boutons de second rang */
+.bt { display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 24px; border-radius: 8px; background: #5865f2; color: #fff; font: 600 18px var(--interface); transition: transform .25s, background .25s; }
+.bt:hover { transform: translateY(-3px); }
+.bt.or { border: 1.5px solid var(--or); background: none; color: var(--or-clair); }
+.bt.or:hover { background: var(--or); color: var(--encre); }
+.bt.vide { background: rgba(255, 255, 255, .08); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); }
+.bt.vide .ic { width: 22px; height: 22px; color: var(--or-clair); }
+
+/* pied de page */
+.pied { padding: 32px 24px; text-align: center; border-top: 1px solid var(--bord); font-size: 14px; line-height: 1.6; color: #a6a6bf; }
+.pied p { max-width: 700px; margin: 8px auto 0; }
+.pied-liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; }
+.pied-liens a { font-size: 16px; color: var(--clair); padding: 10px 0; }
+.pied-liens a:hover { color: var(--or-clair); }
+@media (max-width: 768px) { :root { --air: 56px; --bords: 8px; --dedans: 60px; --entre: 72px; --sous-titre: 28px; } #nav { padding: 0 16px; gap: 12px; } }
+@media (prefers-reduced-motion: reduce) { .bt { transition: none; } }

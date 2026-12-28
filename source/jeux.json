@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hp1",
+    "annee": "2001",
+    "tranche": "rgb(27,47,70)",
+    "nom": {
+      "fr": "Harry Potter à l'école des sorciers",
+      "en": "Harry Potter and the Philosopher’s Stone",
+      "es": "Harry Potter y la piedra filosofal"
+    },
+    "titre": {
+      "fr": "À l'école des sorciers",
+      "en": "Philosopher’s Stone",
+      "es": "La piedra filosofal"
+    },
+    "texte": {
+      "fr": "Première année à Poudlard. Vous suivez les cours, apprenez vos premiers sorts, dont Flipendo, et fouillez le château pour trouver des dragées surprises et des cartes de sorciers.",
+      "en": "First year at Hogwarts. You go to lessons, learn your first spells, Flipendo included, and search the castle for Every Flavour Beans and wizard cards.",
+      "es": "Primer curso en Hogwarts. Vas a clase, aprendes tus primeros hechizos, Flipendo entre ellos, y buscas grageas y cromos de magos por el castillo."
+    }
+  },
+  {
+    "id": "hp2",
+    "annee": "2002",
+    "tranche": "rgb(81,62,24)",
+    "nom": {
+      "fr": "Harry Potter et la Chambre des secrets",
+      "en": "Harry Potter and the Chamber of Secrets",
+      "es": "Harry Potter y la cámara secreta"
+    },
+    "titre": {
+      "fr": "La Chambre des secrets",
+      "en": "Chamber of Secrets",
+      "es": "La cámara secreta"
+    },
+    "texte": {
+      "fr": "Deuxième année. Entre deux cours, vous vous promenez où vous voulez dans le château. Il y a aussi des duels et des matchs de Quidditch.",
+      "en": "Second year. Between lessons, you can wander the castle as you like. There are also duels and Quidditch matches.",
+      "es": "Segundo curso. Entre clase y clase puedes pasear por el castillo a tu aire. También hay duelos y partidos de quidditch."
+    }
+  },
+  {
+    "id": "qwc",
+    "annee": "2003",
+    "tranche": "rgb(81,73,65)",
+    "nom": {
+      "fr": "Harry Potter : Coupe du Monde de Quidditch",
+      "en": "Harry Potter: Quidditch World Cup",
+      "es": "Harry Potter: Quidditch, Copa del Mundo"
+    },
+    "titre": {
+      "fr": "Coupe du Monde de Quidditch",
+      "en": "Quidditch World Cup",
+      "es": "Quidditch, Copa del Mundo"
+    },
+    "texte": {
+      "fr": "Un jeu entièrement consacré au Quidditch. Vous commencez avec l'équipe de votre maison à Poudlard, puis vous jouez la Coupe du Monde avec l'une des neuf équipes nationales. On peut y jouer à deux sur le même écran.",
+      "en": "A whole game about Quidditch. You start with your house team at Hogwarts, then play the World Cup with one of nine national teams. Two people can play on the same screen.",
+      "es": "Un juego dedicado por completo al quidditch. Empiezas con el equipo de tu casa en Hogwarts y después juegas la Copa del Mundo con una de las nueve selecciones. Pueden jugar dos personas en la misma pantalla."
+    }
+  },
+  {
+    "id": "hp3",
+    "annee": "2004",
+    "tranche": "rgb(33,44,53)",
+    "nom": {
+      "fr": "Harry Potter et le Prisonnier d'Azkaban",
+      "en": "Harry Potter and the Prisoner of Azkaban",
+      "es": "Harry Potter y el prisionero de Azkaban"
+    },
+    "titre": {
+      "fr": "Le Prisonnier d'Azkaban",
+      "en": "Prisoner of Azkaban",
+      "es": "El prisionero de Azkaban"
+    },
+    "texte": {
+      "fr": "Vous jouez Harry, Ron et Hermione. Chacun a ses propres sorts, et il faut les trois pour résoudre les énigmes.",
+      "en": "You play as Harry, Ron and Hermione. Each has their own spells, and it takes all three to solve the puzzles.",
+      "es": "Juegas con Harry, Ron y Hermione. Cada uno tiene sus propios hechizos, y hacen falta los tres para resolver los acertijos."
+    }
+  },
+  {
+    "id": "hp4",
+    "annee": "2005",
+    "tranche": "rgb(74,37,22)",
+    "nom": {
+      "fr": "Harry Potter et la Coupe de feu",
+      "en": "Harry Potter and the Goblet of Fire",
+      "es": "Harry Potter y el cáliz de fuego"
+    },
+    "titre": {
+      "fr": "La Coupe de feu",
+      "en": "Goblet of Fire",
+      "es": "El cáliz de fuego"
+    },
+    "texte": {
+      "fr": "Le Tournoi des Trois Sorciers, seul ou jusqu'à trois joueurs. C'est un jeu d'action découpé en niveaux : le dragon, le lac, le labyrinthe.",
+      "en": "The Triwizard Tournament, alone or with up to three players. It’s an action game split into levels: the dragon, the lake, the maze.",
+      "es": "El Torneo de los Tres Magos, en solitario o hasta tres jugadores. Es un juego de acción dividido en niveles: el dragón, el lago, el laberinto."
+    }
+  },
+  {
+    "id": "hp5",
+    "annee": "2007",
+    "tranche": "rgb(73,81,70)",
+    "nom": {
+      "fr": "Harry Potter et l'Ordre du Phénix",
+      "en": "Harry Potter and the Order of the Phoenix",
+      "es": "Harry Potter y la Orden del Fénix"
+    },
+    "titre": {
+      "fr": "L'Ordre du Phénix",
+      "en": "Order of the Phoenix",
+      "es": "La Orden del Fénix"
+    },
+    "texte": {
+      "fr": "Poudlard se visite librement, du parc aux passages secrets. Vous réunissez l'Armée de Dumbledore et lancez les sorts en faisant des gestes avec la baguette.",
+      "en": "Hogwarts is open to explore, from the grounds to the secret passages. You bring together Dumbledore’s Army and cast spells with wand gestures.",
+      "es": "Puedes recorrer Hogwarts libremente, de los terrenos a los pasadizos secretos. Reúnes al Ejército de Dumbledore y lanzas los hechizos con gestos de varita."
+    }
+  },
+  {
+    "id": "hp6",
+    "annee": "2009",
+    "tranche": "rgb(34,52,55)",
+    "nom": {
+      "fr": "Harry Potter et le Prince de sang-mêlé",
+      "en": "Harry Potter and the Half-Blood Prince",
+      "es": "Harry Potter y el misterio del príncipe"
+    },
+    "titre": {
+      "fr": "Le Prince de sang-mêlé",
+      "en": "Half-Blood Prince",
+      "es": "El misterio del príncipe"
+    },
+    "texte": {
+      "fr": "Sixième année. Poudlard se visite toujours librement, avec des duels, des potions à préparer et des matchs de Quidditch.",
+      "en": "Sixth year. Hogwarts is still open to explore, with duels, potions to brew and Quidditch matches.",
+      "es": "Sexto curso. Hogwarts se sigue recorriendo libremente, con duelos, pociones que preparar y partidos de quidditch."
+    }
+  },
+  {
+    "id": "hp7a",
+    "annee": "2010",
+    "tranche": "rgb(94,114,120)",
+    "nom": {
+      "fr": "Harry Potter et les Reliques de la Mort, partie 1",
+      "en": "Harry Potter and the Deathly Hallows, Part 1",
+      "es": "Harry Potter y las Reliquias de la Muerte, parte 1"
+    },
+    "titre": {
+      "fr": "Les Reliques de la Mort — Partie 1",
+      "en": "Deathly Hallows — Part 1",
+      "es": "Las Reliquias de la Muerte — Parte 1"
+    },
+    "texte": {
+      "fr": "Harry, Ron et Hermione ont quitté Poudlard et sont recherchés. C'est un jeu d'action où l'on se met à couvert pour lancer des sorts, avec quelques passages en infiltration.",
+      "en": "Harry, Ron and Hermione have left Hogwarts and are being hunted. It’s an action game where you take cover to cast spells, with a few stealth sections.",
+      "es": "Harry, Ron y Hermione han dejado Hogwarts y los están buscando. Es un juego de acción en el que te pones a cubierto para lanzar hechizos, con algunas partes de sigilo."
+    }
+  },
+  {
+    "id": "hp7b",
+    "annee": "2011",
+    "tranche": "rgb(60,52,40)",
+    "nom": {
+      "fr": "Harry Potter et les Reliques de la Mort, partie 2",
+      "en": "Harry Potter and the Deathly Hallows, Part 2",
+      "es": "Harry Potter y las Reliquias de la Muerte, parte 2"
+    },
+    "titre": {
+      "fr": "Les Reliques de la Mort — Partie 2",
+      "en": "Deathly Hallows — Part 2",
+      "es": "Las Reliquias de la Muerte — Parte 2"
+    },
+    "texte": {
+      "fr": "La bataille de Poudlard. Le jeu ressemble à la première partie, mais vous jouez aussi Hermione, Ron, Ginny, Neville, Seamus et McGonagall.",
+      "en": "The Battle of Hogwarts. It plays like Part 1, but you also get to be Hermione, Ron, Ginny, Neville, Seamus and McGonagall.",
+      "es": "La Batalla de Hogwarts. Se juega como la primera parte, pero también llevas a Hermione, Ron, Ginny, Neville, Seamus y McGonagall."
+    }
+  }
+]

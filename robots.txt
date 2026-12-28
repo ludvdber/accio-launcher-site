@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /outils/
+Disallow: /source/
+
+Sitemap: https://acciolauncher.be/sitemap.xml
