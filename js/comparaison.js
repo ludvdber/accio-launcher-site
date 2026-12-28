@@ -1,4 +1,4 @@
-// Avant / après : treize scènes, un trait à glisser, les voisines de chaque côté.
+// Avant / après : treize scènes, un trait à glisser entre les deux mots du titre.
 import { $, $$, aLApproche, borne, calme, lance, mix } from './outils.js';
 
 const charge = (adresse) => {
@@ -14,7 +14,7 @@ export function demarre() {
   const avant = $('.avant', glissiere);
   const apres = $('.apres', glissiere);
   const lieu = $('.lieu', section);
-  const voisins = $$('.voisin', section);
+  const fleches = $$('.fleches button', section);
   const zone = $('.vignettes', section);
   const scenes = $$('.vignette', section);
   const N = scenes.length;
@@ -24,19 +24,12 @@ export function demarre() {
 
   const pose = (pourcent) => {
     place = borne(pourcent, 0, 100);
-    glissiere.style.setProperty('--p', `${place}%`);
+    section.style.setProperty('--p', `${place}%`);
+    section.style.setProperty('--part', place / 100);
     glissiere.setAttribute('aria-valuenow', Math.round(place));
   };
 
-  function habille() {
-    const { apercu } = scenes[ici].dataset;
-    glissiere.style.backgroundImage = `url(${apercu})`;
-    $('.ambi', section).style.backgroundImage = `url(${apercu})`;
-    voisins.forEach((voisin, k) => {
-      const d = scenes[(ici + (k ? 1 : -1) + N) % N].dataset;
-      voisin.firstElementChild.style.backgroundImage = `url(${d.apres}), url(${d.apercu})`;
-    });
-  }
+  const habille = () => { glissiere.style.backgroundImage = `url(${scenes[ici].dataset.apercu})`; };
 
   async function choisis(i) {
     const precedent = ici;
@@ -65,7 +58,7 @@ export function demarre() {
   }
 
   scenes.forEach((scene, i) => { scene.onclick = () => choisis(i); });
-  voisins.forEach((voisin, k) => { voisin.onclick = () => choisis(ici + (k ? 1 : -1)); });
+  fleches.forEach((fleche, k) => { fleche.onclick = () => choisis(ici + (k ? 1 : -1)); });
 
   // Le trait suit le doigt ou la souris ; un geste vertical continue de faire défiler la page.
   let tenu = false;

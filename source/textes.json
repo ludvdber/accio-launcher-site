@@ -204,7 +204,7 @@
     "en": "Next game",
     "es": "Juego siguiente"
   },
-  "anneau_titre": {
+  "atouts_titre": {
     "fr": "Et dans le launcher",
     "en": "And in the launcher",
     "es": "Y en el launcher"
@@ -284,15 +284,15 @@
     "en": "One-click updates",
     "es": "Actualizaciones con un clic"
   },
-  "comparaison_titre": {
-    "fr": "Avant / Après",
-    "en": "Before / After",
-    "es": "Antes / Después"
+  "comparaison_avant": {
+    "fr": "Avant",
+    "en": "Before",
+    "es": "Antes"
   },
-  "comparaison_texte": {
-    "fr": "Le même endroit, sans et avec Accio.",
-    "en": "The same spot, without and with Accio.",
-    "es": "El mismo sitio, sin Accio y con Accio."
+  "comparaison_apres": {
+    "fr": "Après",
+    "en": "After",
+    "es": "Después"
   },
   "comparaison_curseur": {
     "fr": "Comparaison avant/après",

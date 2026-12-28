@@ -1,6 +1,6 @@
 // L'accueil : lance chaque partie de la page. Une panne dans l'une n'arrête pas les autres.
 import * as accroche from './accroche.js';
-import * as anneau from './anneau.js';
+import * as atouts from './atouts.js';
 import * as comparaison from './comparaison.js';
 import * as discord from './discord.js';
 import * as etincelles from './etincelles.js';
@@ -28,7 +28,7 @@ function pile() {
 }
 
 for (const partie of [
-  scene.demarre, etincelles.demarre, menu.demarre, () => accroche.ecris(mots.accroches), jeux.demarre, anneau.demarre,
+  scene.demarre, etincelles.demarre, menu.demarre, () => accroche.ecris(mots.accroches), jeux.demarre, atouts.demarre,
   comparaison.demarre, harry.demarre, piece.demarre, () => telechargement.demarre(mots), () => discord.demarre(mots),
   () => { if (!calme) pile(); },
 ]) {

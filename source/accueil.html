@@ -99,24 +99,23 @@
     </div>
   </section>
 
-  <section class="anneau">
-    <div class="large"><h2>{{anneau_titre}}</h2></div>
-    <div class="cercle">
-      <button type="button" class="ecran3" aria-label="{{releve_titre}}"><span class="ec e-stats"><span class="toile"></span><img class="m a" src="{{=racine}}assets/launcher/{{=langue}}/releve.webp" alt="" loading="lazy" draggable="false"><img class="m b" src="{{=racine}}assets/launcher/{{=langue}}/mois.webp" alt="" loading="lazy" draggable="false"></span></button>
-      <button type="button" class="ecran3" aria-label="{{course_titre}}"><span class="ec e-course"><span class="toile"></span><img class="p fantome" src="{{=racine}}assets/personnages/hp1-dos.webp" alt="" loading="lazy" draggable="false"><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/course.webp" alt="" loading="lazy" draggable="false"></span></button>
-      <button type="button" class="ecran3" aria-label="{{bestiaire_titre}}"><span class="ec e-best"><span class="toile"></span><img class="p a" src="{{=racine}}assets/personnages/hp1-troll.webp" alt="" loading="lazy" draggable="false"><img class="p b" src="{{=racine}}assets/personnages/hp2-fumseck.webp" alt="" loading="lazy" draggable="false"><img class="p c" src="{{=racine}}assets/personnages/hp3-hippogriffe.webp" alt="" loading="lazy" draggable="false"><img class="p d" src="{{=racine}}assets/personnages/hp1-touffu.webp" alt="" loading="lazy" draggable="false"><img class="p e" src="{{=racine}}assets/personnages/hp2-lutin-de-cornouailles.webp" alt="" loading="lazy" draggable="false"></span></button>
-      <button type="button" class="ecran3" aria-label="{{cinematiques_titre}}"><span class="ec e-cine"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/cinematiques.webp" alt="" loading="lazy" draggable="false"><b class="lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></b></span></button>
-      <button type="button" class="ecran3" aria-label="{{medailles_titre}}"><span class="ec e-med"><span class="toile"></span><span class="md argent"><img src="{{=racine}}assets/launcher/medaille-argent.webp" alt="" loading="lazy" draggable="false"></span><span class="md or"><img src="{{=racine}}assets/launcher/medaille-or.webp" alt="" loading="lazy" draggable="false"></span><span class="md bronze"><img src="{{=racine}}assets/launcher/medaille-bronze.webp" alt="" loading="lazy" draggable="false"></span></span></button>
-    </div>
+  <section class="atouts">
     <div class="large">
-      <div class="dit3">
-        <div class="d3"><h3>{{releve_titre}}</h3><p>{{releve_texte}}</p></div>
-        <div class="d3"><h3>{{course_titre}}</h3><p>{{course_texte}}</p></div>
-        <div class="d3"><h3>{{bestiaire_titre}}</h3><p>{{bestiaire_texte}}</p></div>
-        <div class="d3"><h3>{{cinematiques_titre}}</h3><p>{{cinematiques_texte}}</p></div>
-        <div class="d3"><h3>{{medailles_titre}}</h3><p>{{medailles_texte}}</p></div>
+      <div class="sommaire">
+        <h2>{{atouts_titre}}</h2>
+        <div class="atout on"><h3><button type="button" aria-expanded="true">{{releve_titre}}</button></h3><p>{{releve_texte}}</p></div>
+        <div class="atout"><h3><button type="button" aria-expanded="false">{{course_titre}}</button></h3><p>{{course_texte}}</p></div>
+        <div class="atout"><h3><button type="button" aria-expanded="false">{{bestiaire_titre}}</button></h3><p>{{bestiaire_texte}}</p></div>
+        <div class="atout"><h3><button type="button" aria-expanded="false">{{cinematiques_titre}}</button></h3><p>{{cinematiques_texte}}</p></div>
+        <div class="atout"><h3><button type="button" aria-expanded="false">{{medailles_titre}}</button></h3><p>{{medailles_texte}}</p></div>
       </div>
-      <div class="points" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="vitrine" aria-hidden="true">
+        <div class="tableau on"><span class="ec e-stats"><span class="toile"></span><img class="m a" src="{{=racine}}assets/launcher/{{=langue}}/releve.webp" alt="" loading="lazy" draggable="false"><img class="m b" src="{{=racine}}assets/launcher/{{=langue}}/mois.webp" alt="" loading="lazy" draggable="false"></span></div>
+        <div class="tableau"><span class="ec e-course"><span class="toile"></span><img class="p fantome" src="{{=racine}}assets/personnages/hp1-dos.webp" alt="" loading="lazy" draggable="false"><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/course.webp" alt="" loading="lazy" draggable="false"></span></div>
+        <div class="tableau"><span class="ec e-best"><span class="toile"></span><img class="p a" src="{{=racine}}assets/personnages/hp1-troll.webp" alt="" loading="lazy" draggable="false"><img class="p b" src="{{=racine}}assets/personnages/hp2-fumseck.webp" alt="" loading="lazy" draggable="false"><img class="p c" src="{{=racine}}assets/personnages/hp3-hippogriffe.webp" alt="" loading="lazy" draggable="false"><img class="p d" src="{{=racine}}assets/personnages/hp1-touffu.webp" alt="" loading="lazy" draggable="false"><img class="p e" src="{{=racine}}assets/personnages/hp2-lutin-de-cornouailles.webp" alt="" loading="lazy" draggable="false"></span></div>
+        <div class="tableau"><span class="ec e-cine"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/cinematiques.webp" alt="" loading="lazy" draggable="false"><b class="lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></b></span></div>
+        <div class="tableau"><span class="ec e-med"><span class="toile"></span><span class="md argent"><img src="{{=racine}}assets/launcher/medaille-argent.webp" alt="" loading="lazy" draggable="false"></span><span class="md or"><img src="{{=racine}}assets/launcher/medaille-or.webp" alt="" loading="lazy" draggable="false"></span><span class="md bronze"><img src="{{=racine}}assets/launcher/medaille-bronze.webp" alt="" loading="lazy" draggable="false"></span></span></div>
+      </div>
       <ul class="petits">
         <li>{{ic:alerte}}{{plus_sauvegardes}}</li>
         <li>{{ic:photo}}{{plus_captures}}</li>
@@ -128,11 +127,8 @@
   </section>
 
   <section id="comparaison" class="comparaison">
-    <div class="stitre large"><h2>{{comparaison_titre}}</h2><p>{{comparaison_texte}}</p></div>
     <div class="vue">
-      <div class="ambi" aria-hidden="true"></div>
-      <button type="button" class="voisin g" aria-label="{{scene_precedente}}"><span></span><i>{{ic:gauche}}</i></button>
-      <button type="button" class="voisin d" aria-label="{{scene_suivante}}"><span></span><i>{{ic:droite}}</i></button>
+      <h2 class="face-a-face"><span>{{comparaison_avant}}</span> <span class="vh">/</span> <span>{{comparaison_apres}}</span></h2>
       <div class="cadre">
         <div class="glissiere" id="glissiere" role="slider" aria-label="{{comparaison_curseur}}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
           <img class="avant" src="{{=racine}}assets/compare/hp1-couloir-before.avif" alt="{{sans_accio}}" width="1920" height="1080" loading="lazy" draggable="false">
@@ -140,7 +136,10 @@
           <span class="poignee"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3L1 8l4 5M11 3l4 5-4 5"/></svg></span>
         </div>
         <div class="camps" aria-hidden="true"><span>{{sans_accio}}</span><span>{{avec_accio}}</span></div>
+      </div>
+      <div class="legende">
         <p class="lieu" aria-live="polite"><b>HP1</b> <span>{{scene_hp1_couloir}}</span></p>
+        <div class="fleches"><button type="button" aria-label="{{scene_precedente}}">{{ic:gauche}}</button><button type="button" aria-label="{{scene_suivante}}">{{ic:droite}}</button></div>
       </div>
     </div>
     <div class="vignettes">
@@ -149,12 +148,15 @@
   </section>
 
   <section id="communaute" class="commu"><div class="large">
-    <div class="stitre"><h2>{{communaute_titre}}</h2><p>{{communaute_texte}}</p></div>
     <div class="duo">
+      <div>
+      <h2>{{communaute_titre}}</h2>
+      <p class="chapeau">{{communaute_texte}}</p>
       <div class="disc muet" id="discord">
         <div class="corps"><b class="nom">ASTeam</b><span class="nbs"><span class="vert"><b id="d-ligne">–</b> {{discord_en_ligne}}</span><span><b id="d-total">–</b> {{discord_membres}}</span></span></div>
         <div class="liste-d"><h3>{{discord_liste}}</h3><ul id="d-gens" tabindex="0"></ul></div>
         <a class="bt" href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">{{discord_bouton}}</a>
+      </div>
       </div>
     <ul class="liste">
       <li><a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener"><i>{{ic:insecte}}</i><span><b>{{bug_titre}}</b><small>{{bug_texte}}</small></span>{{ic:droite}}</a></li>
@@ -168,7 +170,7 @@
   </div></section>
 
   <section id="faq" class="faq"><div class="large">
-    <div class="stitre"><h2>{{faq_titre}}</h2></div>
+    <h2>{{faq_titre}}</h2>
     <div class="reponses">
       {{#questions}}
     </div>
