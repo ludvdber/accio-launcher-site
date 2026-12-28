@@ -70,12 +70,12 @@
     "es": "Si te gusta el launcher, deja una <a href=\"https://github.com/ludvdber/AccioLauncher\" target=\"_blank\" rel=\"noopener\">estrella en GitHub</a>."
   },
   "merci_linux": {
-    "fr": "Sous Linux, rendez le fichier exécutable (clic droit → Propriétés), puis lancez-le. Un souci ? Dites-le sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> ou <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
+    "fr": "Sous Linux, rendez le fichier exécutable (clic droit → Propriétés), puis lancez-le. Un souci ? Dites-le sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> ou <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "en": "On Linux, make the file executable (right-click → Properties), then run it. Something wrong? Tell us on <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> or <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
     "es": "En Linux, haz el archivo ejecutable (clic derecho → Propiedades) y ábrelo. ¿Algún problema? Cuéntanoslo en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> o en <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
   },
   "aide": {
-    "fr": "Besoin d'aide avec vos jeux ou l'import ?",
+    "fr": "Besoin d'aide avec vos jeux ou l'import ?",
     "en": "Need help with your games or importing them?",
     "es": "¿Necesitas ayuda con tus juegos o al importarlos?"
   },
@@ -175,7 +175,7 @@
     "es": "Cómo va tu partida"
   },
   "etape_folio_texte": {
-    "fr": "Cartes trouvées, sorts appris, Coupe des Quatre Maisons : le folio lit votre sauvegarde.",
+    "fr": "Cartes trouvées, sorts appris, Coupe des Quatre Maisons : le folio lit votre sauvegarde.",
     "en": "Cards found, spells learned, the House Cup: the folio reads your save.",
     "es": "Cromos encontrados, hechizos aprendidos, la Copa de las Casas: el folio lee tu partida."
   },
@@ -390,7 +390,7 @@
     "es": "Comunidad"
   },
   "communaute_texte": {
-    "fr": "Une question sur vos jeux ou l'import ? Venez sur Discord, on répond vite.",
+    "fr": "Une question sur vos jeux ou l'import ? Venez sur Discord, on répond vite.",
     "en": "A question about your games or importing them? Come to Discord, we answer fast.",
     "es": "¿Una duda sobre tus juegos o la importación? Ven a Discord, respondemos rápido."
   },
@@ -440,7 +440,7 @@
     "es": "Mostrar tu canal"
   },
   "videos_texte": {
-    "fr": "Vous filmez ou streamez les jeux Harry Potter ? Proposez votre vidéo et votre chaîne sur Discord pour apparaître sur ce site.",
+    "fr": "Vous filmez ou streamez les jeux Harry Potter ? Proposez votre vidéo et votre chaîne sur Discord pour apparaître sur ce site.",
     "en": "Do you film or stream the Harry Potter games? Send us your video and channel on Discord to appear on this site.",
     "es": "¿Grabas o transmites los juegos de Harry Potter? Propón tu vídeo y tu canal en Discord para aparecer en esta web."
   },
@@ -450,7 +450,7 @@
     "es": "Proponer una idea"
   },
   "idee_texte": {
-    "fr": "Une option vous manque ? Dites-le sur GitHub.",
+    "fr": "Une option vous manque ? Dites-le sur GitHub.",
     "en": "Is an option missing? Say so on GitHub.",
     "es": "¿Echas en falta una opción? Dilo en GitHub."
   },
@@ -470,7 +470,7 @@
     "es": "Dibujar para Accio"
   },
   "dessiner_texte": {
-    "fr": "Jaquettes, cartes de sorciers, écrans de chargement : votre nom est affiché avec.",
+    "fr": "Jaquettes, cartes de sorciers, écrans de chargement : votre nom est affiché avec.",
     "en": "Covers, wizard cards, loading screens: your name is shown with them.",
     "es": "Portadas, cromos de magos, pantallas de carga: tu nombre aparece con ellos."
   },
@@ -570,7 +570,7 @@
     "es": "Lanzar la moneda"
   },
   "fin_titre": {
-    "fr": "Prêt à rejouer ?",
+    "fr": "Prêt à rejouer ?",
     "en": "Ready to play again?",
     "es": "¿Listo para volver a jugar?"
   },
@@ -730,12 +730,12 @@
     "es": "Vuelve a jugar a los 9 juegos de Harry Potter para PC (2001-2011) en Windows 10, 11 y Linux. Pantalla ancha hasta 4K, mandos Xbox y PlayStation. Gratis."
   },
   "partage_titre": {
-    "fr": "Accio Launcher : les 9 jeux Harry Potter sur PC",
+    "fr": "Accio Launcher : les 9 jeux Harry Potter sur PC",
     "en": "Accio Launcher: the 9 Harry Potter PC games",
     "es": "Accio Launcher: los 9 juegos de Harry Potter en PC"
   },
   "partage_image": {
-    "fr": "Accio Launcher : les jaquettes des 9 jeux Harry Potter PC",
+    "fr": "Accio Launcher : les jaquettes des 9 jeux Harry Potter PC",
     "en": "Accio Launcher: the covers of the 9 Harry Potter PC games",
     "es": "Accio Launcher: las portadas de los 9 juegos de Harry Potter para PC"
   },
@@ -745,7 +745,7 @@
     "es": "El taller"
   },
   "atelier_lead": {
-    "fr": "Les neuf jeux ont plus de quinze ans, et leurs images aussi. L'atelier liste ce que des artistes peuvent refaire : jaquettes, bandes-annonces, cartes, textures, vidéos. Une œuvre retenue entre dans le launcher ou dans le jeu, avec votre nom.",
+    "fr": "Les neuf jeux ont plus de quinze ans, et leurs images aussi. L'atelier liste ce que des artistes peuvent refaire : jaquettes, bandes-annonces, cartes, textures, vidéos. Une œuvre retenue entre dans le launcher ou dans le jeu, avec votre nom.",
     "en": "The nine games are more than fifteen years old, and so are their images. The workshop lists what artists can remake: covers, trailers, cards, textures, videos. A piece we use goes into the launcher or the game, with your name on it.",
     "es": "Los nueve juegos tienen más de quince años, y sus imágenes también. El taller reúne lo que los artistas pueden rehacer: portadas, tráileres, cromos, texturas, vídeos. Una obra elegida entra en el launcher o en el juego, con tu nombre."
   },
@@ -780,12 +780,12 @@
     "es": "Tus derechos"
   },
   "atelier_droits1": {
-    "fr": "Vous restez l'auteur de votre œuvre. En l'envoyant, vous acceptez qu'elle soit publiée sous licence <a href=\"https://creativecommons.org/licenses/by/4.0/deed.fr\" target=\"_blank\" rel=\"noopener\">Creative Commons Attribution 4.0</a> : le projet peut l'utiliser, l'adapter et la distribuer, toujours avec votre nom.",
+    "fr": "Vous restez l'auteur de votre œuvre. En l'envoyant, vous acceptez qu'elle soit publiée sous licence <a href=\"https://creativecommons.org/licenses/by/4.0/deed.fr\" target=\"_blank\" rel=\"noopener\">Creative Commons Attribution 4.0</a> : le projet peut l'utiliser, l'adapter et la distribuer, toujours avec votre nom.",
     "en": "You remain the author of your work. By sending it, you agree that it is published under the <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons Attribution 4.0</a> licence: the project may use it, adapt it and distribute it, always with your name.",
     "es": "Sigues siendo el autor de tu obra. Al enviarla, aceptas que se publique bajo la licencia <a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" target=\"_blank\" rel=\"noopener\">Creative Commons Atribución 4.0</a>: el proyecto puede usarla, adaptarla y distribuirla, siempre con tu nombre."
   },
   "atelier_droits2": {
-    "fr": "N'envoyez que ce que vous avez créé vous-même : pas d'extraits des films, pas d'images prises ailleurs. Le projet est gratuit et bénévole, les contributions ne sont pas rémunérées.",
+    "fr": "N'envoyez que ce que vous avez créé vous-même : pas d'extraits des films, pas d'images prises ailleurs. Le projet est gratuit et bénévole, les contributions ne sont pas rémunérées.",
     "en": "Only send what you made yourself: no clips from the films, no images taken from elsewhere. The project is free and run by volunteers; contributions are not paid.",
     "es": "Envía solo lo que hayas creado tú: nada de fragmentos de las películas ni de imágenes sacadas de otro sitio. El proyecto es gratuito y voluntario; las contribuciones no se pagan."
   },
@@ -835,12 +835,12 @@
     "es": "No se pudo cargar la lista. También está en el launcher y en el Discord."
   },
   "atelier_page_titre": {
-    "fr": "L'atelier : dessinez pour les jeux Harry Potter PC | Accio Launcher",
+    "fr": "L'atelier : dessinez pour les jeux Harry Potter PC | Accio Launcher",
     "en": "The workshop: make art for the Harry Potter PC games | Accio Launcher",
     "es": "El taller: dibuja para los juegos de Harry Potter de PC | Accio"
   },
   "atelier_page_description": {
-    "fr": "Ce que des artistes peuvent refaire pour les neuf jeux Harry Potter PC : jaquettes, bandes-annonces, cartes, textures, vidéos.",
+    "fr": "Ce que des artistes peuvent refaire pour les neuf jeux Harry Potter PC : jaquettes, bandes-annonces, cartes, textures, vidéos.",
     "en": "What artists can remake for the nine Harry Potter PC games: covers, trailers, cards, textures, videos.",
     "es": "Lo que los artistas pueden rehacer para los nueve juegos de Harry Potter de PC: portadas, tráileres, cromos, texturas, vídeos."
   }

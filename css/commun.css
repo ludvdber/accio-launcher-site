@@ -20,6 +20,8 @@
   --enseigne: 'Accio Titres', Georgia, serif;
   --interface: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, 'Noto Sans', sans-serif;
   --marge: clamp(20px, 4vw, 48px);
+  --air: clamp(88px, 15svh, 180px); /* au-dessus et au-dessous de chaque section */
+  --sous-titre: clamp(40px, 7svh, 80px); /* entre un titre et son contenu */
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -28,7 +30,7 @@ body { font: 17px/1.55 var(--texte); color: #e8e8e8; background: var(--fond); ov
 img { max-width: 100%; display: block; }
 a { color: var(--or); text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
-h1, h2 { font: 600 clamp(34px, 4.6vw, 68px)/1.06 var(--titres); letter-spacing: -.5px; color: #fff; text-wrap: balance; }
+h1, h2 { font: 600 clamp(30px, 3.1vw, 54px)/1.15 var(--titres); letter-spacing: .03em; color: #fff; text-wrap: balance; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 2px solid var(--or-clair); outline-offset: 3px; }
 
@@ -63,5 +65,5 @@ h1, h2 { font: 600 clamp(34px, 4.6vw, 68px)/1.06 var(--titres); letter-spacing: 
 .pied-liens a:hover { color: var(--or-clair); }
 @media (max-width: 768px) { .pied { padding-bottom: 88px; } } /* la flèche « haut de page » ne couvre rien */
 
-@media (max-width: 768px) { #nav { padding: 0 16px; gap: 12px; } }
+@media (max-width: 768px) { :root { --air: 92px; } #nav { padding: 0 16px; gap: 12px; } }
 @media (prefers-reduced-motion: reduce) { .bt { transition: none; } }
