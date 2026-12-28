@@ -27,6 +27,22 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-padding-top: 52px; scrollbar-width: thin; scrollbar-color: var(--or-sombre) var(--fond); }
 body { font: 17px/1.55 var(--texte); color: #e8e8e8; background: var(--fond); overflow-x: clip; }
+/* le ciel : des lueurs et des étoiles derrière toute la page, qui glissent moins vite qu'elle */
+body::before, body::after { content: ""; position: fixed; inset: 0 0 auto; z-index: -1; pointer-events: none; }
+body::before { height: 240vh; background:
+  radial-gradient(62vw 62vh at 50% 22%, rgba(58, 112, 178, .5), rgba(30, 56, 112, .24) 55%, transparent),
+  radial-gradient(52vw 60vh at 88% 44%, rgba(104, 66, 172, .42), rgba(62, 40, 120, .18) 55%, transparent),
+  radial-gradient(56vw 62vh at 10% 62%, rgba(40, 116, 168, .44), rgba(24, 62, 112, .2) 55%, transparent),
+  radial-gradient(60vw 60vh at 70% 86%, rgba(76, 84, 188, .42), rgba(42, 44, 116, .2) 55%, transparent); }
+body::after { height: 150vh; background: url(../assets/backgrounds/etoiles.svg); }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body::before, body::after { animation: ciel linear both; animation-timeline: scroll(root); animation-range: var(--depart, 0%) 100%; }
+    body::before { --glisse: -140vh; }
+    body::after { --glisse: -50vh; }
+  }
+}
+@keyframes ciel { to { transform: translateY(var(--glisse)); } }
 img { max-width: 100%; display: block; }
 a { color: var(--or); text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }

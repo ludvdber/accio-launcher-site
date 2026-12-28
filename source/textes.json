@@ -145,9 +145,9 @@
     "es": "Imagen nítida desde el principio"
   },
   "etape_image_texte": {
-    "fr": "Le plein écran, la résolution et les graphismes sont déjà réglés. Vous pouvez tout changer, jeu par jeu.",
-    "en": "Full screen, resolution and graphics are already set. You can change everything, game by game.",
-    "es": "La pantalla completa, la resolución y los gráficos ya están ajustados. Puedes cambiarlo todo, juego por juego."
+    "fr": "La résolution et les graphismes sont déjà réglés. Vous pouvez tout changer, jeu par jeu.",
+    "en": "Resolution and graphics are already set. You can change everything, game by game.",
+    "es": "La resolución y los gráficos ya están ajustados. Puedes cambiarlo todo, juego por juego."
   },
   "etape_image_onglet": {
     "fr": "Image",

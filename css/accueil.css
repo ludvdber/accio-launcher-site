@@ -26,6 +26,7 @@
 .scene { position: relative; height: 680vh; height: 680svh; }
 .plateau { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; background: var(--fond); perspective: 1500px; perspective-origin: 50% 46%; }
 .plateau > * { position: absolute; }
+.plateau::after { content: ""; position: absolute; inset: auto 0 0; height: 14svh; background: linear-gradient(rgba(7, 7, 15, 0), var(--fond)); pointer-events: none; }
 .ouv-video { inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .voile { inset: 0; background: var(--fond); opacity: 0; }
 .lueur { inset: -10%; opacity: 0; background: radial-gradient(48% 42% at 50% 56%, rgba(72, 132, 196, .6), rgba(30, 56, 112, .32) 55%, rgba(7, 7, 15, 0) 100%); }
@@ -99,11 +100,11 @@
 .fen { position: absolute; left: 0; top: 0; width: var(--L); height: calc(var(--L) * .5625); margin: calc(var(--L) * -.28125) 0 0 calc(var(--L) * -.5); opacity: 0; transform-style: preserve-3d; will-change: transform; }
 .fen > * { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 12px; box-shadow: 0 0 0 1px #3b3b56, 0 50px 110px rgba(0, 0, 0, .7); will-change: transform, opacity; }
 
-.etapes { inset: 0; pointer-events: none; opacity: 0; }
+.etapes { z-index: 1; inset: 0; pointer-events: none; opacity: 0; }
 .etapes .large { height: 100%; position: relative; }
 .et { position: absolute; left: var(--marge); top: 50%; width: min(27%, 380px); opacity: 0; visibility: hidden; }
 .et h2 { font-size: clamp(30px, 3.3vw, 50px); }
-.et p { margin-top: 16px; font-size: 19px; line-height: 1.5; color: var(--clair); }
+.et p { margin-top: 16px; font-size: 19px; line-height: 1.5; color: var(--clair); text-wrap: pretty; }
 .pas { position: absolute; left: var(--marge); bottom: clamp(20px, 5svh, 48px); display: flex; gap: 4px; pointer-events: auto; }
 .pas button { min-height: 44px; padding: 0 14px; border-radius: 22px; font-size: 16px; color: var(--doux); transition: color .2s, background .2s; }
 .pas button:hover { color: #fff; }
@@ -118,12 +119,12 @@
 .e-import .toile { background: url(../assets/backgrounds/hp1.avif) 50% 20% / cover; }
 .e-import .m { left: 5%; bottom: 7%; width: 74%; }
 
-.e-image .toile { background-image: url(../assets/compare/qwc-stade-after.avif); }
-.e-image .toile + .toile { background-image: url(../assets/compare/qwc-stade-before.avif); clip-path: inset(0 52% 0 0); }
+.e-image .toile { background-image: url(../assets/compare/hp6-parc-after.avif); }
+.e-image .toile + .toile { background-image: url(../assets/compare/hp6-parc-before.avif); clip-path: inset(0 52% 0 0); }
 .trait { position: absolute; inset: 0 auto 0 48%; width: 3px; background: var(--or-clair); }
 .cote { position: absolute; top: 4%; right: 54%; padding: .5cqw 1.2cqw; border-radius: 99px; background: rgba(7, 7, 15, .78); color: #fff; font-size: max(11px, 1.7cqw); font-weight: 600; white-space: nowrap; }
 .cote.avec { right: auto; left: 50%; color: var(--or-clair); }
-.e-image .m { right: 4%; bottom: 7%; width: 55%; }
+.e-image .m { right: 3%; bottom: 5%; width: 49%; }
 
 .e-pers .toile { inset: -6%; background-image: url(../assets/backgrounds/hp3.avif); filter: blur(2.2cqw) brightness(.62) saturate(1.3); }
 .e-pers .a { height: 88%; left: 3%; }
@@ -173,17 +174,19 @@
 .md.or { left: 34%; top: 21%; width: 32%; }
 .md.bronze { right: 7%; }
 
-/* ---------- le rythme : une section sur deux s'éclaire, les titres sont au centre ---------- */
-.anneau, .commu, .soutien { background: linear-gradient(rgba(17, 18, 40, 0), #111228 22%, #111228 78%, rgba(17, 18, 40, 0)); }
+body { --depart: 44%; } /* le ciel ne glisse qu'une fois la scène passée */
+
+/* ---------- le rythme : le ciel passe derrière toutes les sections, les titres sont au centre ---------- */
 .stitre { margin-bottom: var(--sous-titre); text-align: center; }
 .stitre p { margin-top: 16px; font-size: 20px; color: var(--clair); text-wrap: balance; }
 
 /* ---------- les jeux : de vraies boîtes sur une étagère ---------- */
 .jeux { position: relative; padding: var(--air) 0; overflow: hidden; isolation: isolate; }
-.fondjeu { position: absolute; inset: 0 0 auto; height: min(100%, 1100px, 104svh); z-index: -1; }
+.fondjeu { position: absolute; inset: 0 0 auto; height: min(100%, 1100px, 104svh); z-index: -1; mask: linear-gradient(transparent, rgba(0, 0, 0, .8) 20%, rgba(0, 0, 0, .65) 40%, rgba(0, 0, 0, .2) 62%, transparent 92%); }
+/* la scène finit en noir : le ciel se lève ensuite */
+.jeux::after { content: ""; position: absolute; inset: 0 0 auto; height: 46svh; z-index: -1; background: linear-gradient(var(--fond), rgba(7, 7, 15, .62) 35%, rgba(7, 7, 15, 0)); }
 .fondjeu i { position: absolute; inset: 0; background: center 20% / cover; opacity: 0; transform: scale(1.06); transition: opacity .9s, transform 1.6s cubic-bezier(.2, .7, .2, 1); }
 .fondjeu i.on { opacity: .62; transform: none; }
-.fondjeu::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--fond) 0, rgba(7, 7, 15, .2) 20%, rgba(7, 7, 15, .35) 40%, rgba(7, 7, 15, .84) 62%, var(--fond) 92%); }
 /* les décors ne se chargent qu'à l'approche : la classe « pret » vient du script */
 .pret [data-jeu=hp1]:is(i, .art) { background-image: url(../assets/backgrounds/hp1.avif); }
 .pret [data-jeu=hp2]:is(i, .art) { background-image: url(../assets/backgrounds/hp2.avif); }
@@ -371,10 +374,10 @@
 
 /* ---------- dernier appel ---------- */
 .fin { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: min(100svh, 1000px); padding: var(--air) 0; }
-.fin::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--fond) 34%, rgba(7, 7, 15, .55) 56%, rgba(7, 7, 15, 0) 78%), linear-gradient(var(--fond) 0, rgba(7, 7, 15, 0) 24%, rgba(7, 7, 15, 0) 74%, var(--fond) 100%); }
+.rideau { position: absolute; inset: 0; z-index: -1; mask: linear-gradient(90deg, transparent 34%, rgba(0, 0, 0, .45) 56%, #000 78%), linear-gradient(transparent, #000 24% 74%, transparent); mask-composite: intersect; }
 .fin h2 { margin-bottom: 44px; text-shadow: 0 2px 24px rgba(0, 0, 0, .7); }
 .fin .droits { color: #c4c4d6; }
-.pile { --c: clamp(150px, 15vw, 250px); position: absolute; z-index: -1; right: -3vw; top: 50%; display: flex; gap: 18px; transform: translateY(-50%) perspective(1600px) rotateX(16deg) rotateY(-20deg) rotateZ(7deg); transform-style: preserve-3d; }
+.pile { --c: clamp(150px, 15vw, 250px); position: absolute; right: -3vw; top: 50%; display: flex; gap: 18px; transform: translateY(-50%) perspective(1600px) rotateX(16deg) rotateY(-20deg) rotateZ(7deg); transform-style: preserve-3d; }
 .col { display: grid; gap: 18px; width: var(--c); will-change: transform; }
 .col img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 20px 44px rgba(0, 0, 0, .55); }
 
@@ -471,7 +474,7 @@
   .gestes .bt { flex: 1; justify-content: center; white-space: nowrap; }
 
   .fin { min-height: 0; padding: 300px 0 70px; }
-  .fin::after { background: linear-gradient(rgba(7, 7, 15, .5) 0, rgba(7, 7, 15, .1) 20%, var(--fond) 58%); }
+  .rideau { mask: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .9) 20%, transparent 58%); }
   .pile { --c: 36vw; right: auto; left: 50%; top: -40px; transform: translateX(-50%) perspective(900px) rotateX(14deg) rotateZ(6deg); }
 }
 

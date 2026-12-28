@@ -100,8 +100,8 @@ export function demarre() {
     elan += (borne(scrollY - defile, -90, 90) - elan) * 0.25;
     if (Math.abs(elan) < 0.05) elan = 0;
     defile = scrollY;
-    // Pleine lumière dans la scène, très discrète derrière les textes qui suivent.
-    const force = defile < finScene ? 1 : 0.18;
+    // Pleine lumière dans la scène, plus discrète sur les textes qui suivent.
+    const force = defile < finScene ? 1 : 0.4;
     x.clearRect(0, 0, largeur, hauteur);
     x.globalCompositeOperation = 'lighter';
     for (const g of grains) {
