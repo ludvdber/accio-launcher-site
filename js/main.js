@@ -118,6 +118,7 @@
     fr: [
       { y:'2001', t:'À l\'école des sorciers', d:'Jeu d\'action-aventure en 3D où vous incarnez Harry lors de sa première année à Poudlard. Apprenez les sortilèges comme Flipendo et Lumos, explorez le château et ses environs, collectez les dragées surprises de Bertie Crochue et les cartes de sorciers célèbres. Des cours de vol sur balai aux affrontements dans les souterrains, revivez l\'aventure qui a fait découvrir Poudlard à toute une génération de joueurs.' },
       { y:'2002', t:'La Chambre des secrets', d:'Retournez à Poudlard pour une deuxième année encore plus riche. Le château est désormais un véritable monde ouvert à explorer librement entre les cours. Nouveaux sortilèges, duels de sorciers, matchs de Quidditch jouables et un bestiaire élargi avec les elfes de maison, les acromantules et le Basilic. Le jeu qui a défini ce que pouvait être un monde Harry Potter interactif.' },
+      { y:'2003', t:'Coupe du Monde de Quidditch', d:'Un jeu entièrement consacré au Quidditch. Vous commencez avec l\'équipe de votre maison à Poudlard, puis vous jouez la Coupe du Monde avec l\'une des neuf équipes nationales. On peut y jouer à deux sur le même écran.' },
       { y:'2004', t:'Le Prisonnier d\'Azkaban', d:'Pour la première fois, jouez trois personnages : Harry, Ron et Hermione. Chacun possède des capacités uniques indispensables pour résoudre les énigmes. Harry repousse les Détraqueurs avec Expecto Patronum, Hermione transforme les statues en créatures, Ron attire les objets à lui avec Carpe Retractum. Le gameplay coopératif donne une vraie profondeur à l\'exploration de Poudlard et de ses environs, de la Cabane Hurlante à la Forêt Interdite.' },
       { y:'2005', t:'La Coupe de feu', d:'Le Tournoi des Trois Sorciers en coopération jusqu\'à 3 joueurs. Affrontez le Magyar à pointes, plongez dans le Lac Noir et parcourez le labyrinthe du Tournoi. Le jeu mise sur l\'action et le travail d\'équipe : lancez des sorts combinés, protégez vos alliés et adaptez votre stratégie à chaque épreuve. Un gameplay nerveux qui change radicalement du reste de la série.' },
       { y:'2007', t:'L\'Ordre du Phénix', d:'Poudlard en monde ouvert comme jamais auparavant. Chaque couloir, chaque salle, chaque passage secret est modélisé et explorable librement. Recrutez les membres de l\'Armée de Dumbledore, apprenez de nouveaux sorts en traçant des gestes avec la baguette, et affrontez Ombrage et les Mangemorts. La représentation la plus fidèle et la plus ambitieuse du château jamais créée dans un jeu vidéo.' },
@@ -128,6 +129,7 @@
     en: [
       { y:'2001', t:'Philosopher’s Stone', d:'A 3D action-adventure where you play Harry through his first year at Hogwarts. Learn spells like Flipendo and Lumos, explore the castle and its grounds, and collect Bertie Bott’s Every Flavour Beans and Famous Witches and Wizards cards. From flying lessons to the dungeons below, relive the adventure that introduced a whole generation of players to Hogwarts.' },
       { y:'2002', t:'Chamber of Secrets', d:'Back to Hogwarts for a second year with far more to do. The castle becomes a true open world you can roam freely between lessons. New spells, wizard duels, playable Quidditch matches and a bigger bestiary, with house-elves, giant spiders and the Basilisk. The game that set the standard for what a Harry Potter game could be.' },
+      { y:'2003', t:'Quidditch World Cup', d:'A whole game about Quidditch. You start with your house team at Hogwarts, then play the World Cup with one of nine national teams. Two people can play on the same screen.' },
       { y:'2004', t:'Prisoner of Azkaban', d:'For the first time you play as three characters — Harry, Ron and Hermione — each with abilities you’ll need to solve the puzzles. Harry drives off Dementors with Expecto Patronum, Hermione turns statues into creatures, and Ron pulls things towards him with Carpe Retractum. Working as a team gives real depth to exploring Hogwarts and beyond, from the Shrieking Shack to the Forbidden Forest.' },
       { y:'2005', t:'Goblet of Fire', d:'The Triwizard Tournament, in co-op for up to three players. Face the Hungarian Horntail, dive into the Black Lake and find your way through the maze. This one is all about action and teamwork: cast combined spells, protect your friends and adapt your tactics to each task. Fast-paced action unlike anything else in the series.' },
       { y:'2007', t:'Order of the Phoenix', d:'Hogwarts as you’ve never seen it: a fully open castle where every corridor, room and secret passage can be explored. Recruit Dumbledore’s Army, learn new spells with wand gestures, and stand up to Umbridge and the Death Eaters. The most faithful and ambitious version of the castle ever put in a video game.' },
@@ -138,6 +140,7 @@
     es: [
       { y:'2001', t:'La piedra filosofal', d:'Aventura de acción en 3D en la que te pones en la piel de Harry durante su primer curso en Hogwarts. Aprende hechizos como Flipendo y Lumos, explora el castillo y sus alrededores, y colecciona grageas Bertie Bott de todos los sabores y cromos de magos famosos. De las clases de vuelo a los subterráneos del castillo, revive la aventura con la que toda una generación de jugadores descubrió Hogwarts.' },
       { y:'2002', t:'La cámara secreta', d:'Vuelve a Hogwarts para un segundo curso con mucho más que hacer. El castillo se convierte en un auténtico mundo abierto que puedes recorrer libremente entre clase y clase. Nuevos hechizos, duelos de magos, partidos de quidditch y un bestiario más amplio, con elfos domésticos, acromántulas y el basilisco. El juego que marcó cómo tenía que ser un Harry Potter interactivo.' },
+      { y:'2003', t:'Quidditch, Copa del Mundo', d:'Un juego dedicado por completo al quidditch. Empiezas con el equipo de tu casa en Hogwarts y después juegas la Copa del Mundo con una de las nueve selecciones. Pueden jugar dos personas en la misma pantalla.' },
       { y:'2004', t:'El prisionero de Azkaban', d:'Por primera vez juegas con tres personajes —Harry, Ron y Hermione—, cada uno con habilidades propias que necesitarás para resolver los acertijos. Harry ahuyenta a los dementores con Expecto Patronum, Hermione convierte las estatuas en criaturas y Ron atrae objetos hacia él con Carpe Retractum. Jugar en equipo le da mucha más profundidad a explorar Hogwarts y sus alrededores, de la Casa de los Gritos al Bosque Prohibido.' },
       { y:'2005', t:'El cáliz de fuego', d:'El Torneo de los Tres Magos en cooperativo, hasta para tres jugadores. Enfréntate al Colacuerno Húngaro, sumérgete en el Lago Negro y recorre el laberinto. Aquí mandan la acción y el trabajo en equipo: lanza hechizos combinados, protege a tus compañeros y adapta tu estrategia a cada prueba. Un ritmo frenético que no se parece a nada del resto de la saga.' },
       { y:'2007', t:'La Orden del Fénix', d:'Un Hogwarts abierto como nunca se había visto: cada pasillo, cada sala y cada pasadizo secreto se puede recorrer libremente. Recluta al Ejército de Dumbledore, aprende nuevos hechizos con gestos de varita y plántales cara a Umbridge y a los mortífagos. La versión más fiel y ambiciosa del castillo que se ha hecho nunca en un videojuego.' },
@@ -147,7 +150,8 @@
     ]
   };
   var bgMap = [
-    'assets/backgrounds/hp1.jpg','assets/backgrounds/hp2.jpg','assets/backgrounds/hp3.jpg',
+    'assets/backgrounds/hp1.jpg','assets/backgrounds/hp2.jpg','assets/backgrounds/qwc.jpg',
+    'assets/backgrounds/hp3.jpg',
     'assets/backgrounds/hp4.jpg','assets/backgrounds/hp5.jpg','assets/backgrounds/hp6.jpg',
     'assets/backgrounds/hp7a.jpg','assets/backgrounds/hp7b.jpg'
   ];
@@ -178,6 +182,12 @@
           ['Contours en escalier, textures floues.', 'Contours lissés, textures nettes, ombres, reflets et relief.'],
           ['Des saccades en cours de niveau.', 'Les textures sont chargées d’avance.'],
           ['Un texte minuscule sur les écrans d’aujourd’hui.', 'Redessiné à la taille de l’image, taille au choix.']
+        ],
+        [
+          ['Une image toujours en 4:3, même sur un écran large.', 'L’image prend le format et la définition de votre écran.'],
+          ['Des textes et des icônes étirés quand on élargit l’image.', 'Ils gardent leurs proportions.'],
+          ['Difficile à lancer sur un Windows récent.', 'Il démarre sous Windows 10 et 11.'],
+          ['Quelques langues seulement sur chaque disque.', 'Onze langues au choix. En tchèque, seuls les textes sont traduits.']
         ],
         [
           ['Son affichage d’origine passe mal sur les cartes graphiques actuelles.', 'Il est traduit pour les PC d’aujourd’hui.'],
@@ -250,6 +260,12 @@
           ['Tiny text on today’s screens.', 'Redrawn to fit the picture, size of your choice.']
         ],
         [
+          ['Always 4:3, even on a wide screen.', 'The picture takes the shape and resolution of your screen.'],
+          ['Text and icons stretched when the picture is widened.', 'They keep their proportions.'],
+          ['Hard to get running on a recent Windows.', 'It starts on Windows 10 and 11.'],
+          ['Only a few languages on each disc.', 'Eleven languages to choose from. In Czech, only the text is translated.']
+        ],
+        [
           ['Its original display code struggles on today’s graphics cards.', 'It’s translated for modern PCs.'],
           ['A 4:3 picture.', 'Widescreen at 1920×1080, intro videos included.'],
           ['Above 60 frames per second, the game goes haywire.', 'It’s held at 60, in sync with your screen.'],
@@ -318,6 +334,12 @@
           ['Bordes dentados y texturas borrosas.', 'Bordes suavizados, texturas nítidas, sombras, reflejos y relieve.'],
           ['Tirones en mitad de un nivel.', 'Las texturas se cargan por adelantado.'],
           ['Un texto diminuto en las pantallas de hoy.', 'Redibujado al tamaño de la imagen, tamaño a elegir.']
+        ],
+        [
+          ['Siempre en 4:3, incluso en una pantalla ancha.', 'La imagen toma el formato y la resolución de tu pantalla.'],
+          ['Textos e iconos estirados al ensanchar la imagen.', 'Mantienen sus proporciones.'],
+          ['Difícil de abrir en un Windows reciente.', 'Arranca en Windows 10 y 11.'],
+          ['Solo unos pocos idiomas en cada disco.', 'Once idiomas a elegir. En checo solo están traducidos los textos.']
         ],
         [
           ['Su imagen original funciona mal con las tarjetas gráficas actuales.', 'Está adaptada a los PC de hoy.'],
@@ -430,9 +452,9 @@
     el.querySelector('.gcard-detail-arrow').style.left = arrowLeft + 'px';
 
     // Insert after the last card in this row
-    // Desktop: 4 per row. Mobile: 2 per row.
-    var cols = getComputedStyle(gcardGrid).gridTemplateColumns.split(' ').length;
-    var rowEnd = Math.min((Math.floor(idx / cols) + 1) * cols, gcards.length) - 1;
+    // 5 + 4 sur grand écran, 3 × 3 sur téléphone : même rangée = même hauteur.
+    var rowEnd = idx;
+    while (gcards[rowEnd + 1] && gcards[rowEnd + 1].offsetTop === card.offsetTop) rowEnd++;
     var afterCard = gcards[rowEnd];
     afterCard.insertAdjacentElement('afterend', el);
     activeDetail = el;
@@ -613,7 +635,7 @@
 
   /* --- Typing animation on hero subtitle --- */
   var typed = document.getElementById('hero-typed');
-  var frPhrase = 'Revivez les 8 jeux Harry Potter PC avec des graphismes modernes.';
+  var frPhrase = 'Revivez les 9 jeux Harry Potter PC avec des graphismes modernes.';
   var phrase = frPhrase;
   var typedLang = 'fr';
   var ti = 0, typeRun = 0;
@@ -696,7 +718,7 @@
   }
 
   /* --- Avant/apres : le jeu, puis la scene ---
-     Huit boutons courts pour les jeux ; sous eux, le titre du jeu et ses scenes.
+     Un bouton court par jeu ; sous eux, le titre du jeu et ses scenes.
      Un jeu qui n'a qu'une scene l'affiche quand meme : c'est sa legende. */
   var tabs = document.querySelectorAll('.compare-tab');
   var gameBtns = document.querySelectorAll('.compare-game');
@@ -842,10 +864,10 @@
     en: {
       nav_games: 'Games', nav_compare: 'Before/After', nav_community: 'Community', nav_dl: 'Download',
       hero_cta: 'Download for Windows', hero_downloads: 'downloads', hero_own: 'The games remain the property of Warner Bros. and Electronic Arts: to play them legally, you must own an original copy (CD, DVD or digital purchase).',
-      hero_typed: 'Relive all 8 Harry Potter PC games with modern graphics.',
+      hero_typed: 'Relive all 9 Harry Potter PC games with modern graphics.',
       hero_warn_q: 'Windows will show a warning the first time you run it — that’s normal.',
       hero_warn_a: 'The launcher is free and isn’t signed with a paid certificate, so Windows shows “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>.',
-      games_heading: 'The Games', games_sub: '2001 – 2011. Ten years of Harry Potter on PC, all in one launcher. All eight games are available and ready to play.', games_cta: 'Download for Windows',
+      games_heading: 'The Games', games_sub: 'Released between 2001 and 2011. All nine are playable in the launcher, including Quidditch World Cup.', games_cta: 'Download for Windows',
       game1_title: "Philosopher’s Stone",
       game2_title: 'Chamber of Secrets',
       game3_title: 'Prisoner of Azkaban',
@@ -854,11 +876,12 @@
       game6_title: 'Half-Blood Prince',
       game7_title: 'Deathly Hallows — 1',
       game8_title: 'Deathly Hallows — 2',
+      gameq_title: 'Quidditch World Cup',
       preview_heading: 'The Launcher', preview_sub: 'Everything is set up from the very first launch. Pick a game and play.',
       preview_tab1: 'Catalogue', preview_tab2: 'Installed game', preview_tab3: 'Settings',
       preview_tab4: 'Collections', preview_tab5: 'Characters', preview_tab6: 'Folio',
       preview_tab7: 'Your copy', preview_tab8: 'Speedrun (beta)',
-      pf1: 'One-click install',
+      pf1: 'Install from your disc, an ISO image or a game you already have installed',
       pf2: 'Three image quality levels',
       pf3: 'PlayStation controllers',
       pf4: 'One-click Resume',
@@ -870,6 +893,7 @@
       ctab5: 'The Burrow', ctab6: 'The grounds at night',
       ctab7: 'The torch-lit corridor', ctab8: 'The castle corridor', ctab9: 'The Forbidden Forest',
       ctab10: 'The wedding', ctab11: 'Gringotts',
+      ctab12: 'The passing challenge', ctab13: 'The stadium',
       slider_hint: 'Drag to compare',
       compare_caption: 'Before: the game as it was on release. After: the same moment with Accio Launcher.',
       community_heading: 'Community',
@@ -887,14 +911,15 @@
       ccard3_cta: 'Suggest', ccard3_cta2: 'Help translate',
       faq_heading: 'FAQ',
       faq1_q: 'Is it legal?', faq1_a: 'Accio Launcher contains no game files. The archives it installs replace original discs that are damaged, lost or unreadable on a modern PC: they are meant for people who own an original copy of each game (CD, DVD or digital purchase). The games remain the property of Warner Bros. and Electronic Arts, and the project is affiliated with neither. A rights holder who asks for a file to be removed gets it removed within 48 hours.',
+      faq11_q: 'I already own the games, can I use my copy?', faq11_a: 'Yes, you can start from your CD or DVD, an ISO image, an archive or a game that’s already installed.',
       faq2_q: 'Is it free?', faq2_a: 'Yes, completely. It’s open-source, with no ads and no tracking.',
       faq3_q: 'Is it safe?', faq3_a: 'The code is public on GitHub. Every download is verified as it comes in: if a file is damaged or tampered with along the way, it’s rejected. No account, no data collection, no ads.',
       faq4_q: 'What do the graphics look like?', faq4_a: 'The picture follows your screen’s resolution, up to 4K, with cleaner edges and reworked lighting, depending on the game. Three presets, from Light to Maximum, are one click away in the game’s settings. Everything comes pre-configured, so there’s nothing else to install.',
-      faq5_q: 'Are all 8 games available?', faq5_a: 'Yes, since version 1.0 — from Philosopher’s Stone (2001) to Deathly Hallows — Part 2 (2011). The whole collection is there.',
+      faq5_q: 'Are all 9 games available?', faq5_a: 'Yes: the eight games based on the films, plus Quidditch World Cup since version 1.6.1.',
       faq6_q: 'Why does Windows show a warning?', faq6_a: 'That’s expected. The launcher is free, and a code-signing certificate costs several hundred euros a year, so Windows shows “Windows protected your PC”. Click <em>More info</em>, then <em>Run anyway</em>. The file comes straight from the project’s GitHub page — the same place as the source code.',
       faq7_q: 'Do I need to reinstall it for every update?', faq7_a: 'No. The launcher updates itself in one click, and your installed games stay put.',
       faq8_q: 'What do I need?', faq8_a: 'Windows 10 or 11, or Linux, 8 GB of RAM and a graphics card with 2 GB of video memory. Make sure you have room for the biggest game — the launcher checks your free space and warns you before downloading.',
-      faq9_q: 'What about Linux or Steam Deck?', faq9_a: 'Yes: Steam Deck, Bazzite, Fedora, Ubuntu… Download the Linux file, make it executable (right-click → Properties), then run it. The games run through Proton or Wine, and the launcher installs what they need by itself; the <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">Linux guide</a> covers the setup. Tried on Bazzite: all eight games install and run. Something wrong? Tell us on <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> or <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
+      faq9_q: 'What about Linux or Steam Deck?', faq9_a: 'Yes: Steam Deck, Bazzite, Fedora, Ubuntu… Download the Linux file, make it executable (right-click → Properties), then run it. The games run through Proton or Wine, and the launcher installs what they need by itself; the <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">Linux guide</a> covers the setup. All nine games have been tried on Linux and work. Something wrong? Tell us on <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> or <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
       faq10_q: 'Can I change the difficulty?', faq10_a: 'Yes, since version 1.4, from Philosopher’s Stone to Half-Blood Prince: Relaxed, Normal, Hard or Hardcore, Story in Order of the Phoenix, and “Custom” to set each modifier. For the bravest, one life: the first death ends the run, and your usual saves are never touched. These modes are still being tested, so your feedback on Discord is welcome.',
       support_heading: 'Support the project',
       support_text: 'Made by one person in their spare time, with no ads and nothing to buy — simply to bring these games back to life.',
@@ -905,9 +930,10 @@
       legal1: 'Accio Launcher is an independent community project, not affiliated with Warner Bros. Entertainment Inc. or Electronic Arts Inc. Harry Potter™ is a registered trademark of Warner Bros. Entertainment Inc. © Wizarding World.',
       legal2: 'This software is provided free of charge and as is. Users must legally own the games they install.',
       page_title: 'Accio Launcher — Every Harry Potter PC game',
-      page_desc: 'All 8 Harry Potter PC games (2001–2011) in one launcher: one-click downloads, upgraded graphics, everything pre-configured. Free and open-source.',
+      page_desc: 'All 9 Harry Potter PC games (2001–2011) in one launcher, from your disc, an ISO image or a game you already have installed. Resolution and graphics already set. Free and open-source.',
       alt_hp1: "Box art for Harry Potter and the Philosopher’s Stone (2001)",
       alt_hp2: 'Box art for Harry Potter and the Chamber of Secrets (2002)',
+      alt_qwc: 'Box art for Harry Potter: Quidditch World Cup (2003)',
       alt_hp3: 'Box art for Harry Potter and the Prisoner of Azkaban (2004)',
       alt_hp4: 'Box art for Harry Potter and the Goblet of Fire (2005)',
       alt_hp5: 'Box art for Harry Potter and the Order of the Phoenix (2007)',
@@ -935,10 +961,10 @@
     es: {
       nav_games: 'Juegos', nav_compare: 'Antes/Después', nav_community: 'Comunidad', nav_dl: 'Descargar',
       hero_cta: 'Descargar para Windows', hero_downloads: 'descargas', hero_own: 'Los juegos siguen siendo propiedad de Warner Bros. y Electronic Arts: para jugarlos legalmente, hay que poseer una copia original (CD, DVD o compra digital).',
-      hero_typed: 'Revive los 8 juegos de Harry Potter para PC con gráficos modernos.',
+      hero_typed: 'Revive los 9 juegos de Harry Potter para PC con gráficos modernos.',
       hero_warn_q: 'Windows mostrará una advertencia la primera vez que lo abras. Es normal.',
       hero_warn_a: 'Como el launcher es gratuito, no está firmado con un certificado de pago, así que Windows muestra «Windows protegió su PC». Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>.',
-      games_heading: 'Los juegos', games_sub: '2001 – 2011. Diez años de Harry Potter en PC reunidos en un solo launcher. Los ocho juegos ya están disponibles.', games_cta: 'Descargar para Windows',
+      games_heading: 'Los juegos', games_sub: 'Publicados entre 2001 y 2011. Los nueve se pueden jugar en el launcher, incluida la Copa del Mundo de Quidditch.', games_cta: 'Descargar para Windows',
       game1_title: 'La piedra filosofal',
       game2_title: 'La cámara secreta',
       game3_title: 'El prisionero de Azkaban',
@@ -947,11 +973,12 @@
       game6_title: 'El misterio del príncipe',
       game7_title: 'Las Reliquias de la Muerte — 1',
       game8_title: 'Las Reliquias de la Muerte — 2',
+      gameq_title: 'Quidditch, Copa del Mundo',
       preview_heading: 'El launcher', preview_sub: 'Todo está listo desde el primer arranque. Elige un juego y a jugar.',
       preview_tab1: 'Catálogo', preview_tab2: 'Juego instalado', preview_tab3: 'Ajustes',
       preview_tab4: 'Colecciones', preview_tab5: 'Personajes', preview_tab6: 'Folio',
       preview_tab7: 'Tu copia', preview_tab8: 'Carrera (beta)',
-      pf1: 'Instalación en un clic',
+      pf1: 'Instala desde tu disco, una imagen ISO o un juego ya instalado',
       pf2: 'Tres niveles de calidad de imagen',
       pf3: 'Mandos de PlayStation',
       pf4: 'Continuar en un clic',
@@ -963,6 +990,7 @@
       ctab5: 'La Madriguera', ctab6: 'Los terrenos de noche',
       ctab7: 'El pasillo de las antorchas', ctab8: 'Un pasillo del castillo', ctab9: 'El Bosque Prohibido',
       ctab10: 'La boda', ctab11: 'Gringotts',
+      ctab12: 'El desafío de pases', ctab13: 'El estadio',
       slider_hint: 'Arrastra para comparar',
       compare_caption: 'Antes: el juego tal como salió. Después: el mismo momento con Accio Launcher.',
       community_heading: 'Comunidad',
@@ -980,14 +1008,15 @@
       ccard3_cta: 'Sugerir', ccard3_cta2: 'Ayudar a traducir',
       faq_heading: 'Preguntas frecuentes',
       faq1_q: '¿Es legal?', faq1_a: 'Accio Launcher no contiene ningún archivo de los juegos. Los archivos que instala sustituyen discos originales dañados, perdidos o ilegibles en un PC actual: están pensados para quienes poseen una copia original de cada juego (CD, DVD o compra digital). Los juegos siguen siendo propiedad de Warner Bros. y Electronic Arts, y el proyecto no tiene relación con ninguna de las dos. Si un titular de derechos pide retirar un archivo, se retira en 48 horas.',
+      faq11_q: 'Ya tengo los juegos, ¿puedo usar mi copia?', faq11_a: 'Sí, puedes usar tu CD o DVD, una imagen ISO, un archivo comprimido o un juego ya instalado.',
       faq2_q: '¿Es gratis?', faq2_a: 'Sí, completamente. Es de código abierto, no tiene anuncios y no recopila tus datos.',
       faq3_q: '¿Es seguro?', faq3_a: 'El código es público en GitHub. Cada descarga se verifica: si un archivo llega dañado o modificado, se descarta. No hace falta crear una cuenta, no se recopila ningún dato y no hay anuncios.',
       faq4_q: '¿Cómo se ven los gráficos?', faq4_a: 'La imagen se adapta a la resolución de tu pantalla, hasta 4K, con bordes más limpios y una iluminación retocada, según el juego. En los ajustes del juego puedes elegir entre tres niveles, de Ligera a Máxima. Todo viene ya configurado, así que no tienes que instalar nada más.',
-      faq5_q: '¿Están disponibles los 8 juegos?', faq5_a: 'Sí, desde la versión 1.0: desde La piedra filosofal (2001) hasta Las Reliquias de la Muerte — Parte 2 (2011). La colección está completa.',
+      faq5_q: '¿Están disponibles los 9 juegos?', faq5_a: 'Sí: los ocho juegos basados en las películas y, desde la versión 1.6.1, Quidditch, Copa del Mundo.',
       faq6_q: '¿Por qué Windows muestra una advertencia?', faq6_a: 'Es normal. El launcher es gratuito y no tiene certificado de firma, que cuesta varios cientos de euros al año, así que Windows muestra «Windows protegió su PC». Haz clic en <em>Más información</em> y después en <em>Ejecutar de todas formas</em>. El archivo se descarga directamente de la página del proyecto en GitHub, el mismo sitio donde está el código.',
       faq7_q: '¿Tengo que reinstalarlo con cada actualización?', faq7_a: 'No. El launcher se actualiza con un solo clic y tus juegos instalados se quedan como están.',
       faq8_q: '¿Qué necesito para jugar?', faq8_a: 'Windows 10 u 11, o Linux, 8 GB de RAM y una tarjeta gráfica con 2 GB de memoria. Asegúrate de tener espacio para el juego más grande: el launcher comprueba el espacio libre y te avisa antes de descargar.',
-      faq9_q: '¿Y en Linux o Steam Deck?', faq9_a: 'Sí: Steam Deck, Bazzite, Fedora, Ubuntu… Descarga el archivo para Linux, hazlo ejecutable (clic derecho → Propiedades) y ábrelo. Los juegos funcionan con Proton o Wine, y el launcher instala él mismo lo que les falta; la <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guía para Linux</a> explica la instalación. Probado en Bazzite: los ocho juegos se instalan y funcionan. ¿Algún problema? Cuéntanoslo en <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
+      faq9_q: '¿Y en Linux o Steam Deck?', faq9_a: 'Sí: Steam Deck, Bazzite, Fedora, Ubuntu… Descarga el archivo para Linux, hazlo ejecutable (clic derecho → Propiedades) y ábrelo. Los juegos funcionan con Proton o Wine, y el launcher instala él mismo lo que les falta; la <a href="https://github.com/ludvdber/AccioLauncher#linux--bazzite" target="_blank" rel="noopener">guía para Linux</a> explica la instalación. Los nueve juegos se han probado en Linux y funcionan. ¿Algún problema? Cuéntanoslo en <a href="https://discord.gg/TNwDQd7KGe" target="_blank" rel="noopener">Discord</a> o en <a href="https://github.com/ludvdber/AccioLauncher/issues/new/choose" target="_blank" rel="noopener">GitHub</a>.',
       faq10_q: '¿Se puede ajustar la dificultad?', faq10_a: 'Sí, desde la versión 1.4, de La piedra filosofal a El misterio del príncipe: Relajado, Normal, Difícil o Hardcore, Relato en La Orden del Fénix, y «Personalizada» para ajustar cada modificador. Para los más valientes, una sola vida: la primera muerte termina la partida, sin tocar nunca tus partidas habituales. Estos modos aún están en pruebas: tus comentarios son bienvenidos en Discord.',
       support_heading: 'Apoya el proyecto',
       support_text: 'Lo desarrolla una sola persona en su tiempo libre, sin anuncios ni nada que comprar, solo por las ganas de devolverles la vida a estos juegos.',
@@ -998,9 +1027,10 @@
       legal1: 'Accio Launcher es un proyecto comunitario independiente, no afiliado a Warner Bros. Entertainment Inc. ni a Electronic Arts Inc. Harry Potter™ es una marca registrada de Warner Bros. Entertainment Inc. © Wizarding World.',
       legal2: 'Este software se ofrece gratis y tal cual. Cada usuario debe tener legalmente los juegos que instala.',
       page_title: 'Accio Launcher — Todos los juegos de Harry Potter para PC',
-      page_desc: 'Los 8 juegos de Harry Potter para PC (2001–2011) en un solo launcher: descarga con un clic, gráficos mejorados y todo ya configurado. Gratis y de código abierto.',
+      page_desc: 'Los 9 juegos de Harry Potter para PC (2001–2011) en un solo launcher, desde tu disco, una imagen ISO o un juego ya instalado. Resolución y gráficos ya ajustados. Gratis y de código abierto.',
       alt_hp1: 'Portada de Harry Potter y la piedra filosofal (2001)',
       alt_hp2: 'Portada de Harry Potter y la cámara secreta (2002)',
+      alt_qwc: 'Portada de Harry Potter: Quidditch, Copa del Mundo (2003)',
       alt_hp3: 'Portada de Harry Potter y el prisionero de Azkaban (2004)',
       alt_hp4: 'Portada de Harry Potter y el cáliz de fuego (2005)',
       alt_hp5: 'Portada de Harry Potter y la Orden del Fénix (2007)',

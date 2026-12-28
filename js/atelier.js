@@ -10,7 +10,7 @@
   var i18n = {
     en: {
       at_titre: 'The workshop',
-      at_lead: 'The eight games are more than fifteen years old, and so are their images. The workshop lists what artists can remake: covers, trailers, cards, textures, videos. A piece we use goes into the launcher or the game, with your name on it.',
+      at_lead: 'The nine games are more than fifteen years old, and so are their images. The workshop lists what artists can remake: covers, trailers, cards, textures, videos. A piece we use goes into the launcher or the game, with your name on it.',
       at_comment: 'How to take part',
       at_etape1: 'Pick a need from the list below, or suggest your own.',
       at_etape2: 'Say so in the #accio-medias channel on Discord before you start, so two people don’t do the same work.',
@@ -27,7 +27,7 @@
     },
     es: {
       at_titre: 'El taller',
-      at_lead: 'Los ocho juegos tienen más de quince años, y sus imágenes también. El taller reúne lo que los artistas pueden rehacer: portadas, tráileres, cromos, texturas, vídeos. Una obra elegida entra en el launcher o en el juego, con tu nombre.',
+      at_lead: 'Los nueve juegos tienen más de quince años, y sus imágenes también. El taller reúne lo que los artistas pueden rehacer: portadas, tráileres, cromos, texturas, vídeos. Una obra elegida entra en el launcher o en el juego, con tu nombre.',
       at_comment: 'Cómo participar',
       at_etape1: 'Elige una necesidad de la lista de abajo, o propón la tuya.',
       at_etape2: 'Avísalo en el canal #accio-medias del Discord antes de empezar, para que dos personas no hagan el mismo trabajo.',
@@ -46,9 +46,9 @@
 
   // Ce que seul le script écrit : aucun équivalent dans le DOM.
   var vif = {
-    fr: { cherche: 'Recherché', cours: 'En cours', fait: 'Fait', auto: 'Toutes les jaquettes et tous les fonds des huit jeux.', echec: 'La liste n’a pas pu être chargée. Elle est aussi dans le launcher et sur le Discord.' },
-    en: { cherche: 'Wanted', cours: 'In progress', fait: 'Done', auto: 'Every cover and background of the eight games.', echec: 'The list could not be loaded. It is also in the launcher and on Discord.' },
-    es: { cherche: 'Se busca', cours: 'En curso', fait: 'Hecho', auto: 'Todas las portadas y fondos de los ocho juegos.', echec: 'No se pudo cargar la lista. También está en el launcher y en el Discord.' }
+    fr: { cherche: 'Recherché', cours: 'En cours', fait: 'Fait', auto: 'Toutes les jaquettes et tous les fonds des neuf jeux.', echec: 'La liste n’a pas pu être chargée. Elle est aussi dans le launcher et sur le Discord.' },
+    en: { cherche: 'Wanted', cours: 'In progress', fait: 'Done', auto: 'Every cover and background of the nine games.', echec: 'The list could not be loaded. It is also in the launcher and on Discord.' },
+    es: { cherche: 'Se busca', cours: 'En curso', fait: 'Hecho', auto: 'Todas las portadas y fondos de los nueve juegos.', echec: 'No se pudo cargar la lista. También está en el launcher y en el Discord.' }
   };
 
   var fr = {};

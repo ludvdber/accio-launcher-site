@@ -1,9 +1,9 @@
 # Accio Launcher — le site
 
-![Accio Launcher — les 8 jeux Harry Potter PC réunis dans un seul launcher](assets/social-preview-v3.jpg)
+![Accio Launcher — les 9 jeux Harry Potter PC réunis dans un seul launcher](assets/social-preview-v4.jpg)
 
 Le dépôt de la page d'accueil d'**Accio Launcher**, le launcher qui réunit les
-8 jeux Harry Potter PC (2001–2011) et la Coupe du Monde de Quidditch.
+9 jeux Harry Potter PC (2001–2011).
 
 **→ [acciolauncher.be](https://acciolauncher.be/)**
 

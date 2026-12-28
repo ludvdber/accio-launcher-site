@@ -63,11 +63,11 @@ for (const langue of LANGUES) {
   });
 }
 
-test('les 8 fiches de jeu existent dans les trois langues', () => {
+test('les 9 fiches de jeu existent dans les trois langues', () => {
   for (const langue of ['fr', ...LANGUES]) {
     const fiches = gameDescs[langue];
     assert.ok(Array.isArray(fiches), `gameDescs.${langue} absent`);
-    assert.equal(fiches.length, 8, `gameDescs.${langue} : ${fiches.length} fiches au lieu de 8`);
+    assert.equal(fiches.length, 9, `gameDescs.${langue} : ${fiches.length} fiches au lieu de 9`);
     fiches.forEach((fiche, i) => {
       for (const champ of ['y', 't', 'd']) {
         assert.ok(String(fiche[champ] ?? '').trim(), `gameDescs.${langue}[${i}].${champ} vide`);
@@ -76,10 +76,10 @@ test('les 8 fiches de jeu existent dans les trois langues', () => {
   }
 });
 
-test('« Ce que corrige Accio » : mêmes lignes pour les 8 jeux dans les trois langues', () => {
+test('« Ce que corrige Accio » : mêmes lignes pour les 9 jeux dans les trois langues', () => {
   // Une ligne ajoutée en français seul laisserait l'anglais et l'espagnol en retard.
   const reference = gameFixes.fr.jeux.map((lignes) => lignes.length);
-  assert.equal(reference.length, 8, `${reference.length} jeux au lieu de 8`);
+  assert.equal(reference.length, 9, `${reference.length} jeux au lieu de 9`);
   for (const langue of ['fr', ...LANGUES]) {
     const fx = gameFixes[langue];
     assert.ok(fx && String(fx.titre ?? '').trim(), `gameFixes.${langue}.titre vide`);
