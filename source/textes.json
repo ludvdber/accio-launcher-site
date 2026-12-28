@@ -89,20 +89,10 @@
     "en": "The games belong to Warner Bros. and Electronic Arts. You need to own a legal copy of them to use Accio.",
     "es": "Los juegos pertenecen a Warner Bros. y Electronic Arts. Necesitas una copia legal para usar Accio."
   },
-  "envol_titre": {
-    "fr": "Les 9 jeux.\r<br>Un seul launcher.",
-    "en": "All 9 games.\r<br>One launcher.",
-    "es": "Los 9 juegos.\r<br>Un solo launcher."
-  },
   "voir_launcher": {
     "fr": "Voir le launcher",
     "en": "See the launcher",
     "es": "Ver el launcher"
-  },
-  "passer": {
-    "fr": "Passer",
-    "en": "Skip",
-    "es": "Saltar"
   },
   "video_pause": {
     "fr": "Mettre la vidéo en pause",
@@ -309,25 +299,70 @@
     "en": "With Accio",
     "es": "Con Accio"
   },
-  "scene_hp2": {
-    "fr": "Des ombres, des reflets et du relief.",
-    "en": "Shadows, reflections and depth.",
-    "es": "Sombras, reflejos y relieve."
+  "scene_hp1_couloir": {
+    "fr": "Couloirs de Poudlard",
+    "en": "Hogwarts corridors",
+    "es": "Pasillos de Hogwarts"
   },
-  "scene_hp5": {
-    "fr": "Des contours lissés et des ombres plus fines.",
-    "en": "Smoother edges and finer shadows.",
-    "es": "Contornos suavizados y sombras más finas."
+  "scene_hp2_couloir": {
+    "fr": "Couloir aux torches",
+    "en": "The torch-lit corridor",
+    "es": "El pasillo de las antorchas"
   },
-  "scene_hp6": {
-    "fr": "Un ciel bleu, et plus de voile vert.",
-    "en": "A blue sky, and no more green tint.",
-    "es": "Un cielo azul, sin el velo verde."
+  "scene_hp3_couloir": {
+    "fr": "Couloir du château",
+    "en": "The castle corridor",
+    "es": "Un pasillo del castillo"
   },
-  "scene_qwc": {
-    "fr": "Le jeu remplit l'écran. Il restait en 4:3.",
-    "en": "The game fills the screen. It was stuck in 4:3.",
-    "es": "El juego llena la pantalla. Antes se quedaba en 4:3."
+  "scene_hp4_foret": {
+    "fr": "La Forêt interdite",
+    "en": "The Forbidden Forest",
+    "es": "El Bosque Prohibido"
+  },
+  "scene_hp5_salle_commune": {
+    "fr": "Salle commune",
+    "en": "Common room",
+    "es": "Sala común"
+  },
+  "scene_hp5_bibliotheque": {
+    "fr": "Bibliothèque",
+    "en": "Library",
+    "es": "Biblioteca"
+  },
+  "scene_hp5_chateau": {
+    "fr": "Le château",
+    "en": "The castle",
+    "es": "El castillo"
+  },
+  "scene_hp6_terrier": {
+    "fr": "Le Terrier",
+    "en": "The Burrow",
+    "es": "La Madriguera"
+  },
+  "scene_hp6_parc": {
+    "fr": "Le parc",
+    "en": "The grounds",
+    "es": "Los terrenos"
+  },
+  "scene_hp7a_mariage": {
+    "fr": "Le mariage",
+    "en": "The wedding",
+    "es": "La boda"
+  },
+  "scene_hp7b_gringotts": {
+    "fr": "Gringotts",
+    "en": "Gringotts",
+    "es": "Gringotts"
+  },
+  "scene_qwc_defi": {
+    "fr": "Le défi de passes",
+    "en": "The passing challenge",
+    "es": "El desafío de pases"
+  },
+  "scene_qwc_stade": {
+    "fr": "Le stade",
+    "en": "The stadium",
+    "es": "El estadio"
   },
   "communaute_titre": {
     "fr": "La communauté",

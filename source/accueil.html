@@ -35,7 +35,7 @@
   </nav>
 
   <main>
-  <!-- L'ouverture, l'envol des jaquettes et le launcher : une seule scène, pilotée par le défilement -->
+  <!-- L'ouverture, puis le launcher : une seule scène, pilotée par le défilement -->
   <section id="top" class="scene"><div class="plateau">
     <video class="ouv-video" autoplay muted loop playsinline preload="auto" poster="{{=racine}}assets/backgrounds/ouverture.jpg" aria-hidden="true">
       <source media="(min-width:900px)" src="{{=racine}}assets/videos/ouverture-1080.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
@@ -58,17 +58,14 @@
       {{>aide}}
     </div></div>
 
-    <div class="envol"><h2>{{envol_titre}}</h2></div>
     <div class="monde">
       <div class="fen">
-        <img src="{{=racine}}assets/launcher/{{=langue}}/catalogue-vide.webp" alt="" width="1920" height="1080">
         <img src="{{=racine}}assets/launcher/{{=langue}}/catalogue.webp" alt="{{image_catalogue}}" width="1920" height="1080">
         <div class="ec e-import" role="img" aria-label="{{image_import}}"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/import.webp" alt="" draggable="false"></div>
         <div class="ec e-image" role="img" aria-label="{{image_reglages}}"><span class="toile"></span><span class="toile"></span><b class="trait"></b><b class="cote">{{sans_accio}}</b><b class="cote avec">{{avec_accio}}</b><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/reglages.webp" alt="" draggable="false"></div>
         <div class="ec e-pers" role="img" aria-label="{{image_personnages}}"><span class="toile"></span><img class="p a" src="{{=racine}}assets/personnages/hp1-dumbledore.webp" alt="" draggable="false"><img class="p e" src="{{=racine}}assets/personnages/hp1-hagrid.webp" alt="" draggable="false"><img class="p b" src="{{=racine}}assets/personnages/hp3-ron.webp" alt="" draggable="false"><img class="p d" src="{{=racine}}assets/personnages/hp3-hermione.webp" alt="" draggable="false"><span class="p harry" data-film="{{=racine}}assets/personnages/harry.mp4"><img src="{{=racine}}assets/personnages/harry.webp" alt="" width="480" height="640" draggable="false"></span></div>
         <div class="ec e-folio" role="img" aria-label="{{image_folio}}"><span class="toile"></span><img class="m" src="{{=racine}}assets/launcher/{{=langue}}/folio.webp" alt="" draggable="false"><div class="main"><i class="k k5"></i><i class="k k1"></i><i class="k k2"></i><i class="k k3"></i><i class="k k4"></i><i class="k k0"></i></div></div>
       </div>
-      {{#enVol}}
     </div>
     <div class="etapes"><div class="large">
       <div class="et"><h2>{{etape_jouer_titre}}</h2><p>{{etape_jouer_texte}}</p></div>
@@ -78,7 +75,6 @@
       <div class="et"><h2>{{etape_folio_titre}}</h2><p>{{etape_folio_texte}}</p></div>
       <div class="pas"><button type="button">{{etape_jouer_onglet}}</button><button type="button">{{etape_copie_onglet}}</button><button type="button">{{etape_image_onglet}}</button><button type="button">{{etape_personnages_onglet}}</button><button type="button">{{etape_folio_onglet}}</button></div>
     </div></div>
-    <button type="button" class="passer" hidden>{{passer}}{{ic:droite}}</button>
     <div class="bas">
       <button type="button" class="suite">{{voir_launcher}}{{ic:bas}}</button>
       <button type="button" class="pause" aria-pressed="false" aria-label="{{video_pause}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arret" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="marche" d="M7 4l13 8-13 8z"/></svg></button>
@@ -102,14 +98,16 @@
   <section id="comparaison" class="comparaison"><div class="large">
     <h2>{{comparaison_avant}} / {{comparaison_apres}}</h2>
     <div class="scenes" role="group" aria-label="{{comparaison_curseur}}">
-      {{#scenes}}
+      {{#jeuxCompares}}
     </div>
     <div class="glissiere" id="glissiere" role="slider" aria-label="{{comparaison_curseur}}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
       {{#premiereScene}}
       <span class="poignee"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3L1 8l4 5M11 3l4 5-4 5"/></svg></span>
       <span class="camp">{{sans_accio}}</span><span class="camp">{{avec_accio}}</span>
     </div>
-    <p class="change" aria-live="polite">{{#premierChangement}}</p>
+    <div class="lieux">
+      {{#lieux}}
+    </div>
   </div></section>
 
   <section class="atouts">

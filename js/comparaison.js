@@ -12,8 +12,8 @@ export function demarre() {
   const glissiere = $('#glissiere');
   const avant = $('.avant', glissiere);
   const apres = $('.apres', glissiere);
-  const change = $('.change', section);
-  const scenes = $$('.scenes button', section);
+  const jeux = $$('.scenes button', section);
+  const scenes = $$('.lieux button', section);
   let demande = 0;
   let place = 50;
 
@@ -26,8 +26,12 @@ export function demarre() {
 
   async function choisis(scene) {
     const moi = ++demande;
-    scenes.forEach((s) => s.setAttribute('aria-pressed', s === scene));
-    change.textContent = scene.dataset.change;
+    const { jeu } = scene.dataset;
+    jeux.forEach((j) => j.setAttribute('aria-pressed', j.dataset.jeu === jeu));
+    scenes.forEach((s) => {
+      s.hidden = s.dataset.jeu !== jeu;
+      s.setAttribute('aria-pressed', s === scene);
+    });
     apercu(scene);
     pose(50);
     glissiere.classList.add('attend');
@@ -38,7 +42,8 @@ export function demarre() {
     requestAnimationFrame(() => glissiere.classList.remove('attend'));
   }
   scenes.forEach((scene) => { scene.onclick = () => choisis(scene); });
-  aLApproche(section, () => apercu(scenes[0]));
+  jeux.forEach((bouton) => { bouton.onclick = () => choisis(scenes.find((s) => s.dataset.jeu === bouton.dataset.jeu)); });
+  aLApproche(section, () => apercu(scenes.find((s) => !s.hidden)));
 
   // Le trait suit le doigt ou la souris ; un geste vertical continue de faire défiler la page.
   let tenu = false;
