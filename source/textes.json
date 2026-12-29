@@ -75,9 +75,9 @@
     "es": "En Linux, haz el archivo ejecutable (clic derecho → Propiedades) y ábrelo. ¿Algún problema? Cuéntanoslo en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> o en <a href=\"https://github.com/ludvdber/AccioLauncher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">GitHub</a>."
   },
   "aide": {
-    "fr": "Besoin d'aide avec vos jeux ou l'import ?",
-    "en": "Need help with your games or importing them?",
-    "es": "¿Necesitas ayuda con tus juegos o al importarlos?"
+    "fr": "Il vous manque un jeu, ou l'import coince ?",
+    "en": "Missing a game, or stuck on the import?",
+    "es": "¿Te falta un juego o se atasca la importación?"
   },
   "aide_discord": {
     "fr": "Rejoignez le Discord",
@@ -85,9 +85,9 @@
     "es": "Únete al Discord"
   },
   "droits": {
-    "fr": "Les jeux appartiennent à Warner Bros. et Electronic Arts. Vous devez en posséder une copie légale pour utiliser Accio.",
-    "en": "The games belong to Warner Bros. and Electronic Arts. You need to own a legal copy of them to use Accio.",
-    "es": "Los juegos pertenecen a Warner Bros. y Electronic Arts. Necesitas una copia legal para usar Accio."
+    "fr": "Accio ne distribue aucun jeu : il corrige les vôtres pour Windows 10, 11 et Linux. Sans votre copie légale, impossible de jouer. Les jeux appartiennent à Warner Bros. et Electronic Arts.",
+    "en": "Accio doesn’t distribute any games: it fixes yours for Windows 10, 11 and Linux. You can’t play without your own legal copy. The games belong to Warner Bros. and Electronic Arts.",
+    "es": "Accio no distribuye ningún juego: corrige los tuyos para Windows 10, 11 y Linux. Sin tu copia legal no se puede jugar. Los juegos pertenecen a Warner Bros. y Electronic Arts."
   },
   "voir_launcher": {
     "fr": "Voir le launcher",
@@ -465,9 +465,9 @@
     "es": "¿Cómo se instalan los juegos?"
   },
   "faq_installer_r": {
-    "fr": "Avec votre copie : le CD ou DVD, une image ISO, une archive ou un jeu déjà installé. Si ça coince, demandez sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, on répond vite.",
-    "en": "From your own copy: the CD or DVD, an ISO image, an archive or a game that’s already installed. If you get stuck, ask on <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, we reply fast.",
-    "es": "Con tu copia: el CD o DVD, una imagen ISO, un archivo comprimido o un juego ya instalado. Si te atascas, pregunta en <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, respondemos rápido."
+    "fr": "Avec votre copie : le CD ou DVD, une image ISO, une archive ou un jeu déjà installé. Il vous manque un jeu ? Sur <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, on vous aide à trouver où l'acheter. Si l'import coince, on répond vite aussi.",
+    "en": "From your own copy: the CD or DVD, an ISO image, an archive or a game that’s already installed. Missing a game? On <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a>, we help you find where to buy it. If the import gets stuck, we reply fast too.",
+    "es": "Con tu copia: el CD o DVD, una imagen ISO, un archivo comprimido o un juego ya instalado. ¿Te falta un juego? En <a href=\"https://discord.gg/TNwDQd7KGe\" target=\"_blank\" rel=\"noopener\">Discord</a> te ayudamos a encontrar dónde comprarlo. Si la importación se atasca, también respondemos rápido."
   },
   "faq_legal_q": {
     "fr": "C'est légal ?",
@@ -475,9 +475,9 @@
     "es": "¿Es legal?"
   },
   "faq_legal_r": {
-    "fr": "Les jeux appartiennent à Warner Bros. et Electronic Arts, et vous devez en posséder une copie légale. Accio ne fait que les correctifs et part de votre copie, et le projet n'est lié à aucun des deux.",
-    "en": "The games belong to Warner Bros. and Electronic Arts, and you need to own a legal copy of them. Accio only makes the fixes and starts from your copy, and the project isn’t linked to either.",
-    "es": "Los juegos pertenecen a Warner Bros. y Electronic Arts, y necesitas una copia legal. Accio solo hace las correcciones y parte de tu copia, y el proyecto no está vinculado a ninguna de las dos."
+    "fr": "Accio ne distribue aucun jeu. Il corrige votre copie pour qu'elle fonctionne sur Windows 10, 11 et Linux, et vous devez la posséder légalement. Les jeux appartiennent à Warner Bros. et Electronic Arts, et le projet n'est lié à aucun des deux.",
+    "en": "Accio doesn’t distribute any games. It fixes your copy so it runs on Windows 10, 11 and Linux, and you need to own that copy legally. The games belong to Warner Bros. and Electronic Arts, and the project isn’t linked to either.",
+    "es": "Accio no distribuye ningún juego. Corrige tu copia para que funcione en Windows 10, 11 y Linux, y debes tenerla legalmente. Los juegos pertenecen a Warner Bros. y Electronic Arts, y el proyecto no está vinculado a ninguna de las dos."
   },
   "faq_sur_q": {
     "fr": "C'est sûr ?",
@@ -575,9 +575,9 @@
     "es": "Accio Launcher es un proyecto comunitario independiente, no afiliado a Warner Bros. Entertainment Inc. ni a Electronic Arts Inc. Harry Potter™ es una marca registrada de Warner Bros. Entertainment Inc. © Wizarding World."
   },
   "pied_licence": {
-    "fr": "Ce logiciel est fourni gratuitement, en l'état. Les jeux doivent être possédés légalement par l'utilisateur.",
-    "en": "This software is provided free of charge and as is. Users must legally own the games they install.",
-    "es": "Este software se ofrece gratis y tal cual. Cada usuario debe tener legalmente los juegos que instala."
+    "fr": "Ce logiciel est fourni gratuitement, en l'état. Il ne distribue aucun jeu : chacun doit posséder légalement les siens.",
+    "en": "This software is provided free of charge and as is. It doesn’t distribute any games: users must legally own theirs.",
+    "es": "Este software se ofrece gratis y tal cual. No distribuye ningún juego: cada usuario debe tener legalmente los suyos."
   },
   "maraudeur": {
     "fr": "Je jure solennellement que mes intentions sont mauvaises.",
