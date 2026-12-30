@@ -28,3 +28,24 @@ jobs:
 
       - name: Lancer les tests
         run: node --test "tests/*.test.mjs"
+
+  docs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ludvdber/AccioLauncher
+          path: launcher
+          persist-credentials: false
+      # Liens internes, chemins et commandes cités : le vérificateur du launcher, une seule copie.
+      - name: Vérifier les documents
+        run: |
+          if [[ -f launcher/tools/verifier_docs.py ]]; then
+            python3 launcher/tools/verifier_docs.py .
+          else
+            echo "::warning::launcher/tools/verifier_docs.py absent : documents non vérifiés"
+          fi
