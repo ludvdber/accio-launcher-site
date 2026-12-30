@@ -1092,7 +1092,10 @@
   {
     "jeux": [
       "hp1",
-      "hp2"
+      "hp2",
+      "hp3",
+      "hp5",
+      "hp6"
     ],
     "famille": "p",
     "icone": "boite",

@@ -3,7 +3,8 @@
 ![Accio Launcher : les jaquettes des 9 jeux Harry Potter PC](assets/partage/fr.jpg)
 
 Le dépôt de la page d'accueil d'**Accio Launcher**, le launcher qui réunit les
-9 jeux Harry Potter PC (2001–2011).
+9 jeux Harry Potter PC (2001–2011). Accio ne distribue aucun jeu : il corrige votre
+copie pour Windows 10, 11 et Linux, et vous devez la posséder.
 
 **→ [acciolauncher.be](https://acciolauncher.be/)**
 
@@ -11,7 +12,8 @@ Le dépôt de la page d'accueil d'**Accio Launcher**, le launcher qui réunit le
 
 - **[Le launcher](https://github.com/ludvdber/AccioLauncher)** — l'application, les versions, les tickets
 - **[Le catalogue des jeux](https://github.com/ludvdber/accio-launcher-games)** — la liste des jeux et de leurs correctifs
-- **[Le correctif PC](https://github.com/ludvdber/Harry-Potter-PC-Fix)** — ce qui fait tourner les jeux sur un PC récent, et leurs réglages
+- **Le correctif PC** — ce qui fait tourner les jeux sur un PC récent, et leurs réglages. Son dépôt est privé : le launcher l'installe tout seul
+- **[Les lecteurs de formats](https://github.com/ludvdber/accio-lecteurs)** — les modèles 3D, textures et animations des jeux, lus en Rust
 - **[Le Ko-fi](https://ko-fi.com/ludovic01)** — aider à payer les noms de domaine, l'hébergement et les sauvegardes
 - **[Le Discord](https://discord.gg/TNwDQd7KGe)** — questions, captures, entraide
 
@@ -28,6 +30,16 @@ Ce que les améliorations graphiques donnent, sur un couloir de Poudlard :
 |                               Avant                                |                               Après                               |
 |:----------------------------------------------------------------:|:---------------------------------------------------------------:|
 | ![Rendu graphique original](assets/compare/hp1-couloir-before.jpg) | ![Rendu graphique amélioré](assets/compare/hp1-couloir-after.jpg) |
+
+## Modifier le site
+
+Les pages publiées (`index.html`, `atelier.html`, `en/`, `es/`) sont fabriquées : on
+modifie `source/`, jamais elles. Il faut seulement [Node.js](https://nodejs.org).
+
+```sh
+node outils/construire.mjs          # refait les pages
+node --test "tests/*.test.mjs"      # vérifie textes, liens, images et référencement
+```
 
 ## Licence
 
